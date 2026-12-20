@@ -136,7 +136,7 @@ export const OverviewRoadmapScene: React.FC<{
           >
             <div style={{ display: "flex", flexDirection: "column", gap: 12, height: "100%" }}>
               <div style={{ display: "flex", alignItems: "center", gap: 12 }}>
-                <DeIcon id={c.icon ?? "pipeline"} size={36} />
+                <DeIcon id={c.icon ?? "pipeline"} size={36} variant={c.iconVariant} />
                 <span
                   style={{
                     fontFamily: FONT_TITLE,

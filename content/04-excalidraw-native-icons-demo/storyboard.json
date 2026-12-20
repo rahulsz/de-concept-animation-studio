@@ -1,0 +1,133 @@
+{
+  "videoId": "excalidraw-native-icons-demo",
+  "title": "Native Excalidraw Rendering & 60+ Data Engineering Icons Demo",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+5%",
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "watermark": "DE Concept Studio",
+  "badge": "Excalidraw + DE Icons",
+  "undercurrents": "Native RoughJS Hachure · Perfect-Freehand · MIT Excalidraw Libraries",
+  "stages": [
+    { "label": "1. Lakehouse & Cloud Icons", "tone": "blue" },
+    { "label": "2. Live Excalidraw Canvas", "tone": "purple" },
+    { "label": "3. Multi-Cloud & Data Vault", "tone": "teal" }
+  ],
+  "scenes": [
+    {
+      "id": "scene00",
+      "part": "SHOWCASE 01",
+      "stageIndex": 0,
+      "title": "Hand-Drawn Data Stack & AWS Icons (Native Excalidraw)",
+      "kind": "compare_grid",
+      "underlineTone": "blue",
+      "narration": "Every tool badge draws in crisp hand-sketched Excalidraw style — from Amazon S3 buckets, Glue crawlers, and Unity Catalog governance, to Apache Iceberg tables, Parquet columns, dbt models, Dagster assets, and Google BigQuery.",
+      "cues": [
+        { "id": "s3", "match": "draws in crisp" },
+        { "id": "glue", "match": "Amazon S3" },
+        { "id": "uc", "match": "Unity Catalog" },
+        { "id": "ice", "match": "Apache Iceberg" },
+        { "id": "pq", "match": "Parquet columns" },
+        { "id": "dbt", "match": "dbt models" },
+        { "id": "dag", "match": "Dagster assets" },
+        { "id": "bq", "match": "Google" },
+        { "id": "footer", "match": "BigQuery" }
+      ],
+      "payload": {
+        "subtitle": "56 MIT-licensed Excalidraw vector icons rendered natively via RoughJS hachure & cross-hatch shading",
+        "iconVariant": "excalidraw",
+        "gridCols": 4,
+        "columns": [
+          { "title": "AWS S3 Storage", "badge": "Object Store", "icon": "aws-s3", "tone": "green", "points": ["Excalidraw bucket silhouette", "Hachure green sketch shading"], "cueId": "s3" },
+          { "title": "AWS Glue ETL", "badge": "Catalog & Spark", "icon": "aws-glue", "tone": "purple", "points": ["Serverless ETL + Schema", "AWS cross-hatch badge"], "cueId": "glue" },
+          { "title": "Unity Catalog", "badge": "Governance", "icon": "unity-catalog", "tone": "red", "points": ["Databricks Freedraw strokes", "Fine-grained RBAC & Lineage"], "cueId": "uc" },
+          { "title": "Apache Iceberg", "badge": "Open Table", "icon": "iceberg", "tone": "blue", "points": ["Multi-tone hand-drawn iceberg", "Manifest tree snapshots"], "cueId": "ice" },
+          { "title": "Apache Parquet", "badge": "Columnar File", "icon": "parquet", "tone": "teal", "points": ["Row Group + RLE stripes", "Footer min/max pushdown"], "cueId": "pq" },
+          { "title": "dbt Core", "badge": "SQL Transforms", "icon": "dbt", "tone": "orange", "points": ["Catmull-Rom closed fill", "Lineage + CI tests"], "cueId": "dbt" },
+          { "title": "Dagster", "badge": "Orchestrator", "icon": "dagster", "tone": "purple", "points": ["Software-defined data assets", "Partitions + backfills"], "cueId": "dag" },
+          { "title": "BigQuery", "badge": "GCP Warehouse", "icon": "bigquery", "tone": "blue", "points": ["Serverless petabyte SQL", "Normalized vector badge"], "cueId": "bq" }
+        ],
+        "footerBanner": "Switch between Excalidraw hand-drawn icons (variant='excalidraw'), crisp Simple-Icons (variant='brand'), or smart 'auto' per diagram."
+      }
+    },
+    {
+      "id": "scene01",
+      "part": "SHOWCASE 02",
+      "stageIndex": 1,
+      "title": "Animated Native Excalidraw Architecture Diagram",
+      "kind": "excalidraw_canvas",
+      "underlineTone": "purple",
+      "narration": "Any Excalidraw canvas — including hachure zone boxes, diamond schema decision gates, dashed streams, and curved arrows — animates stroke by stroke alongside live Kafka, Kinesis, Spark, Delta Lake, Snowflake, and Power BI badges.",
+      "cues": [
+        { "id": "ingest", "match": "Kafka" },
+        { "id": "compute", "match": "Spark" },
+        { "id": "serve", "match": "Snowflake" },
+        { "id": "footer", "match": "Power BI" }
+      ],
+      "payload": {
+        "subtitle": "Native .excalidraw geometry + staggered RoughJS draw-on + layered DE & Cloud icon stamps",
+        "animateDiagram": true,
+        "diagram": {
+          "width": 1790,
+          "height": 640,
+          "elements": [
+            { "type": "rectangle", "x": 30, "y": 24, "width": 470, "height": 580, "strokeColor": "#2563EB", "backgroundColor": "#DBEAFE", "fillStyle": "hachure", "strokeWidth": 2.5, "roughness": 1.2, "roundness": { "type": 3 }, "seed": 201 },
+            { "type": "text", "x": 50, "y": 40, "width": 430, "text": "1. STREAM & EVENT INGESTION", "fontSize": 24, "fontFamily": 1, "strokeColor": "#1E40AF", "textAlign": "center" },
+
+            { "type": "rectangle", "x": 565, "y": 24, "width": 640, "height": 580, "strokeColor": "#059669", "backgroundColor": "#D1FAE5", "fillStyle": "hachure", "strokeWidth": 2.5, "roughness": 1.2, "roundness": { "type": 3 }, "seed": 202 },
+            { "type": "text", "x": 585, "y": 40, "width": 600, "text": "2. LAKEHOUSE COMPUTE & QUALITY GATE", "fontSize": 24, "fontFamily": 1, "strokeColor": "#065F46", "textAlign": "center" },
+
+            { "type": "diamond", "x": 790, "y": 420, "width": 190, "height": 140, "strokeColor": "#D97706", "backgroundColor": "#FEF3C7", "fillStyle": "cross-hatch", "strokeWidth": 2.5, "roughness": 1.1, "seed": 203 },
+            { "type": "text", "x": 805, "y": 472, "width": 160, "text": "DQ Gate?\n(Valid Key)", "fontSize": 18, "fontFamily": 1, "strokeColor": "#92400E", "textAlign": "center" },
+
+            { "type": "rectangle", "x": 1270, "y": 24, "width": 490, "height": 580, "strokeColor": "#7C3AED", "backgroundColor": "#EDE9FE", "fillStyle": "hachure", "strokeWidth": 2.5, "roughness": 1.2, "roundness": { "type": 3 }, "seed": 204 },
+            { "type": "text", "x": 1290, "y": 40, "width": 450, "text": "3. ANALYTICAL SERVING & BI", "fontSize": 24, "fontFamily": 1, "strokeColor": "#5B21B6", "textAlign": "center" },
+
+            { "type": "arrow", "x": 502, "y": 225, "width": 62, "height": 0, "points": [[0, 0], [60, 0]], "strokeColor": "#1E293B", "strokeWidth": 3, "strokeStyle": "dashed", "endArrowhead": "arrow", "seed": 205 },
+            { "type": "arrow", "x": 1207, "y": 225, "width": 62, "height": 0, "points": [[0, 0], [60, 0]], "strokeColor": "#1E293B", "strokeWidth": 3, "endArrowhead": "triangle", "seed": 206 }
+          ]
+        },
+        "iconStamps": [
+          { "id": "kafka", "variant": "excalidraw", "label": "Apache Kafka", "sublabel": "Partitioned Event Log", "x": 135, "y": 100, "width": 260, "height": 175, "tone": "blue", "fillStyle": "solid", "cueId": "ingest" },
+          { "id": "aws-kinesis", "variant": "excalidraw", "label": "AWS Kinesis", "sublabel": "Shard Ingestion", "x": 135, "y": 310, "width": 260, "height": 175, "tone": "purple", "fillStyle": "solid", "cueId": "ingest" },
+          { "id": "spark", "variant": "brand", "label": "Apache Spark", "sublabel": "AQE + Stateful Micro-Batch", "x": 605, "y": 100, "width": 260, "height": 175, "tone": "orange", "fillStyle": "solid", "cueId": "compute" },
+          { "id": "delta", "variant": "excalidraw", "label": "Delta Lake", "sublabel": "ACID MERGE + DVs", "x": 910, "y": 100, "width": 260, "height": 175, "tone": "teal", "fillStyle": "solid", "cueId": "compute" },
+          { "id": "snowflake", "variant": "brand", "label": "Snowflake", "sublabel": "Iceberg / Micro-Partitions", "x": 1385, "y": 100, "width": 260, "height": 175, "tone": "blue", "fillStyle": "solid", "cueId": "serve" },
+          { "id": "powerbi", "variant": "excalidraw", "label": "Power BI", "sublabel": "DirectLake Semantic Layer", "x": 1385, "y": 310, "width": 260, "height": 175, "tone": "yellow", "fillStyle": "solid", "cueId": "footer" }
+        ],
+        "footerRule": "Run: npm run import:excalidraw -- --input your_diagram.excalidraw --output scene.json to turn any Excalidraw file into a video scene."
+      }
+    },
+    {
+      "id": "scene02",
+      "part": "SHOWCASE 03",
+      "stageIndex": 2,
+      "title": "Multi-Cloud, Fabric, OLAP & Data Vault Icon Coverage",
+      "kind": "compare_grid",
+      "underlineTone": "teal",
+      "narration": "Coverage spans AWS Redshift, Athena, Lambda, Microsoft Fabric, OneLake, DuckDB, Airbyte, and Data Vault Hub, Link, and Satellite modeling symbols out of the box.",
+      "cues": [
+        { "id": "aws", "match": "Redshift" },
+        { "id": "mod", "match": "DuckDB" },
+        { "id": "az", "match": "Fabric" },
+        { "id": "dv", "match": "Data Vault" }
+      ],
+      "payload": {
+        "subtitle": "Unified DEIconId registry mixing Simple-Icons + Excalidraw Cloud, Modern Data Stack, Fabric & Data Vault libraries",
+        "iconVariant": "auto",
+        "gridCols": 4,
+        "columns": [
+          { "title": "AWS Redshift", "badge": "Warehouse", "icon": "aws-redshift", "tone": "blue", "points": ["Columnar MPP warehouse", "Spectrum S3 queries"], "cueId": "aws" },
+          { "title": "AWS Athena", "badge": "Serverless SQL", "icon": "aws-athena", "tone": "purple", "points": ["Presto/Trino over S3", "Parquet partition pruning"], "cueId": "aws" },
+          { "title": "DuckDB", "badge": "In-Process", "icon": "duckdb", "tone": "yellow", "points": ["Vectorized OLAP engine", "Local Parquet / Arrow"], "cueId": "mod" },
+          { "title": "Airbyte", "badge": "ELT Connectors", "icon": "airbyte", "tone": "blue", "points": ["300+ CDC/API connectors", "Schema evolution sync"], "cueId": "mod" },
+          { "title": "Microsoft Fabric", "badge": "Unified Analytics", "icon": "fabric", "tone": "teal", "points": ["Capacity + Workloads", "Synapse / Data Engineering"], "cueId": "az" },
+          { "title": "OneLake", "badge": "Delta Parquet", "icon": "onelake", "tone": "green", "points": ["Single tenant data lake", "DirectLake zero-copy BI"], "cueId": "az" },
+          { "title": "Data Vault Hub", "badge": "DV 2.0", "icon": "datavault-hub", "tone": "blue", "points": ["Business key anchor", "SHA-256 hash keys"], "cueId": "dv" },
+          { "title": "DV Satellite", "badge": "DV 2.0", "icon": "datavault-sat", "tone": "orange", "points": ["Descriptive history", "Append-only insert delta"], "cueId": "dv" }
+        ]
+      }
+    }
+  ]
+}

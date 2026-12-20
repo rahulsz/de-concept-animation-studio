@@ -3,7 +3,8 @@ import { Easing, interpolate, spring, useCurrentFrame, useVideoConfig } from "re
 import rough from "roughjs";
 import { DeIcon } from "../components/sketch/DeIcons";
 import { FONT_MONO, FONT_TITLE, SKETCH_PALETTE } from "../components/sketch/theme";
-import type { DeIconId, SketchTone } from "../types/storyboard";
+import type { DeIconId, DeIconVariant, SketchTone } from "../types/storyboard";
+import type { ExcalidrawFillStyle } from "../components/excalidraw/excalidrawTypes";
 
 const roughGen = rough.generator();
 
@@ -28,12 +29,13 @@ export function resolveTone(tone: ExtendedTone): {
 
 export const ShotBoxHeader: React.FC<{
   icon?: DeIconId;
+  iconVariant?: DeIconVariant;
   title: string;
   subtitle?: string;
   color?: string;
-}> = ({ icon, title, subtitle, color = "#0F172A" }) => (
+}> = ({ icon, iconVariant = "auto", title, subtitle, color = "#0F172A" }) => (
   <div style={{ display: "flex", alignItems: "center", gap: 10, marginBottom: 8 }}>
-    {icon && <DeIcon id={icon} size={28} />}
+    {icon && <DeIcon id={icon} size={30} variant={iconVariant} />}
     <div>
       <div
         style={{
@@ -73,6 +75,7 @@ export const StrokeBox: React.FC<{
   seed?: number;
   strokeWidth?: number;
   roughness?: number;
+  fillStyle?: ExcalidrawFillStyle;
   opacity?: number;
   highlight?: boolean;
   shakeFrames?: { startFrame: number; durationFrames: number; intensity?: number };
@@ -90,6 +93,7 @@ export const StrokeBox: React.FC<{
   seed = 11,
   strokeWidth = 2.8,
   roughness = 1.25,
+  fillStyle = "solid",
   opacity = 1,
   highlight = false,
   shakeFrames,
@@ -111,6 +115,22 @@ export const StrokeBox: React.FC<{
     });
     return roughGen.toPaths(drawable);
   }, [width, height, seed, roughness, palette.stroke, strokeWidth]);
+
+  const patternFillPaths = useMemo(() => {
+    if (fillStyle === "solid") return [];
+    const drawable = roughGen.rectangle(6, 6, Math.max(8, width - 12), Math.max(8, height - 12), {
+      seed: seed + 5,
+      roughness: 0.8,
+      stroke: "none",
+      strokeWidth: 0.001,
+      fill: palette.fill,
+      fillStyle,
+      fillWeight: 2.2,
+      hachureAngle: -41,
+      hachureGap: 9,
+    });
+    return roughGen.toPaths(drawable);
+  }, [width, height, seed, palette.fill, fillStyle]);
 
   const drawProgress = interpolate(
     frame,
@@ -172,7 +192,7 @@ export const StrokeBox: React.FC<{
           position: "absolute",
           inset: 5,
           borderRadius: 12,
-          backgroundColor: palette.fill,
+          backgroundColor: fillStyle === "solid" ? palette.fill : "#FFFFFF",
           opacity: fillOpacity,
           boxShadow: highlight
             ? `0 0 0 4px ${palette.stroke}44, 0 12px 26px rgba(15, 23, 42, 0.14)`
@@ -185,6 +205,16 @@ export const StrokeBox: React.FC<{
         viewBox={`0 0 ${width} ${height}`}
         style={{ position: "absolute", inset: 0, overflow: "visible", pointerEvents: "none" }}
       >
+        {patternFillPaths.map((p, idx) => (
+          <path
+            key={`fill-${idx}`}
+            d={p.d}
+            fill={p.fill ?? "none"}
+            stroke={p.stroke ?? "none"}
+            strokeWidth={p.strokeWidth ?? 0}
+            opacity={fillOpacity}
+          />
+        ))}
         {outlinePaths.map((p, idx) => {
           const dashOffset = drawProgress >= 0.999 ? 0 : 1000 * (1 - drawProgress);
           return (

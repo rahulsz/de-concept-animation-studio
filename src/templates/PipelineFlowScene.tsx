@@ -116,7 +116,7 @@ export const PipelineFlowScene: React.FC<{
           >
             <div style={{ display: "flex", flexDirection: "column", gap: n >= 5 ? 8 : 10, height: "100%" }}>
               <div style={{ display: "flex", alignItems: "center", gap: 8 }}>
-                <DeIcon id={node.icon ?? "pipeline"} size={n >= 5 ? 28 : 34} />
+                <DeIcon id={node.icon ?? "pipeline"} size={n >= 5 ? 28 : 34} variant={node.iconVariant} />
                 <div
                   style={{
                     fontFamily: FONT_TITLE,

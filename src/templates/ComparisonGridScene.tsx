@@ -25,18 +25,31 @@ export const ComparisonGridScene: React.FC<{
   const colH = Math.floor((availH - rowGap * (rows - 1)) / rows);
   const compact = rows > 1;
 
-  const colStarts = payload.columns.map((col, idx) =>
+  const rawStarts = payload.columns.map((col, idx) =>
     cueFrame(timing, col.cueId, fps, 10 + idx * Math.max(14, Math.floor((dur * 0.55) / total))),
   );
-  const fFooter = cueFrame(timing, "footer", fps, Math.floor(dur * 0.72));
+  const seenCueCounts = new Map<number, number>();
+  const colStarts = rawStarts.map((f, idx) => {
+    const base = idx === 0 ? Math.min(12, f) : f;
+    const dupIdx = seenCueCounts.get(base) ?? 0;
+    seenCueCounts.set(base, dupIdx + 1);
+    return Math.min(dur - 20, base + dupIdx * 16);
+  });
+  const lastColStart = colStarts[colStarts.length - 1] ?? Math.floor(dur * 0.65);
+  const fFooter = Math.max(
+    lastColStart + 10,
+    cueFrame(timing, "footer", fps, Math.floor(dur * 0.78)),
+  );
 
   return (
     <CameraRig
       worldWidth={1920}
       worldHeight={1080}
       keyframes={[
-        { frame: 0, fx: 960, fy: 530, zoom: 1.016 },
-        { frame: Math.floor(dur * 0.5), fx: 966, fy: 534, zoom: 1.014 },
+        { frame: 0, fx: 954, fy: 526, zoom: 1.012 },
+        { frame: Math.floor(dur * 0.28), fx: 964, fy: 530, zoom: 1.01 },
+        { frame: Math.floor(dur * 0.55), fx: 956, fy: 533, zoom: 1.012 },
+        { frame: Math.floor(dur * 0.8), fx: 965, fy: 529, zoom: 1.008 },
         { frame: dur - 1, fx: 960, fy: 528, zoom: 1.0 },
       ]}
     >
@@ -84,7 +97,13 @@ export const ComparisonGridScene: React.FC<{
               <div>
                 <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", marginBottom: compact ? 8 : 12 }}>
                   <div style={{ display: "flex", alignItems: "center", gap: 10 }}>
-                    <DeIcon id={col.icon ?? "pipeline"} size={compact ? 30 : 36} />
+                    <DeIcon
+                      id={col.icon ?? "pipeline"}
+                      size={compact ? 30 : 36}
+                      variant={col.iconVariant ?? payload.iconVariant}
+                      animate
+                      startFrame={ef + 2}
+                    />
                     <span style={{ fontFamily: FONT_TITLE, fontSize: compact ? 22 : 25, fontWeight: 700, color: SKETCH_PALETTE[tone].text }}>
                       {col.title}
                     </span>
@@ -118,7 +137,7 @@ export const ComparisonGridScene: React.FC<{
                         background: "rgba(255,255,255,0.68)",
                         borderRadius: 8,
                         padding: "5px 10px",
-                        opacity: frame >= ef + 8 + pi * 10 ? 1 : 0.25,
+                        opacity: frame >= ef + 10 + pi * 18 ? 1 : 0.25,
                       }}
                     >
                       • {pt}

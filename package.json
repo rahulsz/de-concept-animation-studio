@@ -17,6 +17,7 @@
     "@remotion/tailwind-v4": "4.0.550",
     "@remotion/transitions": "^4.0.550",
     "lucide-react": "^1.94.0",
+    "perfect-freehand": "^1.2.3",
     "react": "19.3.1",
     "react-dom": "19.3.1",
     "remotion": "4.0.550",
@@ -40,6 +41,8 @@
     "render": "node scripts/run_py.mjs scripts/render_video.py",
     "check:motion": "node scripts/run_py.mjs scripts/motion_check.py",
     "import:shorts": "node scripts/run_py.mjs scripts/import_shorts_csv.py",
+    "import:excalidraw": "node scripts/run_py.mjs scripts/import_excalidraw_scene.py",
+    "sync:icons": "node scripts/run_py.mjs scripts/sync_excalidraw_icons.py",
     "clean": "node -e \"const fs=require('fs'); for (const p of ['.cache','dist','scripts/__pycache__']) fs.rmSync(p,{recursive:true,force:true});\"",
     "lint": "eslint src && tsc",
     "preview": "node scripts/preview_server.mjs"

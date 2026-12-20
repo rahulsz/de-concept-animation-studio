@@ -1,0 +1,1175 @@
+{
+  "videoId": "excalidraw-native-icons-demo",
+  "title": "Native Excalidraw Rendering & 60+ Data Engineering Icons Demo",
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "totalDurationSec": 44.118,
+  "scenes": [
+    {
+      "id": "scene00",
+      "part": "SHOWCASE 01",
+      "stageIndex": 0,
+      "title": "Hand-Drawn Data Stack & AWS Icons (Native Excalidraw)",
+      "audioFile": "audio/excalidraw-native-icons-demo/scene00.mp3",
+      "narrationHash": "9b5946ffecad7aeb",
+      "speechDurationSec": 15.048,
+      "durationSec": 15.498,
+      "durationInFrames": 465,
+      "cues": {
+        "s3": 0.921,
+        "glue": 3.66,
+        "uc": 6.66,
+        "ice": 8.243,
+        "pq": 9.886,
+        "dbt": 11.124,
+        "dag": 12.457,
+        "bq": 13.802,
+        "footer": 14.136
+      },
+      "words": [
+        {
+          "text": "Every",
+          "startSec": 0.1,
+          "endSec": 0.421
+        },
+        {
+          "text": "tool",
+          "startSec": 0.433,
+          "endSec": 0.636
+        },
+        {
+          "text": "badge",
+          "startSec": 0.648,
+          "endSec": 0.91
+        },
+        {
+          "text": "draws",
+          "startSec": 0.921,
+          "endSec": 1.255
+        },
+        {
+          "text": "in",
+          "startSec": 1.267,
+          "endSec": 1.362
+        },
+        {
+          "text": "crisp",
+          "startSec": 1.374,
+          "endSec": 1.683
+        },
+        {
+          "text": "hand-sketched",
+          "startSec": 1.695,
+          "endSec": 2.219
+        },
+        {
+          "text": "Excalidraw",
+          "startSec": 2.231,
+          "endSec": 2.838
+        },
+        {
+          "text": "style",
+          "startSec": 2.85,
+          "endSec": 3.279
+        },
+        {
+          "text": "from",
+          "startSec": 3.457,
+          "endSec": 3.612
+        },
+        {
+          "text": "Amazon",
+          "startSec": 3.66,
+          "endSec": 4.183
+        },
+        {
+          "text": "S3",
+          "startSec": 4.207,
+          "endSec": 4.671
+        },
+        {
+          "text": "buckets",
+          "startSec": 4.683,
+          "endSec": 5.171
+        },
+        {
+          "text": "Glue",
+          "startSec": 5.433,
+          "endSec": 5.636
+        },
+        {
+          "text": "crawlers",
+          "startSec": 5.648,
+          "endSec": 6.255
+        },
+        {
+          "text": "and",
+          "startSec": 6.493,
+          "endSec": 6.648
+        },
+        {
+          "text": "Unity",
+          "startSec": 6.66,
+          "endSec": 6.981
+        },
+        {
+          "text": "Catalog",
+          "startSec": 6.993,
+          "endSec": 7.41
+        },
+        {
+          "text": "governance",
+          "startSec": 7.421,
+          "endSec": 7.898
+        },
+        {
+          "text": "to",
+          "startSec": 8.124,
+          "endSec": 8.231
+        },
+        {
+          "text": "Apache",
+          "startSec": 8.243,
+          "endSec": 8.755
+        },
+        {
+          "text": "Iceberg",
+          "startSec": 8.767,
+          "endSec": 9.195
+        },
+        {
+          "text": "tables",
+          "startSec": 9.207,
+          "endSec": 9.671
+        },
+        {
+          "text": "Parquet",
+          "startSec": 9.886,
+          "endSec": 10.279
+        },
+        {
+          "text": "columns",
+          "startSec": 10.29,
+          "endSec": 10.85
+        },
+        {
+          "text": "dbt",
+          "startSec": 11.124,
+          "endSec": 11.671
+        },
+        {
+          "text": "models",
+          "startSec": 11.683,
+          "endSec": 12.16
+        },
+        {
+          "text": "Dagster",
+          "startSec": 12.457,
+          "endSec": 12.909
+        },
+        {
+          "text": "assets",
+          "startSec": 12.921,
+          "endSec": 13.409
+        },
+        {
+          "text": "and",
+          "startSec": 13.66,
+          "endSec": 13.79
+        },
+        {
+          "text": "Google",
+          "startSec": 13.802,
+          "endSec": 14.124
+        },
+        {
+          "text": "BigQuery",
+          "startSec": 14.136,
+          "endSec": 14.648
+        }
+      ],
+      "captions": [
+        {
+          "text": "Every tool badge",
+          "startFrame": 3,
+          "endFrame": 27,
+          "words": [
+            {
+              "text": "Every",
+              "startFrame": 3,
+              "endFrame": 13
+            },
+            {
+              "text": "tool",
+              "startFrame": 13,
+              "endFrame": 19
+            },
+            {
+              "text": "badge",
+              "startFrame": 19,
+              "endFrame": 27
+            }
+          ]
+        },
+        {
+          "text": "draws in crisp",
+          "startFrame": 28,
+          "endFrame": 50,
+          "words": [
+            {
+              "text": "draws",
+              "startFrame": 28,
+              "endFrame": 38
+            },
+            {
+              "text": "in",
+              "startFrame": 38,
+              "endFrame": 41
+            },
+            {
+              "text": "crisp",
+              "startFrame": 41,
+              "endFrame": 50
+            }
+          ]
+        },
+        {
+          "text": "hand-sketched Excalidraw",
+          "startFrame": 51,
+          "endFrame": 85,
+          "words": [
+            {
+              "text": "hand-sketched",
+              "startFrame": 51,
+              "endFrame": 67
+            },
+            {
+              "text": "Excalidraw",
+              "startFrame": 67,
+              "endFrame": 85
+            }
+          ]
+        },
+        {
+          "text": "style from Amazon",
+          "startFrame": 86,
+          "endFrame": 125,
+          "words": [
+            {
+              "text": "style",
+              "startFrame": 86,
+              "endFrame": 98
+            },
+            {
+              "text": "from",
+              "startFrame": 104,
+              "endFrame": 108
+            },
+            {
+              "text": "Amazon",
+              "startFrame": 110,
+              "endFrame": 125
+            }
+          ]
+        },
+        {
+          "text": "S3 buckets Glue",
+          "startFrame": 126,
+          "endFrame": 169,
+          "words": [
+            {
+              "text": "S3",
+              "startFrame": 126,
+              "endFrame": 140
+            },
+            {
+              "text": "buckets",
+              "startFrame": 140,
+              "endFrame": 155
+            },
+            {
+              "text": "Glue",
+              "startFrame": 163,
+              "endFrame": 169
+            }
+          ]
+        },
+        {
+          "text": "crawlers and Unity",
+          "startFrame": 169,
+          "endFrame": 209,
+          "words": [
+            {
+              "text": "crawlers",
+              "startFrame": 169,
+              "endFrame": 188
+            },
+            {
+              "text": "and",
+              "startFrame": 195,
+              "endFrame": 199
+            },
+            {
+              "text": "Unity",
+              "startFrame": 200,
+              "endFrame": 209
+            }
+          ]
+        },
+        {
+          "text": "Catalog governance",
+          "startFrame": 210,
+          "endFrame": 243,
+          "words": [
+            {
+              "text": "Catalog",
+              "startFrame": 210,
+              "endFrame": 222
+            },
+            {
+              "text": "governance",
+              "startFrame": 223,
+              "endFrame": 237
+            }
+          ]
+        },
+        {
+          "text": "to Apache Iceberg",
+          "startFrame": 244,
+          "endFrame": 276,
+          "words": [
+            {
+              "text": "to",
+              "startFrame": 244,
+              "endFrame": 247
+            },
+            {
+              "text": "Apache",
+              "startFrame": 247,
+              "endFrame": 263
+            },
+            {
+              "text": "Iceberg",
+              "startFrame": 263,
+              "endFrame": 276
+            }
+          ]
+        },
+        {
+          "text": "tables Parquet columns",
+          "startFrame": 276,
+          "endFrame": 333,
+          "words": [
+            {
+              "text": "tables",
+              "startFrame": 276,
+              "endFrame": 290
+            },
+            {
+              "text": "Parquet",
+              "startFrame": 297,
+              "endFrame": 308
+            },
+            {
+              "text": "columns",
+              "startFrame": 309,
+              "endFrame": 326
+            }
+          ]
+        },
+        {
+          "text": "dbt models Dagster",
+          "startFrame": 334,
+          "endFrame": 387,
+          "words": [
+            {
+              "text": "dbt",
+              "startFrame": 334,
+              "endFrame": 350
+            },
+            {
+              "text": "models",
+              "startFrame": 350,
+              "endFrame": 365
+            },
+            {
+              "text": "Dagster",
+              "startFrame": 374,
+              "endFrame": 387
+            }
+          ]
+        },
+        {
+          "text": "assets and Google",
+          "startFrame": 388,
+          "endFrame": 424,
+          "words": [
+            {
+              "text": "assets",
+              "startFrame": 388,
+              "endFrame": 402
+            },
+            {
+              "text": "and",
+              "startFrame": 410,
+              "endFrame": 414
+            },
+            {
+              "text": "Google",
+              "startFrame": 414,
+              "endFrame": 424
+            }
+          ]
+        },
+        {
+          "text": "BigQuery",
+          "startFrame": 424,
+          "endFrame": 439,
+          "words": [
+            {
+              "text": "BigQuery",
+              "startFrame": 424,
+              "endFrame": 439
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scene01",
+      "part": "SHOWCASE 02",
+      "stageIndex": 1,
+      "title": "Animated Native Excalidraw Architecture Diagram",
+      "audioFile": "audio/excalidraw-native-icons-demo/scene01.mp3",
+      "narrationHash": "fea3fa4515df7a02",
+      "speechDurationSec": 15.672,
+      "durationSec": 16.122,
+      "durationInFrames": 484,
+      "cues": {
+        "ingest": 9.767,
+        "compute": 11.457,
+        "serve": 13.088,
+        "footer": 14.076
+      },
+      "words": [
+        {
+          "text": "Any",
+          "startSec": 0.1,
+          "endSec": 0.398
+        },
+        {
+          "text": "Excalidraw",
+          "startSec": 0.41,
+          "endSec": 1.029
+        },
+        {
+          "text": "canvas",
+          "startSec": 1.04,
+          "endSec": 1.552
+        },
+        {
+          "text": "including",
+          "startSec": 1.695,
+          "endSec": 2.124
+        },
+        {
+          "text": "hachure",
+          "startSec": 2.136,
+          "endSec": 2.564
+        },
+        {
+          "text": "zone",
+          "startSec": 2.576,
+          "endSec": 2.826
+        },
+        {
+          "text": "boxes",
+          "startSec": 2.838,
+          "endSec": 3.326
+        },
+        {
+          "text": "diamond",
+          "startSec": 3.612,
+          "endSec": 3.921
+        },
+        {
+          "text": "schema",
+          "startSec": 3.933,
+          "endSec": 4.314
+        },
+        {
+          "text": "decision",
+          "startSec": 4.326,
+          "endSec": 4.719
+        },
+        {
+          "text": "gates",
+          "startSec": 4.731,
+          "endSec": 5.064
+        },
+        {
+          "text": "dashed",
+          "startSec": 5.374,
+          "endSec": 5.683
+        },
+        {
+          "text": "streams",
+          "startSec": 5.695,
+          "endSec": 6.16
+        },
+        {
+          "text": "and",
+          "startSec": 6.374,
+          "endSec": 6.493
+        },
+        {
+          "text": "curved",
+          "startSec": 6.505,
+          "endSec": 6.886
+        },
+        {
+          "text": "arrows",
+          "startSec": 6.898,
+          "endSec": 7.35
+        },
+        {
+          "text": "animates",
+          "startSec": 7.66,
+          "endSec": 8.052
+        },
+        {
+          "text": "stroke",
+          "startSec": 8.064,
+          "endSec": 8.374
+        },
+        {
+          "text": "by",
+          "startSec": 8.386,
+          "endSec": 8.529
+        },
+        {
+          "text": "stroke",
+          "startSec": 8.54,
+          "endSec": 8.898
+        },
+        {
+          "text": "alongside",
+          "startSec": 8.921,
+          "endSec": 9.481
+        },
+        {
+          "text": "live",
+          "startSec": 9.493,
+          "endSec": 9.755
+        },
+        {
+          "text": "Kafka",
+          "startSec": 9.767,
+          "endSec": 10.314
+        },
+        {
+          "text": "Kinesis",
+          "startSec": 10.552,
+          "endSec": 11.159
+        },
+        {
+          "text": "Spark",
+          "startSec": 11.457,
+          "endSec": 11.85
+        },
+        {
+          "text": "Delta",
+          "startSec": 12.195,
+          "endSec": 12.481
+        },
+        {
+          "text": "Lake",
+          "startSec": 12.493,
+          "endSec": 12.743
+        },
+        {
+          "text": "Snowflake",
+          "startSec": 13.088,
+          "endSec": 13.707
+        },
+        {
+          "text": "and",
+          "startSec": 13.993,
+          "endSec": 14.064
+        },
+        {
+          "text": "Power",
+          "startSec": 14.076,
+          "endSec": 14.457
+        },
+        {
+          "text": "BI",
+          "startSec": 14.469,
+          "endSec": 14.743
+        },
+        {
+          "text": "badges",
+          "startSec": 14.755,
+          "endSec": 15.279
+        }
+      ],
+      "captions": [
+        {
+          "text": "Any Excalidraw canvas",
+          "startFrame": 3,
+          "endFrame": 50,
+          "words": [
+            {
+              "text": "Any",
+              "startFrame": 3,
+              "endFrame": 12
+            },
+            {
+              "text": "Excalidraw",
+              "startFrame": 12,
+              "endFrame": 31
+            },
+            {
+              "text": "canvas",
+              "startFrame": 31,
+              "endFrame": 47
+            }
+          ]
+        },
+        {
+          "text": "including hachure",
+          "startFrame": 51,
+          "endFrame": 77,
+          "words": [
+            {
+              "text": "including",
+              "startFrame": 51,
+              "endFrame": 64
+            },
+            {
+              "text": "hachure",
+              "startFrame": 64,
+              "endFrame": 77
+            }
+          ]
+        },
+        {
+          "text": "zone boxes diamond",
+          "startFrame": 77,
+          "endFrame": 118,
+          "words": [
+            {
+              "text": "zone",
+              "startFrame": 77,
+              "endFrame": 85
+            },
+            {
+              "text": "boxes",
+              "startFrame": 85,
+              "endFrame": 100
+            },
+            {
+              "text": "diamond",
+              "startFrame": 108,
+              "endFrame": 118
+            }
+          ]
+        },
+        {
+          "text": "schema decision gates",
+          "startFrame": 118,
+          "endFrame": 160,
+          "words": [
+            {
+              "text": "schema",
+              "startFrame": 118,
+              "endFrame": 129
+            },
+            {
+              "text": "decision",
+              "startFrame": 130,
+              "endFrame": 142
+            },
+            {
+              "text": "gates",
+              "startFrame": 142,
+              "endFrame": 152
+            }
+          ]
+        },
+        {
+          "text": "dashed streams and",
+          "startFrame": 161,
+          "endFrame": 195,
+          "words": [
+            {
+              "text": "dashed",
+              "startFrame": 161,
+              "endFrame": 170
+            },
+            {
+              "text": "streams",
+              "startFrame": 171,
+              "endFrame": 185
+            },
+            {
+              "text": "and",
+              "startFrame": 191,
+              "endFrame": 195
+            }
+          ]
+        },
+        {
+          "text": "curved arrows animates",
+          "startFrame": 195,
+          "endFrame": 242,
+          "words": [
+            {
+              "text": "curved",
+              "startFrame": 195,
+              "endFrame": 207
+            },
+            {
+              "text": "arrows",
+              "startFrame": 207,
+              "endFrame": 220
+            },
+            {
+              "text": "animates",
+              "startFrame": 230,
+              "endFrame": 242
+            }
+          ]
+        },
+        {
+          "text": "stroke by stroke",
+          "startFrame": 242,
+          "endFrame": 267,
+          "words": [
+            {
+              "text": "stroke",
+              "startFrame": 242,
+              "endFrame": 251
+            },
+            {
+              "text": "by",
+              "startFrame": 252,
+              "endFrame": 256
+            },
+            {
+              "text": "stroke",
+              "startFrame": 256,
+              "endFrame": 267
+            }
+          ]
+        },
+        {
+          "text": "alongside live Kafka",
+          "startFrame": 268,
+          "endFrame": 316,
+          "words": [
+            {
+              "text": "alongside",
+              "startFrame": 268,
+              "endFrame": 284
+            },
+            {
+              "text": "live",
+              "startFrame": 285,
+              "endFrame": 293
+            },
+            {
+              "text": "Kafka",
+              "startFrame": 293,
+              "endFrame": 309
+            }
+          ]
+        },
+        {
+          "text": "Kinesis Spark Delta",
+          "startFrame": 317,
+          "endFrame": 374,
+          "words": [
+            {
+              "text": "Kinesis",
+              "startFrame": 317,
+              "endFrame": 335
+            },
+            {
+              "text": "Spark",
+              "startFrame": 344,
+              "endFrame": 356
+            },
+            {
+              "text": "Delta",
+              "startFrame": 366,
+              "endFrame": 374
+            }
+          ]
+        },
+        {
+          "text": "Lake Snowflake and",
+          "startFrame": 375,
+          "endFrame": 422,
+          "words": [
+            {
+              "text": "Lake",
+              "startFrame": 375,
+              "endFrame": 382
+            },
+            {
+              "text": "Snowflake",
+              "startFrame": 393,
+              "endFrame": 411
+            },
+            {
+              "text": "and",
+              "startFrame": 420,
+              "endFrame": 422
+            }
+          ]
+        },
+        {
+          "text": "Power BI badges",
+          "startFrame": 422,
+          "endFrame": 458,
+          "words": [
+            {
+              "text": "Power",
+              "startFrame": 422,
+              "endFrame": 434
+            },
+            {
+              "text": "BI",
+              "startFrame": 434,
+              "endFrame": 442
+            },
+            {
+              "text": "badges",
+              "startFrame": 443,
+              "endFrame": 458
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scene02",
+      "part": "SHOWCASE 03",
+      "stageIndex": 2,
+      "title": "Multi-Cloud, Fabric, OLAP & Data Vault Icon Coverage",
+      "audioFile": "audio/excalidraw-native-icons-demo/scene02.mp3",
+      "narrationHash": "e5144805cb2f2c6b",
+      "speechDurationSec": 12.048,
+      "durationSec": 12.498,
+      "durationInFrames": 375,
+      "cues": {
+        "aws": 1.529,
+        "mod": 5.79,
+        "az": 4.279,
+        "dv": 7.624
+      },
+      "words": [
+        {
+          "text": "Coverage",
+          "startSec": 0.1,
+          "endSec": 0.469
+        },
+        {
+          "text": "spans",
+          "startSec": 0.481,
+          "endSec": 0.898
+        },
+        {
+          "text": "AWS",
+          "startSec": 0.921,
+          "endSec": 1.517
+        },
+        {
+          "text": "Redshift",
+          "startSec": 1.529,
+          "endSec": 1.969
+        },
+        {
+          "text": "Athena",
+          "startSec": 2.243,
+          "endSec": 2.671
+        },
+        {
+          "text": "Lambda",
+          "startSec": 3.029,
+          "endSec": 3.374
+        },
+        {
+          "text": "Microsoft",
+          "startSec": 3.731,
+          "endSec": 4.267
+        },
+        {
+          "text": "Fabric",
+          "startSec": 4.279,
+          "endSec": 4.707
+        },
+        {
+          "text": "OneLake",
+          "startSec": 5.029,
+          "endSec": 5.457
+        },
+        {
+          "text": "DuckDB",
+          "startSec": 5.79,
+          "endSec": 6.374
+        },
+        {
+          "text": "Airbyte",
+          "startSec": 6.755,
+          "endSec": 7.195
+        },
+        {
+          "text": "and",
+          "startSec": 7.54,
+          "endSec": 7.612
+        },
+        {
+          "text": "Data",
+          "startSec": 7.624,
+          "endSec": 7.886
+        },
+        {
+          "text": "Vault",
+          "startSec": 7.898,
+          "endSec": 8.136
+        },
+        {
+          "text": "Hub",
+          "startSec": 8.148,
+          "endSec": 8.421
+        },
+        {
+          "text": "Link",
+          "startSec": 8.779,
+          "endSec": 9.064
+        },
+        {
+          "text": "and",
+          "startSec": 9.398,
+          "endSec": 9.457
+        },
+        {
+          "text": "Satellite",
+          "startSec": 9.469,
+          "endSec": 9.993
+        },
+        {
+          "text": "modeling",
+          "startSec": 10.005,
+          "endSec": 10.421
+        },
+        {
+          "text": "symbols",
+          "startSec": 10.433,
+          "endSec": 10.85
+        },
+        {
+          "text": "out",
+          "startSec": 10.862,
+          "endSec": 11.005
+        },
+        {
+          "text": "of",
+          "startSec": 11.017,
+          "endSec": 11.076
+        },
+        {
+          "text": "the",
+          "startSec": 11.088,
+          "endSec": 11.159
+        },
+        {
+          "text": "box",
+          "startSec": 11.171,
+          "endSec": 11.659
+        }
+      ],
+      "captions": [
+        {
+          "text": "Coverage spans AWS",
+          "startFrame": 3,
+          "endFrame": 46,
+          "words": [
+            {
+              "text": "Coverage",
+              "startFrame": 3,
+              "endFrame": 14
+            },
+            {
+              "text": "spans",
+              "startFrame": 14,
+              "endFrame": 27
+            },
+            {
+              "text": "AWS",
+              "startFrame": 28,
+              "endFrame": 46
+            }
+          ]
+        },
+        {
+          "text": "Redshift Athena Lambda",
+          "startFrame": 46,
+          "endFrame": 111,
+          "words": [
+            {
+              "text": "Redshift",
+              "startFrame": 46,
+              "endFrame": 59
+            },
+            {
+              "text": "Athena",
+              "startFrame": 67,
+              "endFrame": 80
+            },
+            {
+              "text": "Lambda",
+              "startFrame": 91,
+              "endFrame": 101
+            }
+          ]
+        },
+        {
+          "text": "Microsoft Fabric OneLake",
+          "startFrame": 112,
+          "endFrame": 173,
+          "words": [
+            {
+              "text": "Microsoft",
+              "startFrame": 112,
+              "endFrame": 128
+            },
+            {
+              "text": "Fabric",
+              "startFrame": 128,
+              "endFrame": 141
+            },
+            {
+              "text": "OneLake",
+              "startFrame": 151,
+              "endFrame": 164
+            }
+          ]
+        },
+        {
+          "text": "DuckDB Airbyte and",
+          "startFrame": 174,
+          "endFrame": 228,
+          "words": [
+            {
+              "text": "DuckDB",
+              "startFrame": 174,
+              "endFrame": 191
+            },
+            {
+              "text": "Airbyte",
+              "startFrame": 203,
+              "endFrame": 216
+            },
+            {
+              "text": "and",
+              "startFrame": 226,
+              "endFrame": 228
+            }
+          ]
+        },
+        {
+          "text": "Data Vault Hub",
+          "startFrame": 229,
+          "endFrame": 262,
+          "words": [
+            {
+              "text": "Data",
+              "startFrame": 229,
+              "endFrame": 237
+            },
+            {
+              "text": "Vault",
+              "startFrame": 237,
+              "endFrame": 244
+            },
+            {
+              "text": "Hub",
+              "startFrame": 244,
+              "endFrame": 253
+            }
+          ]
+        },
+        {
+          "text": "Link and Satellite",
+          "startFrame": 263,
+          "endFrame": 300,
+          "words": [
+            {
+              "text": "Link",
+              "startFrame": 263,
+              "endFrame": 272
+            },
+            {
+              "text": "and",
+              "startFrame": 282,
+              "endFrame": 284
+            },
+            {
+              "text": "Satellite",
+              "startFrame": 284,
+              "endFrame": 300
+            }
+          ]
+        },
+        {
+          "text": "modeling symbols out",
+          "startFrame": 300,
+          "endFrame": 330,
+          "words": [
+            {
+              "text": "modeling",
+              "startFrame": 300,
+              "endFrame": 313
+            },
+            {
+              "text": "symbols",
+              "startFrame": 313,
+              "endFrame": 326
+            },
+            {
+              "text": "out",
+              "startFrame": 326,
+              "endFrame": 330
+            }
+          ]
+        },
+        {
+          "text": "of the box",
+          "startFrame": 331,
+          "endFrame": 350,
+          "words": [
+            {
+              "text": "of",
+              "startFrame": 331,
+              "endFrame": 332
+            },
+            {
+              "text": "the",
+              "startFrame": 333,
+              "endFrame": 335
+            },
+            {
+              "text": "box",
+              "startFrame": 335,
+              "endFrame": 350
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

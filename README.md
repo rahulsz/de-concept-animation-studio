@@ -17,6 +17,7 @@ This studio provides **three complementary workflows** inside one shared engine:
 | `content/01-de-architecture-concepts` | `de-architecture-concepts` | `16:9` | **Motion Engine (8 Shots)** | OLTP Locks vs Replica + 8x JDBC, Apache Parquet Internals, Kafka Partitions + Watermarks, Schema Drift `_rescued_data`, Spark Shuffle vs Broadcast/Salting, Window Dedup + `MERGE INTO` + Deletion Vectors, SCD Type 2 + Semi-Additive 30x Trap, `dbt` Incremental + Spot Recovery + 6-Pillar DQ Gate |
 | `content/02-data-modeling-quick-template` | `data-modeling-quick-template` | `16:9` | **Motion JSON Templates (4 Scenes)** | Kimball Star vs Data Vault 2.0 vs OBT, Grain `1:N` Fan-Out Trap, `dbt` Incremental Lookback Merge, Modeling Checklist |
 | `content/03-left-join-where-reel` | `left-join-where-reel` | `9:16` | **Portrait Reel (`reel_myth_fix`)** | SQL `LEFT JOIN` predicate in `WHERE` vs `ON` trap + kinetic word captions + IG safe zones + `_cover.png` |
+| `content/04-excalidraw-native-icons-demo` | `excalidraw-native-icons-demo` | `16:9` | **Native Excalidraw + `75+` DE Icons** | Multi-color Excalidraw DE/AWS/Databricks/GCP/Fabric/Data Vault icons + animated `excalidraw_canvas` architecture diagram |
 
 ---
 
@@ -82,13 +83,16 @@ npm run preview
 │   ├── build_registry.py            # Generates src/videoRegistry.ts dynamically
 │   ├── render_video.py              # Code-aware SHA-256 scene cache + CRF 23 + cover PNG + --all
 │   ├── motion_check.py              # Verifies <= 3.0s static span (16:9 & 9:16) + contact strips
+│   ├── sync_excalidraw_icons.py     # Extracts MIT DE/Cloud icons from excalidraw-libraries
+│   ├── import_excalidraw_scene.py   # Converts .excalidraw files to excalidraw_canvas scenes
 │   ├── import_shorts_csv.py         # CSV backlog -> content/<slug>/storyboard.json generator
 │   └── preview_server.mjs           # Adaptive 16:9 / 9:16 chapter player + downloads + /api/videos
 └── src/
-    ├── motion/                      # Modular engine: timing, CameraRig, StrokeBox, Arrows, InteractiveCards, DataViz, DePrimitives
+    ├── motion/                      # Modular engine: timing, CameraRig, StrokeBox (hachure/solid), Arrows, InteractiveCards, DataViz, DePrimitives
     ├── films/                       # Custom choreographed multi-shot modules (CustomMotionPlayer)
     ├── components/
-    │   ├── sketch/                  # RoughJS boxes/arrows, theme, DeIcons (Spark, Kafka, Iceberg, Parquet, dbt, etc.)
+    │   ├── excalidraw/              # Native RoughJS + perfect-freehand Excalidraw element/icon renderer
+    │   ├── sketch/                  # 75+ DeIcons (Simple-Icons + Excalidraw packs), RoughJS boxes/arrows, theme
     │   └── portrait/                # PortraitShell (IG/Shorts safe zones) + KineticCaptions (word-pop pills)
     ├── templates/
     │   ├── *.tsx                    # 6 motion-powered 16:9 templates (CameraRig + StrokeBox + MotionHud)

@@ -7,11 +7,14 @@ import sb_v_02_data_modeling_quick_template from "../content/02-data-modeling-qu
 import tm_v_02_data_modeling_quick_template from "../content/02-data-modeling-quick-template/timings.json";
 import sb_v_03_left_join_where_reel from "../content/03-left-join-where-reel/storyboard.json";
 import tm_v_03_left_join_where_reel from "../content/03-left-join-where-reel/timings.json";
+import sb_v_04_excalidraw_native_icons_demo from "../content/04-excalidraw-native-icons-demo/storyboard.json";
+import tm_v_04_excalidraw_native_icons_demo from "../content/04-excalidraw-native-icons-demo/timings.json";
 
 export const VIDEO_REGISTRY: Record<string, RegisteredVideo> = {
   "de-architecture-concepts": { storyboard: sb_v_01_de_architecture_concepts as unknown as Storyboard, timings: tm_v_01_de_architecture_concepts as unknown as VideoTimings },
   "data-modeling-quick-template": { storyboard: sb_v_02_data_modeling_quick_template as unknown as Storyboard, timings: tm_v_02_data_modeling_quick_template as unknown as VideoTimings },
   "left-join-where-reel": { storyboard: sb_v_03_left_join_where_reel as unknown as Storyboard, timings: tm_v_03_left_join_where_reel as unknown as VideoTimings },
+  "excalidraw-native-icons-demo": { storyboard: sb_v_04_excalidraw_native_icons_demo as unknown as Storyboard, timings: tm_v_04_excalidraw_native_icons_demo as unknown as VideoTimings },
 };
 
-export const VIDEO_IDS: string[] = ["de-architecture-concepts", "data-modeling-quick-template", "left-join-where-reel"];
+export const VIDEO_IDS: string[] = ["de-architecture-concepts", "data-modeling-quick-template", "left-join-where-reel", "excalidraw-native-icons-demo"];

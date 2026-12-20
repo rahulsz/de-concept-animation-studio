@@ -4,6 +4,7 @@ import { CustomMotionPlayer } from "../films/CustomMotionPlayer";
 import { MotionHud } from "../motion/MotionHud";
 import { CodeDiffScene } from "./CodeDiffScene";
 import { ComparisonGridScene } from "./ComparisonGridScene";
+import { ExcalidrawCanvasScene } from "./ExcalidrawCanvasScene";
 import { GrainAndJoinScene } from "./GrainAndJoinScene";
 import { OverviewRoadmapScene } from "./OverviewRoadmapScene";
 import { PipelineFlowScene } from "./PipelineFlowScene";
@@ -16,6 +17,7 @@ import type {
   CodeDiffScenePayload,
   CompareGridScenePayload,
   CustomMotionScenePayload,
+  ExcalidrawCanvasScenePayload,
   GrainJoinScenePayload,
   OverviewScenePayload,
   PipelineScenePayload,
@@ -98,6 +100,8 @@ export const SceneRenderer: React.FC<{
         return <CodeDiffScene timing={timing} payload={scene.payload as CodeDiffScenePayload} />;
       case "compare_grid":
         return <ComparisonGridScene timing={timing} payload={scene.payload as CompareGridScenePayload} />;
+      case "excalidraw_canvas":
+        return <ExcalidrawCanvasScene timing={timing} payload={scene.payload as ExcalidrawCanvasScenePayload} />;
       case "recap":
         return <SummaryQuizScene timing={timing} payload={scene.payload as RecapScenePayload} />;
       default:

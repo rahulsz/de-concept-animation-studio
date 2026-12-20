@@ -15,6 +15,7 @@ Every JSON template now renders inside `CameraRig`, progressive `StrokeBox` draw
    - `"grain_join"`: Live `CameraRig` pan across tables + `DrawCrossX` red fan-out trap vs `DrawCheckMark` green fix
    - `"code_diff"`: Animated red anti-pattern vs green production SQL/PySpark lines + bottom rule strip
    - `"compare_grid"`: Multi-card comparison matrix with progressive cue highlights
+   - `"excalidraw_canvas"`: Native Excalidraw geometry (`diagram` JSON + `hachure`/`cross-hatch`/`freedraw`) layered with interactive DE/Cloud `iconStamps`. Convert any `.excalidraw` file using `npm run import:excalidraw -- --input diagram.excalidraw --output scene.json`
    - `"recap"`: Key takeaways (`DrawCheckMark`) + Q&A cards
 3. Add `"cues"` matching spoken phrases inside `"narration"` so cards highlight right as the narrator speaks them.
 4. Synthesize audio, lint, and render compressed MP4:
