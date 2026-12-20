@@ -1,0 +1,161 @@
+{
+  "videoId": "data-modeling-quick-template",
+  "title": "Data Modeling Paradigms — JSON Schema Quick Generator Demo",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+5%",
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "watermark": "DE Concept Studio",
+  "badge": "JSON Template Demo",
+  "undercurrents": "Kimball Star · Data Vault 2.0 · One Big Table (OBT) · Grain Rules",
+  "stages": [
+    { "label": "1. Paradigms", "tone": "blue" },
+    { "label": "2. Grain & Joins", "tone": "purple" },
+    { "label": "3. dbt Incremental", "tone": "teal" },
+    { "label": "4. Takeaways", "tone": "green" }
+  ],
+  "scenes": [
+    {
+      "id": "scene00",
+      "part": "TEMPLATE 01",
+      "stageIndex": 0,
+      "title": "Choosing a Warehouse Modeling Paradigm",
+      "kind": "overview",
+      "underlineTone": "blue",
+      "narration": "Three modeling patterns dominate analytical warehouses: Kimball Star Schemas for intuitive BI marts, Data Vault for raw enterprise auditability, and One Big Table for ultra-fast flat ML or dashboard scans.",
+      "cues": [
+        { "id": "s1", "match": "Kimball Star Schemas" },
+        { "id": "s2", "match": "Data Vault" },
+        { "id": "s3", "match": "One Big Table" }
+      ],
+      "payload": {
+        "banner": "Match your modeling paradigm to query ergonomics, lineage audit needs, and engine join cost.",
+        "cards": [
+          { "title": "Kimball Star Schema", "subtitle": "Facts + conformed Dimensions (Gold BI Marts)", "icon": "warehouse", "tone": "green", "cueId": "s1" },
+          { "title": "Data Vault 2.0", "subtitle": "Hubs + Links + Satellites (Full Historical Audit)", "icon": "shield", "tone": "purple", "cueId": "s2" },
+          { "title": "One Big Table (OBT)", "subtitle": "Pre-joined wide mart for zero-join OLAP / ML scans", "icon": "snowflake", "tone": "orange", "cueId": "s3" }
+        ],
+        "footerFormula": "Golden Rule: Always state exact table grain BEFORE picking columns or writing joins."
+      }
+    },
+    {
+      "id": "scene01",
+      "part": "TEMPLATE 02",
+      "stageIndex": 1,
+      "title": "Grain Mismatch & 1:N Join Fan-Out Trap",
+      "kind": "grain_join",
+      "underlineTone": "purple",
+      "narration": "Mixing an order-header fact with order-line items duplicates order-level shipping fees across every item. Keep separate facts per grain joined via conformed dimensions so totals never inflate.",
+      "cues": [
+        { "id": "bad", "match": "duplicates order level" },
+        { "id": "good", "match": "conformed dimensions" }
+      ],
+      "payload": {
+        "leftTable": {
+          "title": "order_headers (Grain: 1 Order)",
+          "headers": ["order_id", "customer_id", "shipping_usd"],
+          "rows": [
+            ["ORD-901", "CUST-42", "$20.00"]
+          ],
+          "tone": "blue",
+          "note": "Order-level shipping belongs at header grain",
+          "cueId": "bad"
+        },
+        "rightTable": {
+          "title": "order_lines (Grain: 1 Line Item)",
+          "headers": ["order_id", "line_no", "sku", "item_usd"],
+          "rows": [
+            ["ORD-901", "1", "SKU-A", "$50"],
+            ["ORD-901", "2", "SKU-B", "$30"],
+            ["ORD-901", "3", "SKU-C", "$40"]
+          ],
+          "tone": "orange",
+          "note": "1 Header joins to 3 Line Items (1:N)"
+        },
+        "badResult": {
+          "title": "Trap: Direct 1:N Join Inflates Totals 3x",
+          "body": "Joining order_headers directly into order_lines repeats $20 shipping three times -> $60 wrong!",
+          "formula": "SUM(shipping_usd) after 1:N join = $20 x 3 = $60 (WRONG)",
+          "cueId": "bad"
+        },
+        "goodResult": {
+          "title": "Fix: Separate Fact Tables + Conformed Dimensions",
+          "body": "Model fact_order_headers and fact_order_lines separately linked through dim_customer and dim_date.",
+          "formula": "SUM(fact_order_headers.shipping_usd) = $20 EXACT",
+          "headers": ["Fact Table", "Grain (1 Row)", "Key Measure"],
+          "rows": [
+            ["fact_order_headers", "1 Order", "shipping_usd ($20)"],
+            ["fact_order_lines", "1 Line Item", "item_usd ($120)"]
+          ],
+          "cueId": "good"
+        }
+      }
+    },
+    {
+      "id": "scene02",
+      "part": "TEMPLATE 03",
+      "stageIndex": 2,
+      "title": "Full Refresh vs dbt Incremental Merge Model",
+      "kind": "code_diff",
+      "underlineTone": "teal",
+      "narration": "Rebuilding billion-row tables every hour burns warehouse credits quickly. Switching to an incremental merge model processes only recent partitions while staying idempotent across reruns.",
+      "cues": [
+        { "id": "left", "match": "burns warehouse credits" },
+        { "id": "right", "match": "incremental merge" }
+      ],
+      "payload": {
+        "left": {
+          "title": "Anti-Pattern: Full Table Rebuild",
+          "language": "sql",
+          "lines": [
+            "{{ config(materialized='table') }}",
+            "SELECT * FROM raw_orders",
+            "-- Re-scans 5B historical rows every run!"
+          ],
+          "highlightLines": [1, 3],
+          "caption": "Scans entire warehouse table on every hourly schedule",
+          "cueId": "left"
+        },
+        "right": {
+          "title": "Production: Incremental Lookback Merge",
+          "language": "sql",
+          "lines": [
+            "{{ config(materialized='incremental', unique_key='order_id') }}",
+            "SELECT * FROM {{ ref('stg_orders') }}",
+            "{% if is_incremental() %}",
+            "  WHERE updated_at >= dateadd(day, -3, current_date())",
+            "{% endif %}"
+          ],
+          "highlightLines": [1, 4],
+          "caption": "Merges only changed keys inside 3-day late-arriving window",
+          "cueId": "right"
+        },
+        "ruleTakeaway": "Combine unique_key MERGE with a sliding lookback filter to catch late updates without full-table scans."
+      }
+    },
+    {
+      "id": "scene03",
+      "part": "TEMPLATE 04",
+      "stageIndex": 3,
+      "title": "Dimensional Modeling Engineering Checklist",
+      "kind": "recap",
+      "underlineTone": "green",
+      "narration": "Document grain explicitly, keep dimensions conformed across facts, tag semi-additive balances clearly, and enforce automated uniqueness plus referential integrity tests in CI.",
+      "cues": [],
+      "payload": {
+        "rulesTitle": "4 Non-Negotiable Warehouse Rules",
+        "rules": [
+          { "heading": "1. Declare Grain First", "detail": "Every fact table defines what one row represents.", "tone": "green" },
+          { "heading": "2. Separate Non-Additive & Semi-Additive", "detail": "Slice balances by latest date_sk; never sum balances across days.", "tone": "blue" },
+          { "heading": "3. SCD2 + Unknown (-1) Fallback", "detail": "Track historical dimension versions and guard orphan facts.", "tone": "purple" }
+        ],
+        "quizTitle": "Fast Architecture Review Prompts",
+        "questions": [
+          { "question": "Why does Data Vault feed a Kimball Gold mart instead of direct BI?", "answer": "Satellites and links need many joins; Gold Star schemas keep BI queries simple and fast." },
+          { "question": "When is One Big Table preferred?", "answer": "High-concurrency BI dashboards or ML feature tables on columnar engines." }
+        ]
+      }
+    }
+  ]
+}

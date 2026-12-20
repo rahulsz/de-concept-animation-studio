@@ -1,0 +1,129 @@
+{
+  "videoId": "de-architecture-concepts",
+  "title": "Modern Data Engineering Concepts — Interactive Whiteboard Guide",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+5%",
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "watermark": "DE Concept Studio",
+  "badge": "8 Core DE Patterns",
+  "undercurrents": "OLTP vs Replica · Parquet · Kafka Windows · Rescue · Skew · CDC MERGE · SCD2 · dbt & DQ",
+  "stages": [
+    { "label": "1. Storage", "tone": "blue" },
+    { "label": "2. Streaming", "tone": "teal" },
+    { "label": "3. Compute", "tone": "purple" },
+    { "label": "4. Modeling", "tone": "green" },
+    { "label": "5. Quality & Ops", "tone": "orange" }
+  ],
+  "scenes": [
+    {
+      "id": "scene00",
+      "part": "CONCEPT 01",
+      "stageIndex": 0,
+      "title": "OLTP Lock Contention vs Read Replica + 8x Parallel JDBC",
+      "kind": "custom_motion",
+      "underlineTone": "red",
+      "narration": "Never run analytical Spark scans against a live transactional primary database. Offload reads to a dedicated replica, split queries across eight parallel JDBC partitions, and commit atomically via staging markers.",
+      "cues": [
+        { "id": "replica", "match": "dedicated replica" }
+      ],
+      "payload": { "shotKey": "de01_oltp_vs_replica" }
+    },
+    {
+      "id": "scene01",
+      "part": "CONCEPT 02",
+      "stageIndex": 0,
+      "title": "Apache Parquet Internals: Dictionary, RLE & Footer Pushdown",
+      "kind": "custom_motion",
+      "underlineTone": "teal",
+      "narration": "Unlike row-based CSVs that read every byte, Parquet stores columns together using dictionary and run-length encoding. Query engines inspect footer min-max statistics first to skip irrelevant row groups cleanly.",
+      "cues": [
+        { "id": "pushdown", "match": "inspect footer" }
+      ],
+      "payload": { "shotKey": "de02_parquet_columnar" }
+    },
+    {
+      "id": "scene02",
+      "part": "CONCEPT 03",
+      "stageIndex": 1,
+      "title": "Kafka Partitions, Watermarks & Event-Time Windowing",
+      "kind": "custom_motion",
+      "underlineTone": "blue",
+      "narration": "In real-time streaming, events append with monotonic offsets per partition while watermarks track event-time progress. Choosing tumbling, sliding, or session windows controls how late data gets bounded and aggregated.",
+      "cues": [
+        { "id": "watermark", "match": "watermarks track" },
+        { "id": "windows", "match": "Choosing tumbling" }
+      ],
+      "payload": { "shotKey": "de03_kafka_watermark_windows" }
+    },
+    {
+      "id": "scene03",
+      "part": "CONCEPT 04",
+      "stageIndex": 1,
+      "title": "Schema Drift Rescue Mode vs Strict Schema Enforcement",
+      "kind": "custom_motion",
+      "underlineTone": "teal",
+      "narration": "When malformed text hits numeric columns, strict schema reads crash at two A.M., whereas rescue mode isolates drifted fields into rescued JSON payloads so clean data continues flowing into Silver.",
+      "cues": [
+        { "id": "crash", "match": "strict schema reads crash" },
+        { "id": "rescue", "match": "rescue mode isolates" }
+      ],
+      "payload": { "shotKey": "de04_schema_drift_rescue" }
+    },
+    {
+      "id": "scene04",
+      "part": "CONCEPT 05",
+      "stageIndex": 2,
+      "title": "Distributed Spark Shuffles, Broadcast Joins & Skew Salting",
+      "kind": "custom_motion",
+      "underlineTone": "red",
+      "narration": "Hot keys during wide shuffles overload a single executor until memory spills or fails. Applying broadcast joins, AQE skew splitting, or key salting spreads heavy partitions across workers evenly.",
+      "cues": [
+        { "id": "salting", "match": "broadcast joins" }
+      ],
+      "payload": { "shotKey": "de05_spark_shuffle_skew" }
+    },
+    {
+      "id": "scene05",
+      "part": "CONCEPT 06",
+      "stageIndex": 2,
+      "title": "Window Dedup, Idempotent CDC MERGE & Deletion Vectors",
+      "kind": "custom_motion",
+      "underlineTone": "purple",
+      "narration": "Deterministic row-number deduplication collapses retried duplicates first. Delta Lake and Iceberg apply MERGE INTO with timestamp guards and deletion vectors so updates avoid rewriting massive Parquet files.",
+      "cues": [
+        { "id": "dedup", "match": "collapses retried" },
+        { "id": "merge", "match": "apply MERGE INTO" }
+      ],
+      "payload": { "shotKey": "de06_cdc_dedup_merge" }
+    },
+    {
+      "id": "scene06",
+      "part": "CONCEPT 07",
+      "stageIndex": 3,
+      "title": "SCD Type 2 Versioned Dimensions & Semi-Additive Snapshot Trap",
+      "kind": "custom_motion",
+      "underlineTone": "green",
+      "narration": "Hash-based SCD Type 2 expires old dimension keys and appends new versions to preserve cost history. Meanwhile, daily balance snapshots are semi-additive and must slice by latest date key rather than summing across days.",
+      "cues": [
+        { "id": "scd2", "match": "expires old dimension" },
+        { "id": "slice", "match": "latest date key" }
+      ],
+      "payload": { "shotKey": "de07_scd2_semi_additive" }
+    },
+    {
+      "id": "scene07",
+      "part": "CONCEPT 08",
+      "stageIndex": 4,
+      "title": "dbt Incremental Lookback, Spot Retries & 6-Pillar DQ Gate",
+      "kind": "custom_motion",
+      "underlineTone": "orange",
+      "narration": "Idempotent dbt incremental models with three-day lookbacks let DAG orchestrators retry failed tasks safely, while a six-pillar quality gate blocks BI refreshes whenever source-to-target parity fails.",
+      "cues": [
+        { "id": "quality", "match": "six pillar quality" }
+      ],
+      "payload": { "shotKey": "de08_dbt_dq_orchestration" }
+    }
+  ]
+}

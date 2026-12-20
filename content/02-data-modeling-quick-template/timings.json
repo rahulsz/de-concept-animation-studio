@@ -1,0 +1,591 @@
+{
+  "videoId": "data-modeling-quick-template",
+  "title": "Data Modeling Paradigms \u2014 JSON Schema Quick Generator Demo",
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "totalDurationSec": 45.408,
+  "scenes": [
+    {
+      "id": "scene00",
+      "part": "TEMPLATE 01",
+      "stageIndex": 0,
+      "title": "Choosing a Warehouse Modeling Paradigm",
+      "audioFile": "audio/data-modeling-quick-template/scene00.mp3",
+      "narrationHash": "175bee98cd24a369",
+      "speechDurationSec": 12.456,
+      "durationSec": 12.906,
+      "durationInFrames": 387,
+      "cues": {
+        "s1": 3.326,
+        "s2": 6.064,
+        "s3": 8.695
+      },
+      "words": [
+        {
+          "text": "Three",
+          "startSec": 0.1,
+          "endSec": 0.41
+        },
+        {
+          "text": "modeling",
+          "startSec": 0.421,
+          "endSec": 0.838
+        },
+        {
+          "text": "patterns",
+          "startSec": 0.85,
+          "endSec": 1.314
+        },
+        {
+          "text": "dominate",
+          "startSec": 1.326,
+          "endSec": 1.814
+        },
+        {
+          "text": "analytical",
+          "startSec": 1.862,
+          "endSec": 2.374
+        },
+        {
+          "text": "warehouses",
+          "startSec": 2.386,
+          "endSec": 3.04
+        },
+        {
+          "text": "Kimball",
+          "startSec": 3.326,
+          "endSec": 3.683
+        },
+        {
+          "text": "Star",
+          "startSec": 3.695,
+          "endSec": 3.945
+        },
+        {
+          "text": "Schemas",
+          "startSec": 3.957,
+          "endSec": 4.398
+        },
+        {
+          "text": "for",
+          "startSec": 4.41,
+          "endSec": 4.54
+        },
+        {
+          "text": "intuitive",
+          "startSec": 4.552,
+          "endSec": 5.04
+        },
+        {
+          "text": "BI",
+          "startSec": 5.052,
+          "endSec": 5.35
+        },
+        {
+          "text": "marts",
+          "startSec": 5.362,
+          "endSec": 5.826
+        },
+        {
+          "text": "Data",
+          "startSec": 6.064,
+          "endSec": 6.302
+        },
+        {
+          "text": "Vault",
+          "startSec": 6.314,
+          "endSec": 6.552
+        },
+        {
+          "text": "for",
+          "startSec": 6.564,
+          "endSec": 6.719
+        },
+        {
+          "text": "raw",
+          "startSec": 6.731,
+          "endSec": 7.005
+        },
+        {
+          "text": "enterprise",
+          "startSec": 7.04,
+          "endSec": 7.576
+        },
+        {
+          "text": "auditability",
+          "startSec": 7.588,
+          "endSec": 8.279
+        },
+        {
+          "text": "and",
+          "startSec": 8.54,
+          "endSec": 8.683
+        },
+        {
+          "text": "One",
+          "startSec": 8.695,
+          "endSec": 8.886
+        },
+        {
+          "text": "Big",
+          "startSec": 8.898,
+          "endSec": 9.124
+        },
+        {
+          "text": "Table",
+          "startSec": 9.136,
+          "endSec": 9.445
+        },
+        {
+          "text": "for",
+          "startSec": 9.457,
+          "endSec": 9.624
+        },
+        {
+          "text": "ultra-fast",
+          "startSec": 9.636,
+          "endSec": 10.219
+        },
+        {
+          "text": "flat",
+          "startSec": 10.231,
+          "endSec": 10.529
+        },
+        {
+          "text": "ML",
+          "startSec": 10.54,
+          "endSec": 10.933
+        },
+        {
+          "text": "or",
+          "startSec": 10.957,
+          "endSec": 11.04
+        },
+        {
+          "text": "dashboard",
+          "startSec": 11.052,
+          "endSec": 11.552
+        },
+        {
+          "text": "scans",
+          "startSec": 11.564,
+          "endSec": 12.1
+        }
+      ]
+    },
+    {
+      "id": "scene01",
+      "part": "TEMPLATE 02",
+      "stageIndex": 1,
+      "title": "Grain Mismatch & 1:N Join Fan-Out Trap",
+      "audioFile": "audio/data-modeling-quick-template/scene01.mp3",
+      "narrationHash": "82155ef4648e0ca2",
+      "speechDurationSec": 10.656,
+      "durationSec": 11.106,
+      "durationInFrames": 333,
+      "cues": {
+        "bad": 2.6,
+        "good": 7.836
+      },
+      "words": [
+        {
+          "text": "Mixing",
+          "startSec": 0.1,
+          "endSec": 0.517
+        },
+        {
+          "text": "an",
+          "startSec": 0.529,
+          "endSec": 0.624
+        },
+        {
+          "text": "order-header",
+          "startSec": 0.636,
+          "endSec": 1.1
+        },
+        {
+          "text": "fact",
+          "startSec": 1.112,
+          "endSec": 1.481
+        },
+        {
+          "text": "with",
+          "startSec": 1.493,
+          "endSec": 1.636
+        },
+        {
+          "text": "order-line",
+          "startSec": 1.66,
+          "endSec": 2.231
+        },
+        {
+          "text": "items",
+          "startSec": 2.243,
+          "endSec": 2.588
+        },
+        {
+          "text": "duplicates",
+          "startSec": 2.6,
+          "endSec": 3.1
+        },
+        {
+          "text": "order-level",
+          "startSec": 3.136,
+          "endSec": 3.671
+        },
+        {
+          "text": "shipping",
+          "startSec": 3.683,
+          "endSec": 4.005
+        },
+        {
+          "text": "fees",
+          "startSec": 4.017,
+          "endSec": 4.302
+        },
+        {
+          "text": "across",
+          "startSec": 4.314,
+          "endSec": 4.719
+        },
+        {
+          "text": "every",
+          "startSec": 4.826,
+          "endSec": 5.064
+        },
+        {
+          "text": "item",
+          "startSec": 5.076,
+          "endSec": 5.386
+        },
+        {
+          "text": "Keep",
+          "startSec": 5.729,
+          "endSec": 5.99
+        },
+        {
+          "text": "separate",
+          "startSec": 6.002,
+          "endSec": 6.324
+        },
+        {
+          "text": "facts",
+          "startSec": 6.336,
+          "endSec": 6.705
+        },
+        {
+          "text": "per",
+          "startSec": 6.717,
+          "endSec": 6.883
+        },
+        {
+          "text": "grain",
+          "startSec": 6.895,
+          "endSec": 7.24
+        },
+        {
+          "text": "joined",
+          "startSec": 7.252,
+          "endSec": 7.574
+        },
+        {
+          "text": "via",
+          "startSec": 7.586,
+          "endSec": 7.824
+        },
+        {
+          "text": "conformed",
+          "startSec": 7.836,
+          "endSec": 8.336
+        },
+        {
+          "text": "dimensions",
+          "startSec": 8.348,
+          "endSec": 8.824
+        },
+        {
+          "text": "so",
+          "startSec": 8.871,
+          "endSec": 9.014
+        },
+        {
+          "text": "totals",
+          "startSec": 9.026,
+          "endSec": 9.467
+        },
+        {
+          "text": "never",
+          "startSec": 9.479,
+          "endSec": 9.788
+        },
+        {
+          "text": "inflate",
+          "startSec": 9.8,
+          "endSec": 10.312
+        }
+      ]
+    },
+    {
+      "id": "scene02",
+      "part": "TEMPLATE 03",
+      "stageIndex": 2,
+      "title": "Full Refresh vs dbt Incremental Merge Model",
+      "audioFile": "audio/data-modeling-quick-template/scene02.mp3",
+      "narrationHash": "3fa95535d42642fe",
+      "speechDurationSec": 10.128,
+      "durationSec": 10.578,
+      "durationInFrames": 317,
+      "cues": {
+        "left": 2.183,
+        "right": 4.681
+      },
+      "words": [
+        {
+          "text": "Rebuilding",
+          "startSec": 0.1,
+          "endSec": 0.636
+        },
+        {
+          "text": "billion-row",
+          "startSec": 0.648,
+          "endSec": 1.136
+        },
+        {
+          "text": "tables",
+          "startSec": 1.148,
+          "endSec": 1.576
+        },
+        {
+          "text": "every",
+          "startSec": 1.636,
+          "endSec": 1.886
+        },
+        {
+          "text": "hour",
+          "startSec": 1.898,
+          "endSec": 2.171
+        },
+        {
+          "text": "burns",
+          "startSec": 2.183,
+          "endSec": 2.469
+        },
+        {
+          "text": "warehouse",
+          "startSec": 2.481,
+          "endSec": 2.933
+        },
+        {
+          "text": "credits",
+          "startSec": 2.945,
+          "endSec": 3.243
+        },
+        {
+          "text": "quickly",
+          "startSec": 3.255,
+          "endSec": 3.659
+        },
+        {
+          "text": "Switching",
+          "startSec": 4.002,
+          "endSec": 4.479
+        },
+        {
+          "text": "to",
+          "startSec": 4.49,
+          "endSec": 4.562
+        },
+        {
+          "text": "an",
+          "startSec": 4.574,
+          "endSec": 4.669
+        },
+        {
+          "text": "incremental",
+          "startSec": 4.681,
+          "endSec": 5.24
+        },
+        {
+          "text": "merge",
+          "startSec": 5.252,
+          "endSec": 5.49
+        },
+        {
+          "text": "model",
+          "startSec": 5.502,
+          "endSec": 5.8
+        },
+        {
+          "text": "processes",
+          "startSec": 5.812,
+          "endSec": 6.502
+        },
+        {
+          "text": "only",
+          "startSec": 6.538,
+          "endSec": 6.848
+        },
+        {
+          "text": "recent",
+          "startSec": 6.86,
+          "endSec": 7.169
+        },
+        {
+          "text": "partitions",
+          "startSec": 7.181,
+          "endSec": 7.681
+        },
+        {
+          "text": "while",
+          "startSec": 7.693,
+          "endSec": 7.836
+        },
+        {
+          "text": "staying",
+          "startSec": 7.848,
+          "endSec": 8.205
+        },
+        {
+          "text": "idempotent",
+          "startSec": 8.217,
+          "endSec": 8.86
+        },
+        {
+          "text": "across",
+          "startSec": 8.871,
+          "endSec": 9.217
+        },
+        {
+          "text": "reruns",
+          "startSec": 9.229,
+          "endSec": 9.776
+        }
+      ]
+    },
+    {
+      "id": "scene03",
+      "part": "TEMPLATE 04",
+      "stageIndex": 3,
+      "title": "Dimensional Modeling Engineering Checklist",
+      "audioFile": "audio/data-modeling-quick-template/scene03.mp3",
+      "narrationHash": "c5cccec68034088e",
+      "speechDurationSec": 10.368,
+      "durationSec": 10.818,
+      "durationInFrames": 325,
+      "cues": {},
+      "words": [
+        {
+          "text": "Document",
+          "startSec": 0.1,
+          "endSec": 0.588
+        },
+        {
+          "text": "grain",
+          "startSec": 0.6,
+          "endSec": 0.826
+        },
+        {
+          "text": "explicitly",
+          "startSec": 0.838,
+          "endSec": 1.529
+        },
+        {
+          "text": "keep",
+          "startSec": 1.719,
+          "endSec": 1.945
+        },
+        {
+          "text": "dimensions",
+          "startSec": 1.957,
+          "endSec": 2.398
+        },
+        {
+          "text": "conformed",
+          "startSec": 2.41,
+          "endSec": 2.886
+        },
+        {
+          "text": "across",
+          "startSec": 2.898,
+          "endSec": 3.255
+        },
+        {
+          "text": "facts",
+          "startSec": 3.267,
+          "endSec": 3.755
+        },
+        {
+          "text": "tag",
+          "startSec": 4.052,
+          "endSec": 4.374
+        },
+        {
+          "text": "semi-additive",
+          "startSec": 4.386,
+          "endSec": 5.064
+        },
+        {
+          "text": "balances",
+          "startSec": 5.076,
+          "endSec": 5.564
+        },
+        {
+          "text": "clearly",
+          "startSec": 5.576,
+          "endSec": 6.052
+        },
+        {
+          "text": "and",
+          "startSec": 6.314,
+          "endSec": 6.421
+        },
+        {
+          "text": "enforce",
+          "startSec": 6.433,
+          "endSec": 6.874
+        },
+        {
+          "text": "automated",
+          "startSec": 6.921,
+          "endSec": 7.386
+        },
+        {
+          "text": "uniqueness",
+          "startSec": 7.398,
+          "endSec": 7.898
+        },
+        {
+          "text": "plus",
+          "startSec": 7.91,
+          "endSec": 8.195
+        },
+        {
+          "text": "referential",
+          "startSec": 8.207,
+          "endSec": 8.719
+        },
+        {
+          "text": "integrity",
+          "startSec": 8.731,
+          "endSec": 9.243
+        },
+        {
+          "text": "tests",
+          "startSec": 9.255,
+          "endSec": 9.54
+        },
+        {
+          "text": "in",
+          "startSec": 9.552,
+          "endSec": 9.648
+        },
+        {
+          "text": "CI",
+          "startSec": 9.66,
+          "endSec": 10.029
+        }
+      ]
+    }
+  ]
+}

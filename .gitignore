@@ -1,0 +1,15 @@
+node_modules/
+.venv/
+.cache/
+.remotion-public/
+out/
+public/audio/
+content/*/audio/
+content/*/.cache/
+content/*/_staged_public/
+content/*/.keyframes/
+*.tmp.mp4
+scripts/__pycache__/
+__pycache__/
+.DS_Store
+Thumbs.db

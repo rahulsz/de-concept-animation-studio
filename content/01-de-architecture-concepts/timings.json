@@ -1,0 +1,1292 @@
+{
+  "videoId": "de-architecture-concepts",
+  "title": "Modern Data Engineering Concepts \u2014 Interactive Whiteboard Guide",
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "totalDurationSec": 100.56,
+  "scenes": [
+    {
+      "id": "scene00",
+      "part": "CONCEPT 01",
+      "stageIndex": 0,
+      "title": "OLTP Lock Contention vs Read Replica + 8x Parallel JDBC",
+      "audioFile": "audio/de-architecture-concepts/scene00.mp3",
+      "narrationHash": "0400c62c6bd0196e",
+      "speechDurationSec": 13.584,
+      "durationSec": 14.034,
+      "durationInFrames": 421,
+      "cues": {
+        "replica": 6.157
+      },
+      "words": [
+        {
+          "text": "Never",
+          "startSec": 0.1,
+          "endSec": 0.457
+        },
+        {
+          "text": "run",
+          "startSec": 0.469,
+          "endSec": 0.707
+        },
+        {
+          "text": "analytical",
+          "startSec": 0.719,
+          "endSec": 1.243
+        },
+        {
+          "text": "Spark",
+          "startSec": 1.255,
+          "endSec": 1.588
+        },
+        {
+          "text": "scans",
+          "startSec": 1.6,
+          "endSec": 2.04
+        },
+        {
+          "text": "against",
+          "startSec": 2.064,
+          "endSec": 2.421
+        },
+        {
+          "text": "a",
+          "startSec": 2.433,
+          "endSec": 2.469
+        },
+        {
+          "text": "live",
+          "startSec": 2.481,
+          "endSec": 2.898
+        },
+        {
+          "text": "transactional",
+          "startSec": 2.91,
+          "endSec": 3.719
+        },
+        {
+          "text": "primary",
+          "startSec": 3.731,
+          "endSec": 4.195
+        },
+        {
+          "text": "database",
+          "startSec": 4.207,
+          "endSec": 4.814
+        },
+        {
+          "text": "Offload",
+          "startSec": 5.157,
+          "endSec": 5.705
+        },
+        {
+          "text": "reads",
+          "startSec": 5.717,
+          "endSec": 5.943
+        },
+        {
+          "text": "to",
+          "startSec": 5.955,
+          "endSec": 6.05
+        },
+        {
+          "text": "a",
+          "startSec": 6.062,
+          "endSec": 6.145
+        },
+        {
+          "text": "dedicated",
+          "startSec": 6.157,
+          "endSec": 6.693
+        },
+        {
+          "text": "replica",
+          "startSec": 6.705,
+          "endSec": 7.157
+        },
+        {
+          "text": "split",
+          "startSec": 7.479,
+          "endSec": 7.74
+        },
+        {
+          "text": "queries",
+          "startSec": 7.752,
+          "endSec": 8.169
+        },
+        {
+          "text": "across",
+          "startSec": 8.181,
+          "endSec": 8.657
+        },
+        {
+          "text": "eight",
+          "startSec": 8.788,
+          "endSec": 8.967
+        },
+        {
+          "text": "parallel",
+          "startSec": 8.979,
+          "endSec": 9.467
+        },
+        {
+          "text": "JDBC",
+          "startSec": 9.479,
+          "endSec": 10.217
+        },
+        {
+          "text": "partitions",
+          "startSec": 10.229,
+          "endSec": 10.871
+        },
+        {
+          "text": "and",
+          "startSec": 11.121,
+          "endSec": 11.229
+        },
+        {
+          "text": "commit",
+          "startSec": 11.24,
+          "endSec": 11.562
+        },
+        {
+          "text": "atomically",
+          "startSec": 11.574,
+          "endSec": 12.05
+        },
+        {
+          "text": "via",
+          "startSec": 12.062,
+          "endSec": 12.312
+        },
+        {
+          "text": "staging",
+          "startSec": 12.324,
+          "endSec": 12.705
+        },
+        {
+          "text": "markers",
+          "startSec": 12.717,
+          "endSec": 13.24
+        }
+      ]
+    },
+    {
+      "id": "scene01",
+      "part": "CONCEPT 02",
+      "stageIndex": 0,
+      "title": "Apache Parquet Internals: Dictionary, RLE & Footer Pushdown",
+      "audioFile": "audio/de-architecture-concepts/scene01.mp3",
+      "narrationHash": "5e0ad3d28be6e5ce",
+      "speechDurationSec": 11.592,
+      "durationSec": 12.042,
+      "durationInFrames": 361,
+      "cues": {
+        "pushdown": 7.431
+      },
+      "words": [
+        {
+          "text": "Unlike",
+          "startSec": 0.1,
+          "endSec": 0.529
+        },
+        {
+          "text": "row-based",
+          "startSec": 0.54,
+          "endSec": 0.993
+        },
+        {
+          "text": "CSVs",
+          "startSec": 1.005,
+          "endSec": 1.505
+        },
+        {
+          "text": "that",
+          "startSec": 1.517,
+          "endSec": 1.683
+        },
+        {
+          "text": "read",
+          "startSec": 1.695,
+          "endSec": 1.91
+        },
+        {
+          "text": "every",
+          "startSec": 1.981,
+          "endSec": 2.219
+        },
+        {
+          "text": "byte",
+          "startSec": 2.231,
+          "endSec": 2.505
+        },
+        {
+          "text": "Parquet",
+          "startSec": 2.814,
+          "endSec": 3.183
+        },
+        {
+          "text": "stores",
+          "startSec": 3.195,
+          "endSec": 3.564
+        },
+        {
+          "text": "columns",
+          "startSec": 3.576,
+          "endSec": 4.029
+        },
+        {
+          "text": "together",
+          "startSec": 4.04,
+          "endSec": 4.433
+        },
+        {
+          "text": "using",
+          "startSec": 4.445,
+          "endSec": 4.767
+        },
+        {
+          "text": "dictionary",
+          "startSec": 4.779,
+          "endSec": 5.35
+        },
+        {
+          "text": "and",
+          "startSec": 5.362,
+          "endSec": 5.493
+        },
+        {
+          "text": "run-length",
+          "startSec": 5.505,
+          "endSec": 5.933
+        },
+        {
+          "text": "encoding",
+          "startSec": 5.945,
+          "endSec": 6.386
+        },
+        {
+          "text": "Query",
+          "startSec": 6.729,
+          "endSec": 7.133
+        },
+        {
+          "text": "engines",
+          "startSec": 7.145,
+          "endSec": 7.419
+        },
+        {
+          "text": "inspect",
+          "startSec": 7.431,
+          "endSec": 7.871
+        },
+        {
+          "text": "footer",
+          "startSec": 7.883,
+          "endSec": 8.086
+        },
+        {
+          "text": "min-max",
+          "startSec": 8.098,
+          "endSec": 8.514
+        },
+        {
+          "text": "statistics",
+          "startSec": 8.526,
+          "endSec": 9.074
+        },
+        {
+          "text": "first",
+          "startSec": 9.086,
+          "endSec": 9.467
+        },
+        {
+          "text": "to",
+          "startSec": 9.479,
+          "endSec": 9.55
+        },
+        {
+          "text": "skip",
+          "startSec": 9.562,
+          "endSec": 9.86
+        },
+        {
+          "text": "irrelevant",
+          "startSec": 9.871,
+          "endSec": 10.264
+        },
+        {
+          "text": "row",
+          "startSec": 10.276,
+          "endSec": 10.479
+        },
+        {
+          "text": "groups",
+          "startSec": 10.49,
+          "endSec": 10.788
+        },
+        {
+          "text": "cleanly",
+          "startSec": 10.8,
+          "endSec": 11.24
+        }
+      ]
+    },
+    {
+      "id": "scene02",
+      "part": "CONCEPT 03",
+      "stageIndex": 1,
+      "title": "Kafka Partitions, Watermarks & Event-Time Windowing",
+      "audioFile": "audio/de-architecture-concepts/scene02.mp3",
+      "narrationHash": "0ded0130c41da4ef",
+      "speechDurationSec": 11.928,
+      "durationSec": 12.378,
+      "durationInFrames": 371,
+      "cues": {
+        "watermark": 4.017,
+        "windows": 6.312
+      },
+      "words": [
+        {
+          "text": "In",
+          "startSec": 0.1,
+          "endSec": 0.29
+        },
+        {
+          "text": "real-time",
+          "startSec": 0.302,
+          "endSec": 0.707
+        },
+        {
+          "text": "streaming",
+          "startSec": 0.719,
+          "endSec": 1.231
+        },
+        {
+          "text": "events",
+          "startSec": 1.338,
+          "endSec": 1.6
+        },
+        {
+          "text": "append",
+          "startSec": 1.612,
+          "endSec": 1.91
+        },
+        {
+          "text": "with",
+          "startSec": 1.921,
+          "endSec": 2.029
+        },
+        {
+          "text": "monotonic",
+          "startSec": 2.04,
+          "endSec": 2.683
+        },
+        {
+          "text": "offsets",
+          "startSec": 2.695,
+          "endSec": 3.136
+        },
+        {
+          "text": "per",
+          "startSec": 3.148,
+          "endSec": 3.291
+        },
+        {
+          "text": "partition",
+          "startSec": 3.302,
+          "endSec": 3.779
+        },
+        {
+          "text": "while",
+          "startSec": 3.79,
+          "endSec": 4.005
+        },
+        {
+          "text": "watermarks",
+          "startSec": 4.017,
+          "endSec": 4.552
+        },
+        {
+          "text": "track",
+          "startSec": 4.564,
+          "endSec": 4.886
+        },
+        {
+          "text": "event-time",
+          "startSec": 4.898,
+          "endSec": 5.35
+        },
+        {
+          "text": "progress",
+          "startSec": 5.362,
+          "endSec": 5.969
+        },
+        {
+          "text": "Choosing",
+          "startSec": 6.312,
+          "endSec": 6.729
+        },
+        {
+          "text": "tumbling",
+          "startSec": 6.74,
+          "endSec": 7.24
+        },
+        {
+          "text": "sliding",
+          "startSec": 7.419,
+          "endSec": 7.967
+        },
+        {
+          "text": "or",
+          "startSec": 8.05,
+          "endSec": 8.133
+        },
+        {
+          "text": "session",
+          "startSec": 8.145,
+          "endSec": 8.538
+        },
+        {
+          "text": "windows",
+          "startSec": 8.55,
+          "endSec": 8.883
+        },
+        {
+          "text": "controls",
+          "startSec": 8.895,
+          "endSec": 9.383
+        },
+        {
+          "text": "how",
+          "startSec": 9.395,
+          "endSec": 9.538
+        },
+        {
+          "text": "late",
+          "startSec": 9.55,
+          "endSec": 9.824
+        },
+        {
+          "text": "data",
+          "startSec": 9.836,
+          "endSec": 10.098
+        },
+        {
+          "text": "gets",
+          "startSec": 10.11,
+          "endSec": 10.312
+        },
+        {
+          "text": "bounded",
+          "startSec": 10.324,
+          "endSec": 10.752
+        },
+        {
+          "text": "and",
+          "startSec": 10.836,
+          "endSec": 10.931
+        },
+        {
+          "text": "aggregated",
+          "startSec": 10.943,
+          "endSec": 11.574
+        }
+      ]
+    },
+    {
+      "id": "scene03",
+      "part": "CONCEPT 04",
+      "stageIndex": 1,
+      "title": "Schema Drift Rescue Mode vs Strict Schema Enforcement",
+      "audioFile": "audio/de-architecture-concepts/scene03.mp3",
+      "narrationHash": "094bd9ebebea7a18",
+      "speechDurationSec": 11.016,
+      "durationSec": 11.466,
+      "durationInFrames": 344,
+      "cues": {
+        "crash": 2.207,
+        "rescue": 4.671
+      },
+      "words": [
+        {
+          "text": "When",
+          "startSec": 0.1,
+          "endSec": 0.267
+        },
+        {
+          "text": "malformed",
+          "startSec": 0.279,
+          "endSec": 0.743
+        },
+        {
+          "text": "text",
+          "startSec": 0.755,
+          "endSec": 1.005
+        },
+        {
+          "text": "hits",
+          "startSec": 1.017,
+          "endSec": 1.183
+        },
+        {
+          "text": "numeric",
+          "startSec": 1.195,
+          "endSec": 1.505
+        },
+        {
+          "text": "columns",
+          "startSec": 1.517,
+          "endSec": 2.029
+        },
+        {
+          "text": "strict",
+          "startSec": 2.207,
+          "endSec": 2.481
+        },
+        {
+          "text": "schema",
+          "startSec": 2.493,
+          "endSec": 2.838
+        },
+        {
+          "text": "reads",
+          "startSec": 2.85,
+          "endSec": 3.124
+        },
+        {
+          "text": "crash",
+          "startSec": 3.136,
+          "endSec": 3.481
+        },
+        {
+          "text": "at",
+          "startSec": 3.493,
+          "endSec": 3.564
+        },
+        {
+          "text": "two",
+          "startSec": 3.576,
+          "endSec": 3.79
+        },
+        {
+          "text": "A.M.",
+          "startSec": 3.802,
+          "endSec": 4.1
+        },
+        {
+          "text": "whereas",
+          "startSec": 4.386,
+          "endSec": 4.659
+        },
+        {
+          "text": "rescue",
+          "startSec": 4.671,
+          "endSec": 5.017
+        },
+        {
+          "text": "mode",
+          "startSec": 5.029,
+          "endSec": 5.302
+        },
+        {
+          "text": "isolates",
+          "startSec": 5.326,
+          "endSec": 5.826
+        },
+        {
+          "text": "drifted",
+          "startSec": 5.838,
+          "endSec": 6.207
+        },
+        {
+          "text": "fields",
+          "startSec": 6.219,
+          "endSec": 6.564
+        },
+        {
+          "text": "into",
+          "startSec": 6.576,
+          "endSec": 6.779
+        },
+        {
+          "text": "rescued",
+          "startSec": 6.79,
+          "endSec": 7.207
+        },
+        {
+          "text": "JSON",
+          "startSec": 7.219,
+          "endSec": 7.671
+        },
+        {
+          "text": "payloads",
+          "startSec": 7.683,
+          "endSec": 8.231
+        },
+        {
+          "text": "so",
+          "startSec": 8.374,
+          "endSec": 8.529
+        },
+        {
+          "text": "clean",
+          "startSec": 8.54,
+          "endSec": 8.886
+        },
+        {
+          "text": "data",
+          "startSec": 8.898,
+          "endSec": 9.171
+        },
+        {
+          "text": "continues",
+          "startSec": 9.183,
+          "endSec": 9.695
+        },
+        {
+          "text": "flowing",
+          "startSec": 9.707,
+          "endSec": 10.029
+        },
+        {
+          "text": "into",
+          "startSec": 10.04,
+          "endSec": 10.171
+        },
+        {
+          "text": "Silver",
+          "startSec": 10.183,
+          "endSec": 10.671
+        }
+      ]
+    },
+    {
+      "id": "scene04",
+      "part": "CONCEPT 05",
+      "stageIndex": 2,
+      "title": "Distributed Spark Shuffles, Broadcast Joins & Skew Salting",
+      "audioFile": "audio/de-architecture-concepts/scene04.mp3",
+      "narrationHash": "47320a8c2d94633a",
+      "speechDurationSec": 11.616,
+      "durationSec": 12.066,
+      "durationInFrames": 362,
+      "cues": {
+        "salting": 5.562
+      },
+      "words": [
+        {
+          "text": "Hot",
+          "startSec": 0.1,
+          "endSec": 0.362
+        },
+        {
+          "text": "keys",
+          "startSec": 0.374,
+          "endSec": 0.612
+        },
+        {
+          "text": "during",
+          "startSec": 0.624,
+          "endSec": 0.886
+        },
+        {
+          "text": "wide",
+          "startSec": 0.898,
+          "endSec": 1.183
+        },
+        {
+          "text": "shuffles",
+          "startSec": 1.195,
+          "endSec": 1.624
+        },
+        {
+          "text": "overload",
+          "startSec": 1.636,
+          "endSec": 2.029
+        },
+        {
+          "text": "a",
+          "startSec": 2.04,
+          "endSec": 2.1
+        },
+        {
+          "text": "single",
+          "startSec": 2.112,
+          "endSec": 2.493
+        },
+        {
+          "text": "executor",
+          "startSec": 2.505,
+          "endSec": 3.088
+        },
+        {
+          "text": "until",
+          "startSec": 3.112,
+          "endSec": 3.374
+        },
+        {
+          "text": "memory",
+          "startSec": 3.386,
+          "endSec": 3.719
+        },
+        {
+          "text": "spills",
+          "startSec": 3.731,
+          "endSec": 4.112
+        },
+        {
+          "text": "or",
+          "startSec": 4.124,
+          "endSec": 4.207
+        },
+        {
+          "text": "fails",
+          "startSec": 4.219,
+          "endSec": 4.755
+        },
+        {
+          "text": "Applying",
+          "startSec": 5.098,
+          "endSec": 5.55
+        },
+        {
+          "text": "broadcast",
+          "startSec": 5.562,
+          "endSec": 6.145
+        },
+        {
+          "text": "joins",
+          "startSec": 6.157,
+          "endSec": 6.609
+        },
+        {
+          "text": "AQE",
+          "startSec": 6.883,
+          "endSec": 7.145
+        },
+        {
+          "text": "skew",
+          "startSec": 7.157,
+          "endSec": 7.455
+        },
+        {
+          "text": "splitting",
+          "startSec": 7.467,
+          "endSec": 7.871
+        },
+        {
+          "text": "or",
+          "startSec": 8.181,
+          "endSec": 8.264
+        },
+        {
+          "text": "key",
+          "startSec": 8.276,
+          "endSec": 8.49
+        },
+        {
+          "text": "salting",
+          "startSec": 8.502,
+          "endSec": 8.871
+        },
+        {
+          "text": "spreads",
+          "startSec": 8.883,
+          "endSec": 9.217
+        },
+        {
+          "text": "heavy",
+          "startSec": 9.229,
+          "endSec": 9.467
+        },
+        {
+          "text": "partitions",
+          "startSec": 9.479,
+          "endSec": 9.967
+        },
+        {
+          "text": "across",
+          "startSec": 9.979,
+          "endSec": 10.324
+        },
+        {
+          "text": "workers",
+          "startSec": 10.336,
+          "endSec": 10.752
+        },
+        {
+          "text": "evenly",
+          "startSec": 10.812,
+          "endSec": 11.252
+        }
+      ]
+    },
+    {
+      "id": "scene05",
+      "part": "CONCEPT 06",
+      "stageIndex": 2,
+      "title": "Window Dedup, Idempotent CDC MERGE & Deletion Vectors",
+      "audioFile": "audio/de-architecture-concepts/scene05.mp3",
+      "narrationHash": "2e6d07b83a9566a7",
+      "speechDurationSec": 12.024,
+      "durationSec": 12.474,
+      "durationInFrames": 374,
+      "cues": {
+        "dedup": 2.029,
+        "merge": 5.705
+      },
+      "words": [
+        {
+          "text": "Deterministic",
+          "startSec": 0.1,
+          "endSec": 0.862
+        },
+        {
+          "text": "row-number",
+          "startSec": 0.874,
+          "endSec": 1.267
+        },
+        {
+          "text": "deduplication",
+          "startSec": 1.279,
+          "endSec": 2.005
+        },
+        {
+          "text": "collapses",
+          "startSec": 2.029,
+          "endSec": 2.612
+        },
+        {
+          "text": "retried",
+          "startSec": 2.624,
+          "endSec": 3.112
+        },
+        {
+          "text": "duplicates",
+          "startSec": 3.124,
+          "endSec": 3.6
+        },
+        {
+          "text": "first",
+          "startSec": 3.612,
+          "endSec": 4.124
+        },
+        {
+          "text": "Delta",
+          "startSec": 4.467,
+          "endSec": 4.812
+        },
+        {
+          "text": "Lake",
+          "startSec": 4.824,
+          "endSec": 5.074
+        },
+        {
+          "text": "and",
+          "startSec": 5.086,
+          "endSec": 5.217
+        },
+        {
+          "text": "Iceberg",
+          "startSec": 5.229,
+          "endSec": 5.693
+        },
+        {
+          "text": "apply",
+          "startSec": 5.705,
+          "endSec": 6.038
+        },
+        {
+          "text": "MERGE",
+          "startSec": 6.05,
+          "endSec": 6.419
+        },
+        {
+          "text": "INTO",
+          "startSec": 6.443,
+          "endSec": 6.621
+        },
+        {
+          "text": "with",
+          "startSec": 6.633,
+          "endSec": 6.764
+        },
+        {
+          "text": "timestamp",
+          "startSec": 6.776,
+          "endSec": 7.324
+        },
+        {
+          "text": "guards",
+          "startSec": 7.336,
+          "endSec": 7.681
+        },
+        {
+          "text": "and",
+          "startSec": 7.693,
+          "endSec": 7.812
+        },
+        {
+          "text": "deletion",
+          "startSec": 7.824,
+          "endSec": 8.229
+        },
+        {
+          "text": "vectors",
+          "startSec": 8.24,
+          "endSec": 8.681
+        },
+        {
+          "text": "so",
+          "startSec": 8.824,
+          "endSec": 9.026
+        },
+        {
+          "text": "updates",
+          "startSec": 9.038,
+          "endSec": 9.395
+        },
+        {
+          "text": "avoid",
+          "startSec": 9.419,
+          "endSec": 9.812
+        },
+        {
+          "text": "rewriting",
+          "startSec": 9.824,
+          "endSec": 10.3
+        },
+        {
+          "text": "massive",
+          "startSec": 10.312,
+          "endSec": 10.681
+        },
+        {
+          "text": "Parquet",
+          "startSec": 10.693,
+          "endSec": 11.121
+        },
+        {
+          "text": "files",
+          "startSec": 11.133,
+          "endSec": 11.681
+        }
+      ]
+    },
+    {
+      "id": "scene06",
+      "part": "CONCEPT 07",
+      "stageIndex": 3,
+      "title": "SCD Type 2 Versioned Dimensions & Semi-Additive Snapshot Trap",
+      "audioFile": "audio/de-architecture-concepts/scene06.mp3",
+      "narrationHash": "feb9f0e61142fa16",
+      "speechDurationSec": 13.08,
+      "durationSec": 13.53,
+      "durationInFrames": 406,
+      "cues": {
+        "scd2": 0.0,
+        "slice": 10.276
+      },
+      "words": [
+        {
+          "text": "Hash-based",
+          "startSec": 0.1,
+          "endSec": 0.743
+        },
+        {
+          "text": "SCD",
+          "startSec": 0.755,
+          "endSec": 1.255
+        },
+        {
+          "text": "Type",
+          "startSec": 1.267,
+          "endSec": 1.54
+        },
+        {
+          "text": "2 expires old dimension keys",
+          "startSec": 1.552,
+          "endSec": 3.267
+        },
+        {
+          "text": "and",
+          "startSec": 3.279,
+          "endSec": 3.421
+        },
+        {
+          "text": "appends",
+          "startSec": 3.433,
+          "endSec": 3.814
+        },
+        {
+          "text": "new",
+          "startSec": 3.826,
+          "endSec": 4.04
+        },
+        {
+          "text": "versions",
+          "startSec": 4.052,
+          "endSec": 4.481
+        },
+        {
+          "text": "to",
+          "startSec": 4.493,
+          "endSec": 4.576
+        },
+        {
+          "text": "preserve",
+          "startSec": 4.588,
+          "endSec": 5.005
+        },
+        {
+          "text": "cost",
+          "startSec": 5.017,
+          "endSec": 5.362
+        },
+        {
+          "text": "history",
+          "startSec": 5.374,
+          "endSec": 5.814
+        },
+        {
+          "text": "Meanwhile",
+          "startSec": 6.157,
+          "endSec": 6.836
+        },
+        {
+          "text": "daily",
+          "startSec": 7.026,
+          "endSec": 7.312
+        },
+        {
+          "text": "balance",
+          "startSec": 7.324,
+          "endSec": 7.681
+        },
+        {
+          "text": "snapshots",
+          "startSec": 7.693,
+          "endSec": 8.3
+        },
+        {
+          "text": "are",
+          "startSec": 8.312,
+          "endSec": 8.407
+        },
+        {
+          "text": "semi-additive",
+          "startSec": 8.419,
+          "endSec": 9.229
+        },
+        {
+          "text": "and",
+          "startSec": 9.371,
+          "endSec": 9.455
+        },
+        {
+          "text": "must",
+          "startSec": 9.467,
+          "endSec": 9.717
+        },
+        {
+          "text": "slice",
+          "startSec": 9.729,
+          "endSec": 10.121
+        },
+        {
+          "text": "by",
+          "startSec": 10.133,
+          "endSec": 10.264
+        },
+        {
+          "text": "latest",
+          "startSec": 10.276,
+          "endSec": 10.669
+        },
+        {
+          "text": "date",
+          "startSec": 10.681,
+          "endSec": 10.848
+        },
+        {
+          "text": "key",
+          "startSec": 10.86,
+          "endSec": 11.205
+        },
+        {
+          "text": "rather",
+          "startSec": 11.24,
+          "endSec": 11.514
+        },
+        {
+          "text": "than",
+          "startSec": 11.526,
+          "endSec": 11.645
+        },
+        {
+          "text": "summing",
+          "startSec": 11.657,
+          "endSec": 11.979
+        },
+        {
+          "text": "across",
+          "startSec": 11.99,
+          "endSec": 12.336
+        },
+        {
+          "text": "days",
+          "startSec": 12.348,
+          "endSec": 12.729
+        }
+      ]
+    },
+    {
+      "id": "scene07",
+      "part": "CONCEPT 08",
+      "stageIndex": 4,
+      "title": "dbt Incremental Lookback, Spot Retries & 6-Pillar DQ Gate",
+      "audioFile": "audio/de-architecture-concepts/scene07.mp3",
+      "narrationHash": "d9f940c7211472f5",
+      "speechDurationSec": 12.12,
+      "durationSec": 12.57,
+      "durationInFrames": 377,
+      "cues": {
+        "quality": 0.0
+      },
+      "words": [
+        {
+          "text": "Idempotent",
+          "startSec": 0.1,
+          "endSec": 0.802
+        },
+        {
+          "text": "dbt",
+          "startSec": 0.814,
+          "endSec": 1.469
+        },
+        {
+          "text": "incremental",
+          "startSec": 1.481,
+          "endSec": 1.981
+        },
+        {
+          "text": "models",
+          "startSec": 1.993,
+          "endSec": 2.35
+        },
+        {
+          "text": "with",
+          "startSec": 2.362,
+          "endSec": 2.529
+        },
+        {
+          "text": "three-day",
+          "startSec": 2.54,
+          "endSec": 3.029
+        },
+        {
+          "text": "lookbacks",
+          "startSec": 3.04,
+          "endSec": 3.552
+        },
+        {
+          "text": "let",
+          "startSec": 3.564,
+          "endSec": 3.779
+        },
+        {
+          "text": "DAG",
+          "startSec": 3.79,
+          "endSec": 4.207
+        },
+        {
+          "text": "orchestrators",
+          "startSec": 4.219,
+          "endSec": 4.921
+        },
+        {
+          "text": "retry",
+          "startSec": 4.969,
+          "endSec": 5.409
+        },
+        {
+          "text": "failed",
+          "startSec": 5.421,
+          "endSec": 5.779
+        },
+        {
+          "text": "tasks",
+          "startSec": 5.79,
+          "endSec": 6.183
+        },
+        {
+          "text": "safely",
+          "startSec": 6.195,
+          "endSec": 6.624
+        },
+        {
+          "text": "while",
+          "startSec": 6.981,
+          "endSec": 7.112
+        },
+        {
+          "text": "a",
+          "startSec": 7.124,
+          "endSec": 7.159
+        },
+        {
+          "text": "six-pillar",
+          "startSec": 7.171,
+          "endSec": 7.719
+        },
+        {
+          "text": "quality",
+          "startSec": 7.731,
+          "endSec": 8.195
+        },
+        {
+          "text": "gate",
+          "startSec": 8.207,
+          "endSec": 8.433
+        },
+        {
+          "text": "blocks",
+          "startSec": 8.445,
+          "endSec": 8.814
+        },
+        {
+          "text": "BI",
+          "startSec": 8.826,
+          "endSec": 9.136
+        },
+        {
+          "text": "refreshes",
+          "startSec": 9.148,
+          "endSec": 9.683
+        },
+        {
+          "text": "whenever",
+          "startSec": 9.695,
+          "endSec": 10.017
+        },
+        {
+          "text": "source-to-target",
+          "startSec": 10.029,
+          "endSec": 10.838
+        },
+        {
+          "text": "parity",
+          "startSec": 10.85,
+          "endSec": 11.255
+        },
+        {
+          "text": "fails",
+          "startSec": 11.267,
+          "endSec": 11.767
+        }
+      ]
+    }
+  ]
+}
