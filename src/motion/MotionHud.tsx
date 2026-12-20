@@ -67,6 +67,7 @@ export const MotionHud: React.FC<{
   timing: SceneTiming;
   allSceneTimings?: SceneTiming[];
   underlineTone?: SketchTone;
+  watermark?: string;
 }> = ({
   part,
   shotTitle,
@@ -76,6 +77,7 @@ export const MotionHud: React.FC<{
   timing,
   allSceneTimings,
   underlineTone,
+  watermark,
 }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
@@ -284,6 +286,23 @@ export const MotionHud: React.FC<{
       )}
 
       {/* Bottom Chapter Progress Bar */}
+      {watermark && (
+        <div
+          style={{
+            position: "absolute",
+            right: 44,
+            bottom: 52,
+            fontFamily: FONT_MONO,
+            fontSize: 11.5,
+            fontWeight: 700,
+            color: "#94A3B8",
+            letterSpacing: 0.4,
+            opacity: 0.85,
+          }}
+        >
+          {watermark}
+        </div>
+      )}
       <div
         style={{
           position: "absolute",

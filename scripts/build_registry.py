@@ -34,6 +34,7 @@ def _fallback_timings(storyboard: dict) -> dict:
                 "durationInFrames": int(round(4.5 * fps)),
                 "cues": {c["id"]: 0.5 for c in s.get("cues", [])},
                 "words": [],
+                "captions": [],
             }
         )
     return {

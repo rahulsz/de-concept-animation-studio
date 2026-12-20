@@ -4,7 +4,7 @@
   "fps": 30,
   "width": 1920,
   "height": 1080,
-  "totalDurationSec": 45.408,
+  "totalDurationSec": 45.6,
   "scenes": [
     {
       "id": "scene00",
@@ -12,10 +12,10 @@
       "stageIndex": 0,
       "title": "Choosing a Warehouse Modeling Paradigm",
       "audioFile": "audio/data-modeling-quick-template/scene00.mp3",
-      "narrationHash": "175bee98cd24a369",
-      "speechDurationSec": 12.456,
-      "durationSec": 12.906,
-      "durationInFrames": 387,
+      "narrationHash": "04b17a323150baff",
+      "speechDurationSec": 12.504,
+      "durationSec": 12.954,
+      "durationInFrames": 389,
       "cues": {
         "s1": 3.326,
         "s2": 6.064,
@@ -172,6 +172,235 @@
           "startSec": 11.564,
           "endSec": 12.1
         }
+      ],
+      "captions": [
+        {
+          "text": "Three modeling patterns",
+          "startFrame": 3,
+          "endFrame": 39,
+          "words": [
+            {
+              "text": "Three",
+              "startFrame": 3,
+              "endFrame": 12
+            },
+            {
+              "text": "modeling",
+              "startFrame": 13,
+              "endFrame": 25
+            },
+            {
+              "text": "patterns",
+              "startFrame": 26,
+              "endFrame": 39
+            }
+          ]
+        },
+        {
+          "text": "dominate analytical",
+          "startFrame": 40,
+          "endFrame": 71,
+          "words": [
+            {
+              "text": "dominate",
+              "startFrame": 40,
+              "endFrame": 54
+            },
+            {
+              "text": "analytical",
+              "startFrame": 56,
+              "endFrame": 71
+            }
+          ]
+        },
+        {
+          "text": "warehouses Kimball",
+          "startFrame": 72,
+          "endFrame": 110,
+          "words": [
+            {
+              "text": "warehouses",
+              "startFrame": 72,
+              "endFrame": 91
+            },
+            {
+              "text": "Kimball",
+              "startFrame": 100,
+              "endFrame": 110
+            }
+          ]
+        },
+        {
+          "text": "Star Schemas for",
+          "startFrame": 111,
+          "endFrame": 136,
+          "words": [
+            {
+              "text": "Star",
+              "startFrame": 111,
+              "endFrame": 118
+            },
+            {
+              "text": "Schemas",
+              "startFrame": 119,
+              "endFrame": 132
+            },
+            {
+              "text": "for",
+              "startFrame": 132,
+              "endFrame": 136
+            }
+          ]
+        },
+        {
+          "text": "intuitive BI marts",
+          "startFrame": 137,
+          "endFrame": 181,
+          "words": [
+            {
+              "text": "intuitive",
+              "startFrame": 137,
+              "endFrame": 151
+            },
+            {
+              "text": "BI",
+              "startFrame": 152,
+              "endFrame": 160
+            },
+            {
+              "text": "marts",
+              "startFrame": 161,
+              "endFrame": 175
+            }
+          ]
+        },
+        {
+          "text": "Data Vault for",
+          "startFrame": 182,
+          "endFrame": 202,
+          "words": [
+            {
+              "text": "Data",
+              "startFrame": 182,
+              "endFrame": 189
+            },
+            {
+              "text": "Vault",
+              "startFrame": 189,
+              "endFrame": 197
+            },
+            {
+              "text": "for",
+              "startFrame": 197,
+              "endFrame": 202
+            }
+          ]
+        },
+        {
+          "text": "raw enterprise auditability",
+          "startFrame": 202,
+          "endFrame": 255,
+          "words": [
+            {
+              "text": "raw",
+              "startFrame": 202,
+              "endFrame": 210
+            },
+            {
+              "text": "enterprise",
+              "startFrame": 211,
+              "endFrame": 227
+            },
+            {
+              "text": "auditability",
+              "startFrame": 228,
+              "endFrame": 248
+            }
+          ]
+        },
+        {
+          "text": "and One Big",
+          "startFrame": 256,
+          "endFrame": 274,
+          "words": [
+            {
+              "text": "and",
+              "startFrame": 256,
+              "endFrame": 260
+            },
+            {
+              "text": "One",
+              "startFrame": 261,
+              "endFrame": 267
+            },
+            {
+              "text": "Big",
+              "startFrame": 267,
+              "endFrame": 274
+            }
+          ]
+        },
+        {
+          "text": "Table for ultra-fast",
+          "startFrame": 274,
+          "endFrame": 307,
+          "words": [
+            {
+              "text": "Table",
+              "startFrame": 274,
+              "endFrame": 283
+            },
+            {
+              "text": "for",
+              "startFrame": 284,
+              "endFrame": 289
+            },
+            {
+              "text": "ultra-fast",
+              "startFrame": 289,
+              "endFrame": 307
+            }
+          ]
+        },
+        {
+          "text": "flat ML or",
+          "startFrame": 307,
+          "endFrame": 331,
+          "words": [
+            {
+              "text": "flat",
+              "startFrame": 307,
+              "endFrame": 316
+            },
+            {
+              "text": "ML",
+              "startFrame": 316,
+              "endFrame": 328
+            },
+            {
+              "text": "or",
+              "startFrame": 329,
+              "endFrame": 331
+            }
+          ]
+        },
+        {
+          "text": "dashboard scans",
+          "startFrame": 332,
+          "endFrame": 363,
+          "words": [
+            {
+              "text": "dashboard",
+              "startFrame": 332,
+              "endFrame": 347
+            },
+            {
+              "text": "scans",
+              "startFrame": 347,
+              "endFrame": 363
+            }
+          ]
+        }
       ]
     },
     {
@@ -180,10 +409,10 @@
       "stageIndex": 1,
       "title": "Grain Mismatch & 1:N Join Fan-Out Trap",
       "audioFile": "audio/data-modeling-quick-template/scene01.mp3",
-      "narrationHash": "82155ef4648e0ca2",
-      "speechDurationSec": 10.656,
-      "durationSec": 11.106,
-      "durationInFrames": 333,
+      "narrationHash": "5efbccda926dac67",
+      "speechDurationSec": 10.704,
+      "durationSec": 11.154,
+      "durationInFrames": 335,
       "cues": {
         "bad": 2.6,
         "good": 7.836
@@ -324,6 +553,213 @@
           "startSec": 9.8,
           "endSec": 10.312
         }
+      ],
+      "captions": [
+        {
+          "text": "Mixing an order-header",
+          "startFrame": 3,
+          "endFrame": 33,
+          "words": [
+            {
+              "text": "Mixing",
+              "startFrame": 3,
+              "endFrame": 16
+            },
+            {
+              "text": "an",
+              "startFrame": 16,
+              "endFrame": 19
+            },
+            {
+              "text": "order-header",
+              "startFrame": 19,
+              "endFrame": 33
+            }
+          ]
+        },
+        {
+          "text": "fact with order-line",
+          "startFrame": 33,
+          "endFrame": 67,
+          "words": [
+            {
+              "text": "fact",
+              "startFrame": 33,
+              "endFrame": 44
+            },
+            {
+              "text": "with",
+              "startFrame": 45,
+              "endFrame": 49
+            },
+            {
+              "text": "order-line",
+              "startFrame": 50,
+              "endFrame": 67
+            }
+          ]
+        },
+        {
+          "text": "items duplicates order-level",
+          "startFrame": 67,
+          "endFrame": 110,
+          "words": [
+            {
+              "text": "items",
+              "startFrame": 67,
+              "endFrame": 78
+            },
+            {
+              "text": "duplicates",
+              "startFrame": 78,
+              "endFrame": 93
+            },
+            {
+              "text": "order-level",
+              "startFrame": 94,
+              "endFrame": 110
+            }
+          ]
+        },
+        {
+          "text": "shipping fees across",
+          "startFrame": 110,
+          "endFrame": 144,
+          "words": [
+            {
+              "text": "shipping",
+              "startFrame": 110,
+              "endFrame": 120
+            },
+            {
+              "text": "fees",
+              "startFrame": 121,
+              "endFrame": 129
+            },
+            {
+              "text": "across",
+              "startFrame": 129,
+              "endFrame": 142
+            }
+          ]
+        },
+        {
+          "text": "every item Keep",
+          "startFrame": 145,
+          "endFrame": 180,
+          "words": [
+            {
+              "text": "every",
+              "startFrame": 145,
+              "endFrame": 152
+            },
+            {
+              "text": "item",
+              "startFrame": 152,
+              "endFrame": 162
+            },
+            {
+              "text": "Keep",
+              "startFrame": 172,
+              "endFrame": 180
+            }
+          ]
+        },
+        {
+          "text": "separate facts per",
+          "startFrame": 180,
+          "endFrame": 206,
+          "words": [
+            {
+              "text": "separate",
+              "startFrame": 180,
+              "endFrame": 190
+            },
+            {
+              "text": "facts",
+              "startFrame": 190,
+              "endFrame": 201
+            },
+            {
+              "text": "per",
+              "startFrame": 202,
+              "endFrame": 206
+            }
+          ]
+        },
+        {
+          "text": "grain joined via",
+          "startFrame": 207,
+          "endFrame": 235,
+          "words": [
+            {
+              "text": "grain",
+              "startFrame": 207,
+              "endFrame": 217
+            },
+            {
+              "text": "joined",
+              "startFrame": 218,
+              "endFrame": 227
+            },
+            {
+              "text": "via",
+              "startFrame": 228,
+              "endFrame": 235
+            }
+          ]
+        },
+        {
+          "text": "conformed dimensions",
+          "startFrame": 235,
+          "endFrame": 265,
+          "words": [
+            {
+              "text": "conformed",
+              "startFrame": 235,
+              "endFrame": 250
+            },
+            {
+              "text": "dimensions",
+              "startFrame": 250,
+              "endFrame": 265
+            }
+          ]
+        },
+        {
+          "text": "so totals never",
+          "startFrame": 266,
+          "endFrame": 294,
+          "words": [
+            {
+              "text": "so",
+              "startFrame": 266,
+              "endFrame": 270
+            },
+            {
+              "text": "totals",
+              "startFrame": 271,
+              "endFrame": 284
+            },
+            {
+              "text": "never",
+              "startFrame": 284,
+              "endFrame": 294
+            }
+          ]
+        },
+        {
+          "text": "inflate",
+          "startFrame": 294,
+          "endFrame": 309,
+          "words": [
+            {
+              "text": "inflate",
+              "startFrame": 294,
+              "endFrame": 309
+            }
+          ]
+        }
       ]
     },
     {
@@ -332,10 +768,10 @@
       "stageIndex": 2,
       "title": "Full Refresh vs dbt Incremental Merge Model",
       "audioFile": "audio/data-modeling-quick-template/scene02.mp3",
-      "narrationHash": "3fa95535d42642fe",
-      "speechDurationSec": 10.128,
-      "durationSec": 10.578,
-      "durationInFrames": 317,
+      "narrationHash": "eb92433b6cf045fb",
+      "speechDurationSec": 10.176,
+      "durationSec": 10.626,
+      "durationInFrames": 319,
       "cues": {
         "left": 2.183,
         "right": 4.681
@@ -461,6 +897,191 @@
           "startSec": 9.229,
           "endSec": 9.776
         }
+      ],
+      "captions": [
+        {
+          "text": "Rebuilding billion-row",
+          "startFrame": 3,
+          "endFrame": 34,
+          "words": [
+            {
+              "text": "Rebuilding",
+              "startFrame": 3,
+              "endFrame": 19
+            },
+            {
+              "text": "billion-row",
+              "startFrame": 19,
+              "endFrame": 34
+            }
+          ]
+        },
+        {
+          "text": "tables every hour",
+          "startFrame": 34,
+          "endFrame": 65,
+          "words": [
+            {
+              "text": "tables",
+              "startFrame": 34,
+              "endFrame": 47
+            },
+            {
+              "text": "every",
+              "startFrame": 49,
+              "endFrame": 57
+            },
+            {
+              "text": "hour",
+              "startFrame": 57,
+              "endFrame": 65
+            }
+          ]
+        },
+        {
+          "text": "burns warehouse credits",
+          "startFrame": 65,
+          "endFrame": 97,
+          "words": [
+            {
+              "text": "burns",
+              "startFrame": 65,
+              "endFrame": 74
+            },
+            {
+              "text": "warehouse",
+              "startFrame": 74,
+              "endFrame": 88
+            },
+            {
+              "text": "credits",
+              "startFrame": 88,
+              "endFrame": 97
+            }
+          ]
+        },
+        {
+          "text": "quickly Switching",
+          "startFrame": 98,
+          "endFrame": 134,
+          "words": [
+            {
+              "text": "quickly",
+              "startFrame": 98,
+              "endFrame": 110
+            },
+            {
+              "text": "Switching",
+              "startFrame": 120,
+              "endFrame": 134
+            }
+          ]
+        },
+        {
+          "text": "to an incremental",
+          "startFrame": 135,
+          "endFrame": 157,
+          "words": [
+            {
+              "text": "to",
+              "startFrame": 135,
+              "endFrame": 137
+            },
+            {
+              "text": "an",
+              "startFrame": 137,
+              "endFrame": 140
+            },
+            {
+              "text": "incremental",
+              "startFrame": 140,
+              "endFrame": 157
+            }
+          ]
+        },
+        {
+          "text": "merge model processes",
+          "startFrame": 158,
+          "endFrame": 195,
+          "words": [
+            {
+              "text": "merge",
+              "startFrame": 158,
+              "endFrame": 165
+            },
+            {
+              "text": "model",
+              "startFrame": 165,
+              "endFrame": 174
+            },
+            {
+              "text": "processes",
+              "startFrame": 174,
+              "endFrame": 195
+            }
+          ]
+        },
+        {
+          "text": "only recent partitions",
+          "startFrame": 196,
+          "endFrame": 230,
+          "words": [
+            {
+              "text": "only",
+              "startFrame": 196,
+              "endFrame": 205
+            },
+            {
+              "text": "recent",
+              "startFrame": 206,
+              "endFrame": 215
+            },
+            {
+              "text": "partitions",
+              "startFrame": 215,
+              "endFrame": 230
+            }
+          ]
+        },
+        {
+          "text": "while staying idempotent",
+          "startFrame": 231,
+          "endFrame": 266,
+          "words": [
+            {
+              "text": "while",
+              "startFrame": 231,
+              "endFrame": 235
+            },
+            {
+              "text": "staying",
+              "startFrame": 235,
+              "endFrame": 246
+            },
+            {
+              "text": "idempotent",
+              "startFrame": 247,
+              "endFrame": 266
+            }
+          ]
+        },
+        {
+          "text": "across reruns",
+          "startFrame": 266,
+          "endFrame": 293,
+          "words": [
+            {
+              "text": "across",
+              "startFrame": 266,
+              "endFrame": 277
+            },
+            {
+              "text": "reruns",
+              "startFrame": 277,
+              "endFrame": 293
+            }
+          ]
+        }
       ]
     },
     {
@@ -469,10 +1090,10 @@
       "stageIndex": 3,
       "title": "Dimensional Modeling Engineering Checklist",
       "audioFile": "audio/data-modeling-quick-template/scene03.mp3",
-      "narrationHash": "c5cccec68034088e",
-      "speechDurationSec": 10.368,
-      "durationSec": 10.818,
-      "durationInFrames": 325,
+      "narrationHash": "d68b7588cc5fc56e",
+      "speechDurationSec": 10.416,
+      "durationSec": 10.866,
+      "durationInFrames": 326,
       "cues": {},
       "words": [
         {
@@ -584,6 +1205,174 @@
           "text": "CI",
           "startSec": 9.66,
           "endSec": 10.029
+        }
+      ],
+      "captions": [
+        {
+          "text": "Document grain explicitly",
+          "startFrame": 3,
+          "endFrame": 51,
+          "words": [
+            {
+              "text": "Document",
+              "startFrame": 3,
+              "endFrame": 18
+            },
+            {
+              "text": "grain",
+              "startFrame": 18,
+              "endFrame": 25
+            },
+            {
+              "text": "explicitly",
+              "startFrame": 25,
+              "endFrame": 46
+            }
+          ]
+        },
+        {
+          "text": "keep dimensions conformed",
+          "startFrame": 52,
+          "endFrame": 87,
+          "words": [
+            {
+              "text": "keep",
+              "startFrame": 52,
+              "endFrame": 58
+            },
+            {
+              "text": "dimensions",
+              "startFrame": 59,
+              "endFrame": 72
+            },
+            {
+              "text": "conformed",
+              "startFrame": 72,
+              "endFrame": 87
+            }
+          ]
+        },
+        {
+          "text": "across facts tag",
+          "startFrame": 87,
+          "endFrame": 131,
+          "words": [
+            {
+              "text": "across",
+              "startFrame": 87,
+              "endFrame": 98
+            },
+            {
+              "text": "facts",
+              "startFrame": 98,
+              "endFrame": 113
+            },
+            {
+              "text": "tag",
+              "startFrame": 122,
+              "endFrame": 131
+            }
+          ]
+        },
+        {
+          "text": "semi-additive balances",
+          "startFrame": 132,
+          "endFrame": 167,
+          "words": [
+            {
+              "text": "semi-additive",
+              "startFrame": 132,
+              "endFrame": 152
+            },
+            {
+              "text": "balances",
+              "startFrame": 152,
+              "endFrame": 167
+            }
+          ]
+        },
+        {
+          "text": "clearly and enforce",
+          "startFrame": 167,
+          "endFrame": 207,
+          "words": [
+            {
+              "text": "clearly",
+              "startFrame": 167,
+              "endFrame": 182
+            },
+            {
+              "text": "and",
+              "startFrame": 189,
+              "endFrame": 193
+            },
+            {
+              "text": "enforce",
+              "startFrame": 193,
+              "endFrame": 206
+            }
+          ]
+        },
+        {
+          "text": "automated uniqueness",
+          "startFrame": 208,
+          "endFrame": 237,
+          "words": [
+            {
+              "text": "automated",
+              "startFrame": 208,
+              "endFrame": 222
+            },
+            {
+              "text": "uniqueness",
+              "startFrame": 222,
+              "endFrame": 237
+            }
+          ]
+        },
+        {
+          "text": "plus referential integrity",
+          "startFrame": 237,
+          "endFrame": 277,
+          "words": [
+            {
+              "text": "plus",
+              "startFrame": 237,
+              "endFrame": 246
+            },
+            {
+              "text": "referential",
+              "startFrame": 246,
+              "endFrame": 262
+            },
+            {
+              "text": "integrity",
+              "startFrame": 262,
+              "endFrame": 277
+            }
+          ]
+        },
+        {
+          "text": "tests in CI",
+          "startFrame": 278,
+          "endFrame": 301,
+          "words": [
+            {
+              "text": "tests",
+              "startFrame": 278,
+              "endFrame": 286
+            },
+            {
+              "text": "in",
+              "startFrame": 287,
+              "endFrame": 289
+            },
+            {
+              "text": "CI",
+              "startFrame": 290,
+              "endFrame": 301
+            }
+          ]
         }
       ]
     }

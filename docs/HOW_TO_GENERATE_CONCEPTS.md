@@ -1,62 +1,71 @@
 # How to Generate Any Data Engineering Concept Animation
 
-Use either **Path A (Fast JSON Schema)** for rapid explainers or **Path B (Hybrid Whiteboard Motion Engine)** for high-impact moving diagrams, camera pans, and visual proofs.
+Choose from **Path A (`16:9` Motion JSON Templates)**, **Path B (`16:9` Custom Whiteboard Motion Engine)**, or **Path C (`9:16` Vertical Shorts / Reels)**.
 
 ---
 
-## Path A: Fast Generation Using Pure JSON (`storyboard.json`)
+## Path A: Fast `16:9` Generation Using Pure JSON (`storyboard.json`)
 
-1. Create a folder under `content/`, e.g. `content/03-iceberg-vs-delta/storyboard.json`.
-2. Choose `kind` per scene from the 6 schema templates:
-   - `"overview"`: Hero banner + 3–4 progressive milestone cards + formula bar
-   - `"pipeline"`: Connected multi-hop architecture diagram + step callout
-   - `"grain_join"`: Side-by-side anti-pattern vs fix rows + bottom rule formula
-   - `"code_diff"`: Red anti-pattern code block vs green production SQL/PySpark block
-   - `"compare_grid"`: Multi-card comparison matrix (e.g., Kafka vs SQS, Delta vs Iceberg)
-   - `"recap"`: Key takeaways + fast interview Q&A cards
-3. Add `"cues"` matching spoken phrases inside `"narration"` so cards highlight right as the narrator says them.
-4. Synthesize narration + rebuild registry + render:
+Every JSON template now renders inside `CameraRig`, progressive `StrokeBox` draw-ons, looping `DrawPathArrow` data packets, and `MotionHud` subtitles automatically.
+
+1. Create `content/04-iceberg-vs-delta/storyboard.json` (`"width": 1920`, `"height": 1080`).
+2. Pick `"kind"` per scene from the 6 built-in motion templates:
+   - `"overview"`: Hero banner (`Highlight` sweep) + animated stage cards + optional `footerFormula` or `metrics`/`prereqs`
+   - `"pipeline"`: Connected multi-hop architecture diagram + looping packet arrows + bottom callouts
+   - `"grain_join"`: Live `CameraRig` pan across tables + `DrawCrossX` red fan-out trap vs `DrawCheckMark` green fix
+   - `"code_diff"`: Animated red anti-pattern vs green production SQL/PySpark lines + bottom rule strip
+   - `"compare_grid"`: Multi-card comparison matrix with progressive cue highlights
+   - `"recap"`: Key takeaways (`DrawCheckMark`) + Q&A cards
+3. Add `"cues"` matching spoken phrases inside `"narration"` so cards highlight right as the narrator speaks them.
+4. Synthesize audio, lint, and render compressed MP4:
    ```powershell
-   .\.venv\Scripts\python.exe scripts\generate_narration.py --video 03-iceberg-vs-delta
-   .\.venv\Scripts\python.exe scripts\build_registry.py
+   npm run tts -- --video 04-iceberg-vs-delta
+   npm run registry
    npm run lint
-   .\.venv\Scripts\python.exe scripts\render_video.py --video 03-iceberg-vs-delta --skip-tts --concurrency=8
+   npm run render -- --video 04-iceberg-vs-delta --skip-tts --concurrency=8
+   npm run check:motion -- --video 04-iceberg-vs-delta --keyframes-out out/keyframes-iceberg
    ```
 
 ---
 
-## Path B: High-Impact Motion Engine (`kind: "custom_motion"`)
+## Path B: High-Impact `16:9` Custom Motion (`kind: "custom_motion"`)
 
-For genuine whiteboard motion (camera pans/zooms, bouncing collision packets, animated bar charts, code spotlighting, Parquet pruning, Kafka watermarks):
+For custom multi-shot choreography (collision bounces, row collapses, Parquet Row Group pruning, Kafka watermarks, spotlighted `DarkCodeEditor`, spinning gauges):
 
-1. Write your shot component(s) in `src/films/<topic>Shots.tsx` using primitives from `src/motion/MotionPrimitives.tsx`:
-   - `CameraRig` (`fx`, `fy`, `zoom` keyframes + `shakes`)
-   - `StrokeBox` (progressive `roughjs` draw-on + fill fade)
-   - `DrawPathArrow` (moving payload pills + `bounceAtProgress`)
-   - `ColumnarBlockLayout`, `PartitionLaneStream`, `MovingCard`, `FlipBadge3D`, `DarkCodeEditor`, `DialGauge`, `AnimatedMeterBar`, `AnimatedCounter`, `MatrixCheckGrid`, `TimelineGanttLanes`
-2. Export a router function `render<Topic>Shot(shotKey, ctx)` and wire it into `src/films/CustomMotionPlayer.tsx`.
-3. Create `content/<slug>/storyboard.json` with `"kind": "custom_motion"` scenes referencing your `shotKey`s and spoken `"cues"`.
-4. Synthesize audio, build registry, lint, render, and verify motion density:
+1. Compose shots under `src/films/<topic>Shots.tsx` using modular primitives from `src/motion/` (`CameraRig`, `StrokeBox`, `DrawPathArrow`, `ColumnarBlockLayout`, `PartitionLaneStream`, `MovingCard`, `FlipBadge3D`, `DarkCodeEditor`, `DialGauge`, `AnimatedMeterBar`, `AnimatedCounter`, `MatrixCheckGrid`, `TimelineGanttLanes`).
+2. Register the `shotKey` router in `src/films/CustomMotionPlayer.tsx`.
+3. Create `content/<slug>/storyboard.json` with `"kind": "custom_motion"` scenes referencing your `shotKey`s.
+4. Build & verify with `npm run tts`, `npm run render`, and `npm run check:motion`.
+
+---
+
+## Path C: Vertical `9:16` Shorts & Instagram Reels (`1080×1920`)
+
+Produce snappy 20–55s vertical explainers with `PORTRAIT_SAFE` clearance, 2–3 word active-word kinetic captions, `-14 LUFS` normalized audio, optional background music ducking (`bgmFile`, `bgmVolume`), and automatic `<videoId>_cover.png` thumbnails:
+
+1. Create `content/<slug>/storyboard.json` with `"format": "portrait"`, `"width": 1080`, `"height": 1920`, optional `"bgmFile"`, and `"scenes"` using one of 4 vertical templates:
+   - `"reel_myth_fix"`: Red anti-pattern code block vs green fix + takeaway pill
+   - `"reel_row_flow"`: Two small tables combining through a rule box into output rows
+   - `"reel_code_spot"`: Dark code editor highlighting lines dynamically per cue + output badge
+   - `"reel_three_steps"`: Sequential 1-2-3 checklist cards with optional code snippets
+   *(Or batch-generate storyboards from CSV with `npm run import:shorts -- --csv my_shorts.csv`.)*
+2. Preview IG/Shorts safe zones first, then render MP4 + Cover PNG:
    ```powershell
-   .\.venv\Scripts\python.exe scripts\generate_narration.py --video <slug>
-   .\.venv\Scripts\python.exe scripts\build_registry.py
-   npm run lint
-   .\.venv\Scripts\python.exe scripts\render_video.py --video <slug> --skip-tts --concurrency=8
-   .\.venv\Scripts\python.exe scripts\motion_check.py --video <slug> --keyframes-out out\keyframes-<slug>
+   npm run render -- --video 03-left-join-where-reel --safe-zones --frames-only
+   npm run render -- --video 03-left-join-where-reel --concurrency=8
    ```
+   *(Pass `--crf 0` to bypass H.264 compression and emit lossless stream copy, or `--no-loudnorm` to skip FFmpeg loudness normalization.)*
 
 ---
 
 ## AI Coding Agent Prompt Template
 
-Paste this prompt to an AI coding agent working in this repository to generate a new Data Engineering concept video cleanly:
-
 ```text
-Create a new 16:9 Whiteboard Motion video in this studio covering: <TOPIC, e.g. "Apache Iceberg Architecture, Manifest Pruning & Deletion Vectors vs Delta Lake">.
+Create a new Whiteboard Animation in this studio covering: <TOPIC, e.g. "Apache Iceberg Architecture, Manifest Pruning & Deletion Vectors vs Delta Lake">.
 
 Requirements:
-1. Follow docs/ANIMATION_PATTERNS.md: every shot must be 8-14 seconds and pass scripts/motion_check.py (max_static <= 3.0s).
-2. Read existing primitives in src/motion/MotionPrimitives.tsx and docs/DE_CONCEPT_TAXONOMY.md first; reuse CameraRig, StrokeBox, DrawPathArrow, ColumnarBlockLayout, PartitionLaneStream, DarkCodeEditor, FlipBadge3D, MovingCard, and DialGauge.
-3. Add shots in src/films/<topic>Shots.tsx, register them in src/films/CustomMotionPlayer.tsx, and create content/<slug>/storyboard.json with concise narration and exact cue match strings.
-4. Run generate_narration.py, build_registry.py, npm run lint, render_video.py, and motion_check.py --keyframes-out, then inspect the exported 25/55/85% contact strips visually to confirm zero text clipping or HUD overlap.
+1. Target either 16:9 Landscape (`1920x1080` custom_motion or motion JSON templates) OR 9:16 Portrait Short (`1080x1920` reel_myth_fix / reel_row_flow / reel_code_spot / reel_three_steps).
+2. Follow docs/ANIMATION_PATTERNS.md and docs/DE_CONCEPT_TAXONOMY.md; reuse CameraRig, StrokeBox, DrawPathArrow, ColumnarBlockLayout, PartitionLaneStream, DarkCodeEditor, FlipBadge3D, MovingCard, and DialGauge.
+3. Run `npm run tts -- --video <slug>`, `npm run registry`, `npm run lint`, `npm run render -- --video <slug> --skip-tts --concurrency=8`, and `npm run check:motion -- --video <slug> --keyframes-out out/keyframes-<slug>`.
+4. Inspect exported stills/strips (plus `<videoId>_cover.png` for 9:16) to confirm zero text clipping or HUD/safe-zone overlap.
 ```

@@ -1,0 +1,935 @@
+{
+  "videoId": "left-join-where-reel",
+  "title": "SQL Trap: Stop Filtering Right Tables in WHERE",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "totalDurationSec": 23.822,
+  "scenes": [
+    {
+      "id": "scene00",
+      "part": "SHORT 01",
+      "stageIndex": 0,
+      "title": "LEFT JOIN WHERE Trap",
+      "audioFile": "audio/left-join-where-reel/scene00.mp3",
+      "narrationHash": "eb60b6fefe663fee",
+      "speechDurationSec": 23.472,
+      "durationSec": 23.822,
+      "durationInFrames": 715,
+      "cues": {
+        "bad": 10.027,
+        "good": 18.363,
+        "takeaway": 19.92
+      },
+      "words": [
+        {
+          "text": "Ninety",
+          "startSec": 0.1,
+          "endSec": 0.395
+        },
+        {
+          "text": "percent",
+          "startSec": 0.407,
+          "endSec": 0.748
+        },
+        {
+          "text": "of",
+          "startSec": 0.759,
+          "endSec": 0.816
+        },
+        {
+          "text": "SQL",
+          "startSec": 0.827,
+          "endSec": 1.157
+        },
+        {
+          "text": "candidates",
+          "startSec": 1.168,
+          "endSec": 1.645
+        },
+        {
+          "text": "fail",
+          "startSec": 1.657,
+          "endSec": 1.895
+        },
+        {
+          "text": "this",
+          "startSec": 1.907,
+          "endSec": 2.055
+        },
+        {
+          "text": "classic",
+          "startSec": 2.066,
+          "endSec": 2.452
+        },
+        {
+          "text": "left",
+          "startSec": 2.464,
+          "endSec": 2.68
+        },
+        {
+          "text": "join",
+          "startSec": 2.691,
+          "endSec": 2.918
+        },
+        {
+          "text": "trap",
+          "startSec": 2.93,
+          "endSec": 3.305
+        },
+        {
+          "text": "Suppose",
+          "startSec": 3.63,
+          "endSec": 4.05
+        },
+        {
+          "text": "you",
+          "startSec": 4.061,
+          "endSec": 4.141
+        },
+        {
+          "text": "list",
+          "startSec": 4.152,
+          "endSec": 4.38
+        },
+        {
+          "text": "every",
+          "startSec": 4.516,
+          "endSec": 4.709
+        },
+        {
+          "text": "warehouse",
+          "startSec": 4.72,
+          "endSec": 5.198
+        },
+        {
+          "text": "on",
+          "startSec": 5.209,
+          "endSec": 5.289
+        },
+        {
+          "text": "the",
+          "startSec": 5.3,
+          "endSec": 5.391
+        },
+        {
+          "text": "left",
+          "startSec": 5.402,
+          "endSec": 5.743
+        },
+        {
+          "text": "and",
+          "startSec": 5.834,
+          "endSec": 5.925
+        },
+        {
+          "text": "join",
+          "startSec": 5.936,
+          "endSec": 6.22
+        },
+        {
+          "text": "shipment",
+          "startSec": 6.232,
+          "endSec": 6.595
+        },
+        {
+          "text": "facts",
+          "startSec": 6.607,
+          "endSec": 6.97
+        },
+        {
+          "text": "on",
+          "startSec": 6.982,
+          "endSec": 7.061
+        },
+        {
+          "text": "the",
+          "startSec": 7.073,
+          "endSec": 7.152
+        },
+        {
+          "text": "right",
+          "startSec": 7.164,
+          "endSec": 7.493
+        },
+        {
+          "text": "The",
+          "startSec": 7.823,
+          "endSec": 7.97
+        },
+        {
+          "text": "moment",
+          "startSec": 7.982,
+          "endSec": 8.277
+        },
+        {
+          "text": "you",
+          "startSec": 8.289,
+          "endSec": 8.357
+        },
+        {
+          "text": "put",
+          "startSec": 8.368,
+          "endSec": 8.47
+        },
+        {
+          "text": "a",
+          "startSec": 8.482,
+          "endSec": 8.561
+        },
+        {
+          "text": "date",
+          "startSec": 8.573,
+          "endSec": 8.766
+        },
+        {
+          "text": "filter",
+          "startSec": 8.777,
+          "endSec": 9.152
+        },
+        {
+          "text": "on",
+          "startSec": 9.164,
+          "endSec": 9.266
+        },
+        {
+          "text": "fact",
+          "startSec": 9.277,
+          "endSec": 9.607
+        },
+        {
+          "text": "shipments",
+          "startSec": 9.618,
+          "endSec": 10.016
+        },
+        {
+          "text": "inside",
+          "startSec": 10.027,
+          "endSec": 10.402
+        },
+        {
+          "text": "the",
+          "startSec": 10.414,
+          "endSec": 10.482
+        },
+        {
+          "text": "where",
+          "startSec": 10.493,
+          "endSec": 10.675
+        },
+        {
+          "text": "clause",
+          "startSec": 10.686,
+          "endSec": 11.107
+        },
+        {
+          "text": "SQL",
+          "startSec": 11.391,
+          "endSec": 11.63
+        },
+        {
+          "text": "drops",
+          "startSec": 11.641,
+          "endSec": 11.948
+        },
+        {
+          "text": "every",
+          "startSec": 12.027,
+          "endSec": 12.232
+        },
+        {
+          "text": "warehouse",
+          "startSec": 12.243,
+          "endSec": 12.755
+        },
+        {
+          "text": "with",
+          "startSec": 12.766,
+          "endSec": 12.891
+        },
+        {
+          "text": "zero",
+          "startSec": 12.902,
+          "endSec": 13.232
+        },
+        {
+          "text": "rows",
+          "startSec": 13.243,
+          "endSec": 13.561
+        },
+        {
+          "text": "silently",
+          "startSec": 13.845,
+          "endSec": 14.22
+        },
+        {
+          "text": "turning",
+          "startSec": 14.232,
+          "endSec": 14.539
+        },
+        {
+          "text": "your",
+          "startSec": 14.55,
+          "endSec": 14.641
+        },
+        {
+          "text": "left",
+          "startSec": 14.652,
+          "endSec": 14.88
+        },
+        {
+          "text": "join",
+          "startSec": 14.891,
+          "endSec": 15.13
+        },
+        {
+          "text": "into",
+          "startSec": 15.141,
+          "endSec": 15.345
+        },
+        {
+          "text": "an",
+          "startSec": 15.357,
+          "endSec": 15.459
+        },
+        {
+          "text": "inner",
+          "startSec": 15.47,
+          "endSec": 15.63
+        },
+        {
+          "text": "join",
+          "startSec": 15.641,
+          "endSec": 15.982
+        },
+        {
+          "text": "Instead",
+          "startSec": 16.42,
+          "endSec": 16.988
+        },
+        {
+          "text": "move",
+          "startSec": 17.159,
+          "endSec": 17.386
+        },
+        {
+          "text": "right-table",
+          "startSec": 17.397,
+          "endSec": 17.863
+        },
+        {
+          "text": "predicates",
+          "startSec": 17.875,
+          "endSec": 18.352
+        },
+        {
+          "text": "directly",
+          "startSec": 18.363,
+          "endSec": 18.852
+        },
+        {
+          "text": "inside",
+          "startSec": 18.863,
+          "endSec": 19.261
+        },
+        {
+          "text": "the",
+          "startSec": 19.272,
+          "endSec": 19.363
+        },
+        {
+          "text": "on",
+          "startSec": 19.375,
+          "endSec": 19.545
+        },
+        {
+          "text": "clause",
+          "startSec": 19.556,
+          "endSec": 19.909
+        },
+        {
+          "text": "so",
+          "startSec": 19.92,
+          "endSec": 20.193
+        },
+        {
+          "text": "zero-output",
+          "startSec": 20.204,
+          "endSec": 20.886
+        },
+        {
+          "text": "warehouses",
+          "startSec": 20.897,
+          "endSec": 21.386
+        },
+        {
+          "text": "stay",
+          "startSec": 21.397,
+          "endSec": 21.715
+        },
+        {
+          "text": "with",
+          "startSec": 21.738,
+          "endSec": 21.897
+        },
+        {
+          "text": "zero",
+          "startSec": 21.909,
+          "endSec": 22.227
+        },
+        {
+          "text": "via",
+          "startSec": 22.238,
+          "endSec": 22.454
+        },
+        {
+          "text": "coalesce",
+          "startSec": 22.465,
+          "endSec": 23.079
+        }
+      ],
+      "captions": [
+        {
+          "text": "Ninety percent of",
+          "startFrame": 3,
+          "endFrame": 24,
+          "words": [
+            {
+              "text": "Ninety",
+              "startFrame": 3,
+              "endFrame": 12
+            },
+            {
+              "text": "percent",
+              "startFrame": 12,
+              "endFrame": 22
+            },
+            {
+              "text": "of",
+              "startFrame": 23,
+              "endFrame": 24
+            }
+          ]
+        },
+        {
+          "text": "SQL candidates fail",
+          "startFrame": 25,
+          "endFrame": 57,
+          "words": [
+            {
+              "text": "SQL",
+              "startFrame": 25,
+              "endFrame": 35
+            },
+            {
+              "text": "candidates",
+              "startFrame": 35,
+              "endFrame": 49
+            },
+            {
+              "text": "fail",
+              "startFrame": 50,
+              "endFrame": 57
+            }
+          ]
+        },
+        {
+          "text": "this classic left",
+          "startFrame": 57,
+          "endFrame": 80,
+          "words": [
+            {
+              "text": "this",
+              "startFrame": 57,
+              "endFrame": 62
+            },
+            {
+              "text": "classic",
+              "startFrame": 62,
+              "endFrame": 74
+            },
+            {
+              "text": "left",
+              "startFrame": 74,
+              "endFrame": 80
+            }
+          ]
+        },
+        {
+          "text": "join trap Suppose",
+          "startFrame": 81,
+          "endFrame": 122,
+          "words": [
+            {
+              "text": "join",
+              "startFrame": 81,
+              "endFrame": 88
+            },
+            {
+              "text": "trap",
+              "startFrame": 88,
+              "endFrame": 99
+            },
+            {
+              "text": "Suppose",
+              "startFrame": 109,
+              "endFrame": 122
+            }
+          ]
+        },
+        {
+          "text": "you list every",
+          "startFrame": 122,
+          "endFrame": 141,
+          "words": [
+            {
+              "text": "you",
+              "startFrame": 122,
+              "endFrame": 124
+            },
+            {
+              "text": "list",
+              "startFrame": 125,
+              "endFrame": 131
+            },
+            {
+              "text": "every",
+              "startFrame": 135,
+              "endFrame": 141
+            }
+          ]
+        },
+        {
+          "text": "warehouse on the",
+          "startFrame": 142,
+          "endFrame": 162,
+          "words": [
+            {
+              "text": "warehouse",
+              "startFrame": 142,
+              "endFrame": 156
+            },
+            {
+              "text": "on",
+              "startFrame": 156,
+              "endFrame": 159
+            },
+            {
+              "text": "the",
+              "startFrame": 159,
+              "endFrame": 162
+            }
+          ]
+        },
+        {
+          "text": "left and join",
+          "startFrame": 162,
+          "endFrame": 187,
+          "words": [
+            {
+              "text": "left",
+              "startFrame": 162,
+              "endFrame": 172
+            },
+            {
+              "text": "and",
+              "startFrame": 175,
+              "endFrame": 178
+            },
+            {
+              "text": "join",
+              "startFrame": 178,
+              "endFrame": 187
+            }
+          ]
+        },
+        {
+          "text": "shipment facts on",
+          "startFrame": 187,
+          "endFrame": 212,
+          "words": [
+            {
+              "text": "shipment",
+              "startFrame": 187,
+              "endFrame": 198
+            },
+            {
+              "text": "facts",
+              "startFrame": 198,
+              "endFrame": 209
+            },
+            {
+              "text": "on",
+              "startFrame": 209,
+              "endFrame": 212
+            }
+          ]
+        },
+        {
+          "text": "the right The",
+          "startFrame": 212,
+          "endFrame": 239,
+          "words": [
+            {
+              "text": "the",
+              "startFrame": 212,
+              "endFrame": 215
+            },
+            {
+              "text": "right",
+              "startFrame": 215,
+              "endFrame": 225
+            },
+            {
+              "text": "The",
+              "startFrame": 235,
+              "endFrame": 239
+            }
+          ]
+        },
+        {
+          "text": "moment you put",
+          "startFrame": 239,
+          "endFrame": 254,
+          "words": [
+            {
+              "text": "moment",
+              "startFrame": 239,
+              "endFrame": 248
+            },
+            {
+              "text": "you",
+              "startFrame": 249,
+              "endFrame": 251
+            },
+            {
+              "text": "put",
+              "startFrame": 251,
+              "endFrame": 254
+            }
+          ]
+        },
+        {
+          "text": "a date filter",
+          "startFrame": 254,
+          "endFrame": 275,
+          "words": [
+            {
+              "text": "a",
+              "startFrame": 254,
+              "endFrame": 257
+            },
+            {
+              "text": "date",
+              "startFrame": 257,
+              "endFrame": 263
+            },
+            {
+              "text": "filter",
+              "startFrame": 263,
+              "endFrame": 275
+            }
+          ]
+        },
+        {
+          "text": "on fact shipments",
+          "startFrame": 275,
+          "endFrame": 300,
+          "words": [
+            {
+              "text": "on",
+              "startFrame": 275,
+              "endFrame": 278
+            },
+            {
+              "text": "fact",
+              "startFrame": 278,
+              "endFrame": 288
+            },
+            {
+              "text": "shipments",
+              "startFrame": 289,
+              "endFrame": 300
+            }
+          ]
+        },
+        {
+          "text": "inside the where",
+          "startFrame": 301,
+          "endFrame": 320,
+          "words": [
+            {
+              "text": "inside",
+              "startFrame": 301,
+              "endFrame": 312
+            },
+            {
+              "text": "the",
+              "startFrame": 312,
+              "endFrame": 314
+            },
+            {
+              "text": "where",
+              "startFrame": 315,
+              "endFrame": 320
+            }
+          ]
+        },
+        {
+          "text": "clause SQL drops",
+          "startFrame": 321,
+          "endFrame": 360,
+          "words": [
+            {
+              "text": "clause",
+              "startFrame": 321,
+              "endFrame": 333
+            },
+            {
+              "text": "SQL",
+              "startFrame": 342,
+              "endFrame": 349
+            },
+            {
+              "text": "drops",
+              "startFrame": 349,
+              "endFrame": 358
+            }
+          ]
+        },
+        {
+          "text": "every warehouse with",
+          "startFrame": 361,
+          "endFrame": 387,
+          "words": [
+            {
+              "text": "every",
+              "startFrame": 361,
+              "endFrame": 367
+            },
+            {
+              "text": "warehouse",
+              "startFrame": 367,
+              "endFrame": 383
+            },
+            {
+              "text": "with",
+              "startFrame": 383,
+              "endFrame": 387
+            }
+          ]
+        },
+        {
+          "text": "zero rows silently",
+          "startFrame": 387,
+          "endFrame": 427,
+          "words": [
+            {
+              "text": "zero",
+              "startFrame": 387,
+              "endFrame": 397
+            },
+            {
+              "text": "rows",
+              "startFrame": 397,
+              "endFrame": 407
+            },
+            {
+              "text": "silently",
+              "startFrame": 415,
+              "endFrame": 427
+            }
+          ]
+        },
+        {
+          "text": "turning your left",
+          "startFrame": 427,
+          "endFrame": 446,
+          "words": [
+            {
+              "text": "turning",
+              "startFrame": 427,
+              "endFrame": 436
+            },
+            {
+              "text": "your",
+              "startFrame": 436,
+              "endFrame": 439
+            },
+            {
+              "text": "left",
+              "startFrame": 440,
+              "endFrame": 446
+            }
+          ]
+        },
+        {
+          "text": "join into an",
+          "startFrame": 447,
+          "endFrame": 464,
+          "words": [
+            {
+              "text": "join",
+              "startFrame": 447,
+              "endFrame": 454
+            },
+            {
+              "text": "into",
+              "startFrame": 454,
+              "endFrame": 460
+            },
+            {
+              "text": "an",
+              "startFrame": 461,
+              "endFrame": 464
+            }
+          ]
+        },
+        {
+          "text": "inner join Instead",
+          "startFrame": 464,
+          "endFrame": 514,
+          "words": [
+            {
+              "text": "inner",
+              "startFrame": 464,
+              "endFrame": 469
+            },
+            {
+              "text": "join",
+              "startFrame": 469,
+              "endFrame": 479
+            },
+            {
+              "text": "Instead",
+              "startFrame": 493,
+              "endFrame": 510
+            }
+          ]
+        },
+        {
+          "text": "move right-table predicates",
+          "startFrame": 515,
+          "endFrame": 551,
+          "words": [
+            {
+              "text": "move",
+              "startFrame": 515,
+              "endFrame": 522
+            },
+            {
+              "text": "right-table",
+              "startFrame": 522,
+              "endFrame": 536
+            },
+            {
+              "text": "predicates",
+              "startFrame": 536,
+              "endFrame": 551
+            }
+          ]
+        },
+        {
+          "text": "directly inside the",
+          "startFrame": 551,
+          "endFrame": 581,
+          "words": [
+            {
+              "text": "directly",
+              "startFrame": 551,
+              "endFrame": 566
+            },
+            {
+              "text": "inside",
+              "startFrame": 566,
+              "endFrame": 578
+            },
+            {
+              "text": "the",
+              "startFrame": 578,
+              "endFrame": 581
+            }
+          ]
+        },
+        {
+          "text": "on clause so",
+          "startFrame": 581,
+          "endFrame": 606,
+          "words": [
+            {
+              "text": "on",
+              "startFrame": 581,
+              "endFrame": 586
+            },
+            {
+              "text": "clause",
+              "startFrame": 587,
+              "endFrame": 597
+            },
+            {
+              "text": "so",
+              "startFrame": 598,
+              "endFrame": 606
+            }
+          ]
+        },
+        {
+          "text": "zero-output warehouses",
+          "startFrame": 606,
+          "endFrame": 642,
+          "words": [
+            {
+              "text": "zero-output",
+              "startFrame": 606,
+              "endFrame": 627
+            },
+            {
+              "text": "warehouses",
+              "startFrame": 627,
+              "endFrame": 642
+            }
+          ]
+        },
+        {
+          "text": "stay with zero",
+          "startFrame": 642,
+          "endFrame": 667,
+          "words": [
+            {
+              "text": "stay",
+              "startFrame": 642,
+              "endFrame": 651
+            },
+            {
+              "text": "with",
+              "startFrame": 652,
+              "endFrame": 657
+            },
+            {
+              "text": "zero",
+              "startFrame": 657,
+              "endFrame": 667
+            }
+          ]
+        },
+        {
+          "text": "via coalesce",
+          "startFrame": 667,
+          "endFrame": 692,
+          "words": [
+            {
+              "text": "via",
+              "startFrame": 667,
+              "endFrame": 674
+            },
+            {
+              "text": "coalesce",
+              "startFrame": 674,
+              "endFrame": 692
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

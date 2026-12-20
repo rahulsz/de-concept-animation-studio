@@ -1,4 +1,4 @@
-"""Generate narrated MP3 voiceovers (concurrently) + word/cue timings from storyboard.json."""
+"""Concurrent Edge-TTS synthesizer with -14 LUFS loudness normalization, optional BGM ducking, and word/caption timings."""
 
 from __future__ import annotations
 
@@ -6,7 +6,10 @@ import argparse
 import asyncio
 import hashlib
 import json
+import os
 import re
+import shutil
+import subprocess
 from pathlib import Path
 from typing import Any
 
@@ -14,7 +17,7 @@ import edge_tts
 
 ROOT_DIR = Path(__file__).resolve().parent.parent
 CONTENT_DIR = ROOT_DIR / "content"
-PAD_AFTER_SEC = 0.45
+DEFAULT_PAD_SEC = 0.45
 
 _BITRATES_V1_L3 = [0, 32, 40, 48, 56, 64, 80, 96, 112, 128, 160, 192, 224, 256, 320, 0]
 _BITRATES_V2_L3 = [0, 8, 16, 24, 32, 40, 48, 56, 64, 80, 96, 112, 128, 144, 160, 0]
@@ -23,6 +26,19 @@ _SAMPLERATES = {
     2: [22050, 24000, 16000],
     0: [11025, 12000, 8000],
 }
+
+
+def _find_ffmpeg() -> str | None:
+    hit = shutil.which("ffmpeg")
+    if hit:
+        return hit
+    compositor_root = ROOT_DIR / "node_modules" / "@remotion"
+    if compositor_root.exists():
+        ext = ".exe" if os.name == "nt" else ""
+        for p in compositor_root.glob(f"compositor-*/ffmpeg{ext}"):
+            if p.exists():
+                return str(p)
+    return None
 
 
 def _mp3_duration_seconds(data: bytes) -> float:
@@ -101,6 +117,97 @@ def _find_cue_time(words: list[dict[str, Any]], phrase: str, fallback_sec: float
     return fallback_sec
 
 
+def _build_caption_chunks(words: list[dict[str, Any]], fps: int) -> list[dict[str, Any]]:
+    """Build 2-3 word high-impact caption chunks for vertical Shorts/Reels."""
+    chunks: list[dict[str, Any]] = []
+    cur: list[dict[str, Any]] = []
+    for idx, w in enumerate(words):
+        wf = {
+            "text": w["text"],
+            "startFrame": max(0, int(round(w["startSec"] * fps))),
+            "endFrame": max(0, int(round(w["endSec"] * fps))),
+        }
+        cur.append(wf)
+        char_len = sum(len(x["text"]) + 1 for x in cur)
+        is_last = idx == len(words) - 1
+        ends_punct = bool(re.search(r"[.!?,;:]$", w["text"]))
+        if len(cur) >= 3 or char_len >= 18 or (ends_punct and len(cur) >= 2) or is_last:
+            chunks.append(
+                {
+                    "text": " ".join(x["text"] for x in cur),
+                    "startFrame": cur[0]["startFrame"],
+                    "endFrame": max(cur[-1]["endFrame"], cur[0]["startFrame"] + 3),
+                    "words": cur,
+                }
+            )
+            cur = []
+    for i in range(len(chunks) - 1):
+        chunks[i]["endFrame"] = max(chunks[i]["endFrame"], chunks[i + 1]["startFrame"] - 1)
+    return chunks
+
+
+def _postprocess_audio(
+    raw_bytes: bytes,
+    audio_path: Path,
+    ffmpeg_bin: str | None,
+    loudnorm: bool,
+    bgm_path: Path | None,
+    bgm_volume: float,
+    raw_speech_sec: float,
+) -> bytes:
+    if not ffmpeg_bin or (not loudnorm and (not bgm_path or not bgm_path.exists())):
+        audio_path.write_bytes(raw_bytes)
+        return raw_bytes
+
+    raw_tmp = audio_path.with_suffix(".raw.mp3")
+    raw_tmp.write_bytes(raw_bytes)
+    try:
+        if bgm_path and bgm_path.exists():
+            cmd = [
+                ffmpeg_bin,
+                "-y",
+                "-i",
+                str(raw_tmp),
+                "-stream_loop",
+                "-1",
+                "-i",
+                str(bgm_path),
+                "-filter_complex",
+                (
+                    f"[0:a]{'loudnorm=I=-14:TP=-1.5:LRA=11,' if loudnorm else ''}anull[v];"
+                    f"[1:a]volume={bgm_volume}[b];"
+                    f"[v][b]amix=inputs=2:duration=first[a]"
+                ),
+                "-map",
+                "[a]",
+                "-t",
+                f"{max(0.5, raw_speech_sec + 0.1):.3f}",
+                "-c:a",
+                "libmp3lame",
+                "-b:a",
+                "192k",
+                str(audio_path),
+            ]
+        else:
+            cmd = [
+                ffmpeg_bin,
+                "-y",
+                "-i",
+                str(raw_tmp),
+                "-af",
+                "loudnorm=I=-14:TP=-1.5:LRA=11",
+                "-c:a",
+                "libmp3lame",
+                "-b:a",
+                "192k",
+                str(audio_path),
+            ]
+        subprocess.run(cmd, check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+        return audio_path.read_bytes()
+    finally:
+        raw_tmp.unlink(missing_ok=True)
+
+
 async def _synthesize_chunk(
     sem: asyncio.Semaphore, text: str, voice: str, rate: str
 ) -> tuple[bytes, list[dict[str, Any]], float]:
@@ -124,7 +231,7 @@ async def _synthesize_chunk(
                             max_end = max(max_end, e)
                             chunk_words.append({"text": msg["text"], "startSec": s, "endSec": e})
 
-                await asyncio.wait_for(_collect(), timeout=30.0)
+                await asyncio.wait_for(_collect(), timeout=35.0)
                 audio_bytes = b"".join(audio_parts)
                 dur = _mp3_duration_seconds(audio_bytes) or max_end
                 return audio_bytes, chunk_words, dur
@@ -145,10 +252,27 @@ async def synthesize_scene(
     voice: str,
     rate: str,
     fps: int,
+    pad_sec: float,
+    loudnorm: bool,
+    bgm_rel: str | None,
+    bgm_vol: float,
+    ffmpeg_bin: str | None,
     force: bool,
 ) -> dict[str, Any]:
     narration_hash = hashlib.sha256(
-        json.dumps({"n": scene["narration"], "cues": scene.get("cues", []), "voice": voice, "rate": rate}, sort_keys=True).encode()
+        json.dumps(
+            {
+                "n": scene["narration"],
+                "cues": scene.get("cues", []),
+                "voice": voice,
+                "rate": rate,
+                "loudnorm": loudnorm and bool(ffmpeg_bin),
+                "bgm": bgm_rel,
+                "bgmVol": bgm_vol,
+                "pad": pad_sec,
+            },
+            sort_keys=True,
+        ).encode()
     ).hexdigest()[:16]
 
     audio_path = audio_dir / f"{scene['id']}.mp3"
@@ -158,11 +282,13 @@ async def synthesize_scene(
         not force
         and existing
         and existing.get("narrationHash") == narration_hash
+        and existing.get("captions") is not None
         and audio_path.exists()
     ):
         public_audio_dir.mkdir(parents=True, exist_ok=True)
-        if not pub_audio_path.exists() or pub_audio_path.read_bytes() != audio_path.read_bytes():
-            pub_audio_path.write_bytes(audio_path.read_bytes())
+        audio_data = audio_path.read_bytes()
+        if not pub_audio_path.exists() or pub_audio_path.read_bytes() != audio_data:
+            pub_audio_path.write_bytes(audio_data)
         print(f"  [cache hit] {scene['id']} ({existing['durationSec']}s)", flush=True)
         return existing
 
@@ -190,11 +316,21 @@ async def synthesize_scene(
         elapsed += c_dur
 
     raw_bytes = bytes(combined)
-    audio_path.write_bytes(raw_bytes)
-    pub_audio_path.write_bytes(raw_bytes)
+    raw_speech_sec = _mp3_duration_seconds(raw_bytes) or elapsed
+    bgm_path = (ROOT_DIR / bgm_rel) if bgm_rel else None
+    final_bytes = _postprocess_audio(
+        raw_bytes=raw_bytes,
+        audio_path=audio_path,
+        ffmpeg_bin=ffmpeg_bin,
+        loudnorm=loudnorm,
+        bgm_path=bgm_path,
+        bgm_volume=bgm_vol,
+        raw_speech_sec=raw_speech_sec,
+    )
+    pub_audio_path.write_bytes(final_bytes)
 
-    speech_sec = round(_mp3_duration_seconds(raw_bytes) or elapsed, 3)
-    total_sec = round(speech_sec + PAD_AFTER_SEC, 3)
+    speech_sec = round(_mp3_duration_seconds(final_bytes) or raw_speech_sec, 3)
+    total_sec = round(speech_sec + pad_sec, 3)
     total_frames = max(1, int(round(total_sec * fps)))
 
     cue_times: dict[str, float] = {}
@@ -216,16 +352,27 @@ async def synthesize_scene(
         "durationInFrames": total_frames,
         "cues": cue_times,
         "words": all_words,
+        "captions": _build_caption_chunks(all_words, fps),
     }
 
 
-async def generate_for_video(video_folder: str, concurrency: int = 4, force: bool = False) -> Path:
+async def generate_for_video(
+    video_folder: str,
+    concurrency: int = 4,
+    loudnorm: bool = True,
+    force: bool = False,
+) -> Path:
     vdir = CONTENT_DIR / video_folder
     sb = json.loads((vdir / "storyboard.json").read_text(encoding="utf-8"))
     video_id = sb["videoId"]
+    is_portrait = sb.get("format") == "portrait" or int(sb.get("height", 1080)) > int(sb.get("width", 1920))
     voice = sb.get("voice") or "en-US-AndrewNeural"
-    rate = sb.get("rate") or "+4%"
+    rate = sb.get("rate") or ("+10%" if is_portrait else "+4%")
     fps = int(sb.get("fps", 30))
+    pad_sec = 0.35 if is_portrait else DEFAULT_PAD_SEC
+    bgm_rel = sb.get("bgmFile")
+    bgm_vol = float(sb.get("bgmVolume", 0.08))
+    ffmpeg_bin = _find_ffmpeg() if (loudnorm or bgm_rel) else None
 
     timings_path = vdir / "timings.json"
     existing_by_id: dict[str, dict[str, Any]] = {}
@@ -250,6 +397,11 @@ async def generate_for_video(video_folder: str, concurrency: int = 4, force: boo
                 voice=voice,
                 rate=rate,
                 fps=fps,
+                pad_sec=pad_sec,
+                loudnorm=loudnorm,
+                bgm_rel=bgm_rel,
+                bgm_vol=bgm_vol,
+                ffmpeg_bin=ffmpeg_bin,
                 force=force,
             )
             for sc in sb["scenes"]
@@ -272,12 +424,31 @@ async def generate_for_video(video_folder: str, concurrency: int = 4, force: boo
 
 
 def main() -> None:
-    parser = argparse.ArgumentParser(description="Concurrent Edge-TTS synthesizer with scene narration caching.")
-    parser.add_argument("--video", required=True, help="Folder under content/ (e.g. 01-manufacturing-lakehouse-aws)")
+    parser = argparse.ArgumentParser(description="Concurrent Edge-TTS synthesizer with -14 LUFS loudness normalization.")
+    parser.add_argument("--video", default=None, help="Folder under content/")
+    parser.add_argument("--all", action="store_true", help="Synthesize all folders under content/")
     parser.add_argument("--concurrency", type=int, default=4)
+    parser.add_argument("--no-loudnorm", action="store_true", help="Skip FFmpeg -14 LUFS loudness normalization.")
     parser.add_argument("--force", action="store_true")
     args = parser.parse_args()
-    asyncio.run(generate_for_video(args.video, concurrency=args.concurrency, force=args.force))
+
+    if not args.video and not args.all:
+        parser.error("Provide --video <folder> or --all.")
+
+    folders = (
+        sorted(p.name for p in CONTENT_DIR.iterdir() if p.is_dir() and (p / "storyboard.json").exists())
+        if args.all
+        else [args.video]
+    )
+    for folder in folders:
+        asyncio.run(
+            generate_for_video(
+                folder,
+                concurrency=args.concurrency,
+                loudnorm=not args.no_loudnorm,
+                force=args.force,
+            )
+        )
 
 
 if __name__ == "__main__":

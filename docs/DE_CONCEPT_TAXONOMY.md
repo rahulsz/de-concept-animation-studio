@@ -84,5 +84,5 @@ This catalog maps **every core Data Engineering and Data Architecture concept** 
 | Concept | Visual Problem vs Fix Animation | Recommended Primitives |
 | :--- | :--- | :--- |
 | **6-Pillar Data Quality Matrix** | `Completeness`, `Uniqueness`, `Validity`, `Referential Integrity`, `Timeliness`, `Reconciliation` | `MatrixCheckGrid` + sequential pop-in |
-| **Reconciliation Circuit Breaker** | `Bronze_valid == Silver_merged + Quarantine`; variance variance halts BI REST refresh rather than serving bad KPIs | `DrawCrossX`, `FlipBadge3D`, `DialGauge` |
+| **Reconciliation Circuit Breaker** | `Bronze_valid == Silver_merged + Quarantine`; variance halts BI REST refresh rather than serving bad KPIs | `DrawCrossX`, `FlipBadge3D`, `DialGauge` |
 | **Metric Layer / BI KPIs (`1 - WAPE`, `OTD %`, `DOH`)** | Gold facts cleanly feeding executive gauges and semantic metrics | `DialGauge`, `AnimatedCounter` |

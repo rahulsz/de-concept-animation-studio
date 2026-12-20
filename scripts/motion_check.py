@@ -144,7 +144,11 @@ def _iter_pngs(raw_stream: bytes):
         pos = end_pos
 
 
-def compute_mean_abs_diffs(ffmpeg_bin: str, mp4_path: Path) -> list[float]:
+def compute_mean_abs_diffs(ffmpeg_bin: str, mp4_path: Path, width: int = 1920, height: int = 1080) -> list[float]:
+    if height > width:
+        vf = "crop=904:1340:44:205,scale=180:320,format=rgb24"
+    else:
+        vf = f"crop=1920:810:0:95,scale={SAMPLE_W}:{SAMPLE_H},format=rgb24"
     cmd = [
         ffmpeg_bin,
         "-hide_banner",
@@ -153,7 +157,7 @@ def compute_mean_abs_diffs(ffmpeg_bin: str, mp4_path: Path) -> list[float]:
         "-i",
         str(mp4_path),
         "-vf",
-        f"crop=1920:810:0:95,scale={SAMPLE_W}:{SAMPLE_H},format=rgb24",
+        vf,
         "-r",
         str(int(SAMPLE_FPS)),
         "-f",
@@ -206,6 +210,8 @@ def export_keyframes(
     out_dir: Path,
 ) -> None:
     out_dir.mkdir(parents=True, exist_ok=True)
+    is_portrait = int(timings.get("height", 1080)) > int(timings.get("width", 1920))
+    tile_scale = "360:640" if is_portrait else "640:360"
     cursor_sec = 0.0
     for idx, scene in enumerate(timings["scenes"]):
         dur = float(scene["durationSec"])
@@ -229,7 +235,7 @@ def export_keyframes(
                     "-frames:v",
                     "1",
                     "-vf",
-                    "scale=640:360,format=rgb24",
+                    f"scale={tile_scale},format=rgb24",
                     str(png),
                 ],
                 check=True,
@@ -274,7 +280,12 @@ def main() -> None:
         return
 
     print(f"Analyzing motion on {mp4_path} ...")
-    diffs = compute_mean_abs_diffs(ffmpeg_bin, mp4_path)
+    diffs = compute_mean_abs_diffs(
+        ffmpeg_bin,
+        mp4_path,
+        width=int(timings.get("width", 1920)),
+        height=int(timings.get("height", 1080)),
+    )
     step_sec = 1.0 / SAMPLE_FPS
 
     cursor_sec = 0.0

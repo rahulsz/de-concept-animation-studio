@@ -55,6 +55,7 @@ export interface OverviewScenePayload {
   metrics?: string[];
   prereqsTitle?: string;
   prereqs?: string[];
+  footerFormula?: string;
 }
 
 export interface PipelineNode {
@@ -149,6 +150,50 @@ export interface CustomMotionScenePayload {
   subtitleNote?: string;
 }
 
+export interface PortraitMythFixPayload {
+  badTitle: string;
+  badCode: string[];
+  badOutcome: string;
+  goodTitle: string;
+  goodCode: string[];
+  goodOutcome: string;
+  takeaway: string;
+}
+
+export interface PortraitRowFlowPayload {
+  tableATitle: string;
+  tableARows: string[];
+  tableBTitle: string;
+  tableBRows: string[];
+  ruleTitle: string;
+  resultTitle: string;
+  resultRows: string[];
+  highlightRowTone?: SketchTone;
+}
+
+export interface PortraitCodeSpotPayload {
+  filename: string;
+  lines: string[];
+  steps: Array<{
+    cueId: string;
+    label: string;
+    highlightLines: number[];
+    tone?: SketchTone;
+  }>;
+  outputLabel: string;
+}
+
+export interface PortraitThreeStepsPayload {
+  steps: Array<{
+    number: string;
+    heading: string;
+    detail: string;
+    code?: string;
+    cueId: string;
+    tone?: SketchTone;
+  }>;
+}
+
 export type SceneKind =
   | "overview"
   | "pipeline"
@@ -156,7 +201,11 @@ export type SceneKind =
   | "code_diff"
   | "compare_grid"
   | "recap"
-  | "custom_motion";
+  | "custom_motion"
+  | "reel_myth_fix"
+  | "reel_row_flow"
+  | "reel_code_spot"
+  | "reel_three_steps";
 
 export interface StoryboardScene {
   id: string;
@@ -164,6 +213,9 @@ export interface StoryboardScene {
   stageIndex: number;
   title: string;
   kind: SceneKind;
+  topicBadge?: string;
+  hook?: string;
+  cta?: string;
   underlineTone?: SketchTone;
   narration: string;
   cues: NarrationCue[];
@@ -174,7 +226,11 @@ export interface StoryboardScene {
     | CodeDiffScenePayload
     | CompareGridScenePayload
     | RecapScenePayload
-    | CustomMotionScenePayload;
+    | CustomMotionScenePayload
+    | PortraitMythFixPayload
+    | PortraitRowFlowPayload
+    | PortraitCodeSpotPayload
+    | PortraitThreeStepsPayload;
 }
 
 export interface HeaderStageConfig {
@@ -182,9 +238,23 @@ export interface HeaderStageConfig {
   tone: SketchTone;
 }
 
+export interface CaptionWord {
+  text: string;
+  startFrame: number;
+  endFrame: number;
+}
+
+export interface CaptionChunk {
+  text: string;
+  startFrame: number;
+  endFrame: number;
+  words: CaptionWord[];
+}
+
 export interface Storyboard {
   videoId: string;
   title: string;
+  format?: "landscape" | "portrait";
   voice?: string;
   rate?: string;
   fps: number;
@@ -193,6 +263,8 @@ export interface Storyboard {
   watermark?: string;
   badge?: string;
   undercurrents?: string;
+  bgmFile?: string;
+  bgmVolume?: number;
   stages: HeaderStageConfig[];
   scenes: StoryboardScene[];
 }
@@ -214,6 +286,7 @@ export interface SceneTiming {
   durationInFrames: number;
   cues: Record<string, number | undefined>;
   words: WordTiming[];
+  captions?: CaptionChunk[];
 }
 
 export interface VideoTimings {

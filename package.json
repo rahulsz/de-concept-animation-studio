@@ -1,7 +1,7 @@
 {
   "name": "de-concept-animation-studio",
   "version": "2.0.0",
-  "description": "Programmatic Remotion whiteboard motion studio for generating 16:9 Data Engineering and data systems concept animations.",
+  "description": "Unified programmatic Remotion whiteboard studio for generating 16:9 explainers and 9:16 Shorts/Reels on Data Engineering & data systems concepts.",
   "private": true,
   "license": "MIT",
   "engines": {
@@ -35,7 +35,12 @@
   "scripts": {
     "dev": "remotion studio",
     "build": "remotion bundle",
-    "registry": "py scripts/build_registry.py",
+    "registry": "node scripts/run_py.mjs scripts/build_registry.py",
+    "tts": "node scripts/run_py.mjs scripts/generate_narration.py",
+    "render": "node scripts/run_py.mjs scripts/render_video.py",
+    "check:motion": "node scripts/run_py.mjs scripts/motion_check.py",
+    "import:shorts": "node scripts/run_py.mjs scripts/import_shorts_csv.py",
+    "clean": "node -e \"const fs=require('fs'); for (const p of ['.cache','dist','scripts/__pycache__']) fs.rmSync(p,{recursive:true,force:true});\"",
     "lint": "eslint src && tsc",
     "preview": "node scripts/preview_server.mjs"
   },

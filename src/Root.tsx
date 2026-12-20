@@ -30,7 +30,7 @@ export const RemotionRoot: React.FC = () => {
             fps={timings.fps}
             width={timings.width}
             height={timings.height}
-            defaultProps={{ videoId }}
+            defaultProps={{ videoId, showSafeZones: false }}
             calculateMetadata={calculateVideoMetadata}
           />
         );
@@ -43,7 +43,7 @@ export const RemotionRoot: React.FC = () => {
         fps={firstEntry?.timings.fps ?? 30}
         width={firstEntry?.timings.width ?? 1920}
         height={firstEntry?.timings.height ?? 1080}
-        defaultProps={{ videoId: firstId, sceneId: firstScene?.id ?? "scene00" }}
+        defaultProps={{ videoId: firstId, sceneId: firstScene?.id ?? "scene00", showSafeZones: false }}
         calculateMetadata={calculateSingleSceneMetadata}
       />
     </>

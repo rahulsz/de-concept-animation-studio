@@ -1,0 +1,57 @@
+{
+  "videoId": "left-join-where-reel",
+  "title": "SQL Trap: Stop Filtering Right Tables in WHERE",
+  "format": "portrait",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+10%",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "watermark": "DE Concept Studio",
+  "badge": "SQL SHORTS #1",
+  "stages": [
+    { "label": "SQL Joins", "tone": "red" }
+  ],
+  "scenes": [
+    {
+      "id": "scene00",
+      "part": "SHORT 01",
+      "stageIndex": 0,
+      "title": "LEFT JOIN WHERE Trap",
+      "kind": "reel_myth_fix",
+      "topicBadge": "SQL INTERVIEW TRAP #1",
+      "hook": "Stop Filtering RIGHT Tables Inside WHERE!",
+      "cta": "Save this before your next SQL round!",
+      "underlineTone": "orange",
+      "narration": "Ninety percent of SQL candidates fail this classic left join trap. Suppose you list every warehouse on the left and join shipment facts on the right. The moment you put a date filter on fact shipments inside the where clause, SQL drops every warehouse with zero rows, silently turning your left join into an inner join! Instead, move right-table predicates directly inside the on clause so zero-output warehouses stay with zero via coalesce.",
+      "cues": [
+        { "id": "bad", "match": "inside the where clause" },
+        { "id": "good", "match": "directly inside the on clause" },
+        { "id": "takeaway", "match": "so zero-output" }
+      ],
+      "payload": {
+        "badTitle": "BROKEN: Turns LEFT into INNER JOIN",
+        "badCode": [
+          "SELECT w.warehouse_id,",
+          "       COALESCE(SUM(s.units), 0)",
+          "FROM dim_warehouse w",
+          "LEFT JOIN fact_shipments s",
+          "  ON w.warehouse_id = s.warehouse_id",
+          "WHERE s.ship_date >= '2026-12-01';"
+        ],
+        "badOutcome": "Idle warehouses have NULL ship_date -> dropped!",
+        "goodTitle": "FIXED: Filter Right Table inside ON",
+        "goodCode": [
+          "SELECT w.warehouse_id,",
+          "       COALESCE(SUM(s.units), 0)",
+          "FROM dim_warehouse w",
+          "LEFT JOIN fact_shipments s",
+          "  ON w.warehouse_id = s.warehouse_id",
+          " AND s.ship_date >= '2026-12-01';"
+        ],
+        "goodOutcome": "All warehouses preserved -> idle ones show 0!",
+        "takeaway": "Rule: Right-table filter belongs in ON, never WHERE."
+      }
+    }
+  ]
+}

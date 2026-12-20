@@ -1,12 +1,17 @@
 import React from "react";
-import { SceneShell } from "../components/sketch/SceneShell";
+import { PortraitShell } from "../components/portrait/PortraitShell";
 import { CustomMotionPlayer } from "../films/CustomMotionPlayer";
+import { MotionHud } from "../motion/MotionHud";
 import { CodeDiffScene } from "./CodeDiffScene";
 import { ComparisonGridScene } from "./ComparisonGridScene";
 import { GrainAndJoinScene } from "./GrainAndJoinScene";
 import { OverviewRoadmapScene } from "./OverviewRoadmapScene";
 import { PipelineFlowScene } from "./PipelineFlowScene";
 import { SummaryQuizScene } from "./SummaryQuizScene";
+import { CodeSpotReelScene } from "./reels/CodeSpotReelScene";
+import { MythVsFixReelScene } from "./reels/MythVsFixReelScene";
+import { RowFlowReelScene } from "./reels/RowFlowReelScene";
+import { ThreeStepsReelScene } from "./reels/ThreeStepsReelScene";
 import type {
   CodeDiffScenePayload,
   CompareGridScenePayload,
@@ -14,18 +19,30 @@ import type {
   GrainJoinScenePayload,
   OverviewScenePayload,
   PipelineScenePayload,
+  PortraitCodeSpotPayload,
+  PortraitMythFixPayload,
+  PortraitRowFlowPayload,
+  PortraitThreeStepsPayload,
   RecapScenePayload,
   SceneTiming,
   Storyboard,
   StoryboardScene,
 } from "../types/storyboard";
 
+const REEL_KINDS = new Set([
+  "reel_myth_fix",
+  "reel_row_flow",
+  "reel_code_spot",
+  "reel_three_steps",
+]);
+
 export const SceneRenderer: React.FC<{
   storyboard: Storyboard;
   scene: StoryboardScene;
   timing: SceneTiming;
   allSceneTimings?: SceneTiming[];
-}> = ({ storyboard, scene, timing, allSceneTimings }) => {
+  showSafeZones?: boolean;
+}> = ({ storyboard, scene, timing, allSceneTimings, showSafeZones = false }) => {
   if (scene.kind === "custom_motion") {
     return (
       <CustomMotionPlayer
@@ -38,7 +55,38 @@ export const SceneRenderer: React.FC<{
     );
   }
 
-  const renderBody = () => {
+  if (REEL_KINDS.has(scene.kind)) {
+    const renderReelBody = () => {
+      switch (scene.kind) {
+        case "reel_myth_fix":
+          return <MythVsFixReelScene timing={timing} payload={scene.payload as PortraitMythFixPayload} />;
+        case "reel_row_flow":
+          return <RowFlowReelScene timing={timing} payload={scene.payload as PortraitRowFlowPayload} />;
+        case "reel_code_spot":
+          return <CodeSpotReelScene timing={timing} payload={scene.payload as PortraitCodeSpotPayload} />;
+        case "reel_three_steps":
+          return <ThreeStepsReelScene timing={timing} payload={scene.payload as PortraitThreeStepsPayload} />;
+        default:
+          return null;
+      }
+    };
+
+    return (
+      <PortraitShell
+        topicBadge={scene.topicBadge ?? storyboard.badge ?? "DATA ENGINEERING"}
+        hook={scene.hook ?? scene.title}
+        cta={scene.cta ?? "Save this Data Engineering breakdown!"}
+        watermark={storyboard.watermark ?? "DE Concept Studio"}
+        captions={timing.captions}
+        words={timing.words}
+        showSafeZones={showSafeZones}
+      >
+        {renderReelBody()}
+      </PortraitShell>
+    );
+  }
+
+  const renderMotionTemplate = () => {
     switch (scene.kind) {
       case "overview":
         return <OverviewRoadmapScene timing={timing} payload={scene.payload as OverviewScenePayload} />;
@@ -58,17 +106,19 @@ export const SceneRenderer: React.FC<{
   };
 
   return (
-    <SceneShell
-      part={scene.part}
-      stageIndex={scene.stageIndex}
-      title={scene.title}
-      underlineTone={scene.underlineTone ?? storyboard.stages[scene.stageIndex]?.tone ?? "blue"}
-      stages={storyboard.stages}
-      undercurrents={storyboard.undercurrents}
-      rightBadge={storyboard.badge}
-      watermark={storyboard.watermark ?? "DE Concept Studio"}
-    >
-      {renderBody()}
-    </SceneShell>
+    <div style={{ position: "relative", width: 1920, height: 1080, overflow: "hidden" }}>
+      {renderMotionTemplate()}
+      <MotionHud
+        part={scene.part}
+        shotTitle={scene.title}
+        stageIndex={scene.stageIndex}
+        stages={storyboard.stages}
+        badge={storyboard.badge}
+        timing={timing}
+        allSceneTimings={allSceneTimings}
+        underlineTone={scene.underlineTone ?? storyboard.stages[scene.stageIndex]?.tone ?? "blue"}
+        watermark={storyboard.watermark ?? "DE Concept Studio"}
+      />
+    </div>
   );
 };

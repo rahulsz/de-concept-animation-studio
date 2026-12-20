@@ -4,7 +4,7 @@
   "fps": 30,
   "width": 1920,
   "height": 1080,
-  "totalDurationSec": 100.56,
+  "totalDurationSec": 100.944,
   "scenes": [
     {
       "id": "scene00",
@@ -12,10 +12,10 @@
       "stageIndex": 0,
       "title": "OLTP Lock Contention vs Read Replica + 8x Parallel JDBC",
       "audioFile": "audio/de-architecture-concepts/scene00.mp3",
-      "narrationHash": "0400c62c6bd0196e",
-      "speechDurationSec": 13.584,
-      "durationSec": 14.034,
-      "durationInFrames": 421,
+      "narrationHash": "da30c70b6deec638",
+      "speechDurationSec": 13.632,
+      "durationSec": 14.082,
+      "durationInFrames": 422,
       "cues": {
         "replica": 6.157
       },
@@ -170,6 +170,235 @@
           "startSec": 12.717,
           "endSec": 13.24
         }
+      ],
+      "captions": [
+        {
+          "text": "Never run analytical",
+          "startFrame": 3,
+          "endFrame": 37,
+          "words": [
+            {
+              "text": "Never",
+              "startFrame": 3,
+              "endFrame": 14
+            },
+            {
+              "text": "run",
+              "startFrame": 14,
+              "endFrame": 21
+            },
+            {
+              "text": "analytical",
+              "startFrame": 22,
+              "endFrame": 37
+            }
+          ]
+        },
+        {
+          "text": "Spark scans against",
+          "startFrame": 38,
+          "endFrame": 73,
+          "words": [
+            {
+              "text": "Spark",
+              "startFrame": 38,
+              "endFrame": 48
+            },
+            {
+              "text": "scans",
+              "startFrame": 48,
+              "endFrame": 61
+            },
+            {
+              "text": "against",
+              "startFrame": 62,
+              "endFrame": 73
+            }
+          ]
+        },
+        {
+          "text": "a live transactional",
+          "startFrame": 73,
+          "endFrame": 112,
+          "words": [
+            {
+              "text": "a",
+              "startFrame": 73,
+              "endFrame": 74
+            },
+            {
+              "text": "live",
+              "startFrame": 74,
+              "endFrame": 87
+            },
+            {
+              "text": "transactional",
+              "startFrame": 87,
+              "endFrame": 112
+            }
+          ]
+        },
+        {
+          "text": "primary database Offload",
+          "startFrame": 112,
+          "endFrame": 171,
+          "words": [
+            {
+              "text": "primary",
+              "startFrame": 112,
+              "endFrame": 126
+            },
+            {
+              "text": "database",
+              "startFrame": 126,
+              "endFrame": 144
+            },
+            {
+              "text": "Offload",
+              "startFrame": 155,
+              "endFrame": 171
+            }
+          ]
+        },
+        {
+          "text": "reads to a",
+          "startFrame": 172,
+          "endFrame": 184,
+          "words": [
+            {
+              "text": "reads",
+              "startFrame": 172,
+              "endFrame": 178
+            },
+            {
+              "text": "to",
+              "startFrame": 179,
+              "endFrame": 182
+            },
+            {
+              "text": "a",
+              "startFrame": 182,
+              "endFrame": 184
+            }
+          ]
+        },
+        {
+          "text": "dedicated replica",
+          "startFrame": 185,
+          "endFrame": 223,
+          "words": [
+            {
+              "text": "dedicated",
+              "startFrame": 185,
+              "endFrame": 201
+            },
+            {
+              "text": "replica",
+              "startFrame": 201,
+              "endFrame": 215
+            }
+          ]
+        },
+        {
+          "text": "split queries across",
+          "startFrame": 224,
+          "endFrame": 263,
+          "words": [
+            {
+              "text": "split",
+              "startFrame": 224,
+              "endFrame": 232
+            },
+            {
+              "text": "queries",
+              "startFrame": 233,
+              "endFrame": 245
+            },
+            {
+              "text": "across",
+              "startFrame": 245,
+              "endFrame": 260
+            }
+          ]
+        },
+        {
+          "text": "eight parallel JDBC",
+          "startFrame": 264,
+          "endFrame": 307,
+          "words": [
+            {
+              "text": "eight",
+              "startFrame": 264,
+              "endFrame": 269
+            },
+            {
+              "text": "parallel",
+              "startFrame": 269,
+              "endFrame": 284
+            },
+            {
+              "text": "JDBC",
+              "startFrame": 284,
+              "endFrame": 307
+            }
+          ]
+        },
+        {
+          "text": "partitions and commit",
+          "startFrame": 307,
+          "endFrame": 347,
+          "words": [
+            {
+              "text": "partitions",
+              "startFrame": 307,
+              "endFrame": 326
+            },
+            {
+              "text": "and",
+              "startFrame": 334,
+              "endFrame": 337
+            },
+            {
+              "text": "commit",
+              "startFrame": 337,
+              "endFrame": 347
+            }
+          ]
+        },
+        {
+          "text": "atomically via staging",
+          "startFrame": 347,
+          "endFrame": 381,
+          "words": [
+            {
+              "text": "atomically",
+              "startFrame": 347,
+              "endFrame": 362
+            },
+            {
+              "text": "via",
+              "startFrame": 362,
+              "endFrame": 369
+            },
+            {
+              "text": "staging",
+              "startFrame": 370,
+              "endFrame": 381
+            }
+          ]
+        },
+        {
+          "text": "markers",
+          "startFrame": 382,
+          "endFrame": 397,
+          "words": [
+            {
+              "text": "markers",
+              "startFrame": 382,
+              "endFrame": 397
+            }
+          ]
+        }
       ]
     },
     {
@@ -178,10 +407,10 @@
       "stageIndex": 0,
       "title": "Apache Parquet Internals: Dictionary, RLE & Footer Pushdown",
       "audioFile": "audio/de-architecture-concepts/scene01.mp3",
-      "narrationHash": "5e0ad3d28be6e5ce",
-      "speechDurationSec": 11.592,
-      "durationSec": 12.042,
-      "durationInFrames": 361,
+      "narrationHash": "dac525a920b414e0",
+      "speechDurationSec": 11.64,
+      "durationSec": 12.09,
+      "durationInFrames": 363,
       "cues": {
         "pushdown": 7.431
       },
@@ -331,6 +560,223 @@
           "startSec": 10.8,
           "endSec": 11.24
         }
+      ],
+      "captions": [
+        {
+          "text": "Unlike row-based CSVs",
+          "startFrame": 3,
+          "endFrame": 45,
+          "words": [
+            {
+              "text": "Unlike",
+              "startFrame": 3,
+              "endFrame": 16
+            },
+            {
+              "text": "row-based",
+              "startFrame": 16,
+              "endFrame": 30
+            },
+            {
+              "text": "CSVs",
+              "startFrame": 30,
+              "endFrame": 45
+            }
+          ]
+        },
+        {
+          "text": "that read every",
+          "startFrame": 46,
+          "endFrame": 67,
+          "words": [
+            {
+              "text": "that",
+              "startFrame": 46,
+              "endFrame": 50
+            },
+            {
+              "text": "read",
+              "startFrame": 51,
+              "endFrame": 57
+            },
+            {
+              "text": "every",
+              "startFrame": 59,
+              "endFrame": 67
+            }
+          ]
+        },
+        {
+          "text": "byte Parquet stores",
+          "startFrame": 67,
+          "endFrame": 107,
+          "words": [
+            {
+              "text": "byte",
+              "startFrame": 67,
+              "endFrame": 75
+            },
+            {
+              "text": "Parquet",
+              "startFrame": 84,
+              "endFrame": 95
+            },
+            {
+              "text": "stores",
+              "startFrame": 96,
+              "endFrame": 107
+            }
+          ]
+        },
+        {
+          "text": "columns together using",
+          "startFrame": 107,
+          "endFrame": 143,
+          "words": [
+            {
+              "text": "columns",
+              "startFrame": 107,
+              "endFrame": 121
+            },
+            {
+              "text": "together",
+              "startFrame": 121,
+              "endFrame": 133
+            },
+            {
+              "text": "using",
+              "startFrame": 133,
+              "endFrame": 143
+            }
+          ]
+        },
+        {
+          "text": "dictionary and run-length",
+          "startFrame": 143,
+          "endFrame": 178,
+          "words": [
+            {
+              "text": "dictionary",
+              "startFrame": 143,
+              "endFrame": 160
+            },
+            {
+              "text": "and",
+              "startFrame": 161,
+              "endFrame": 165
+            },
+            {
+              "text": "run-length",
+              "startFrame": 165,
+              "endFrame": 178
+            }
+          ]
+        },
+        {
+          "text": "encoding Query engines",
+          "startFrame": 178,
+          "endFrame": 223,
+          "words": [
+            {
+              "text": "encoding",
+              "startFrame": 178,
+              "endFrame": 192
+            },
+            {
+              "text": "Query",
+              "startFrame": 202,
+              "endFrame": 214
+            },
+            {
+              "text": "engines",
+              "startFrame": 214,
+              "endFrame": 223
+            }
+          ]
+        },
+        {
+          "text": "inspect footer min-max",
+          "startFrame": 223,
+          "endFrame": 255,
+          "words": [
+            {
+              "text": "inspect",
+              "startFrame": 223,
+              "endFrame": 236
+            },
+            {
+              "text": "footer",
+              "startFrame": 236,
+              "endFrame": 243
+            },
+            {
+              "text": "min-max",
+              "startFrame": 243,
+              "endFrame": 255
+            }
+          ]
+        },
+        {
+          "text": "statistics first to",
+          "startFrame": 256,
+          "endFrame": 286,
+          "words": [
+            {
+              "text": "statistics",
+              "startFrame": 256,
+              "endFrame": 272
+            },
+            {
+              "text": "first",
+              "startFrame": 273,
+              "endFrame": 284
+            },
+            {
+              "text": "to",
+              "startFrame": 284,
+              "endFrame": 286
+            }
+          ]
+        },
+        {
+          "text": "skip irrelevant row",
+          "startFrame": 287,
+          "endFrame": 314,
+          "words": [
+            {
+              "text": "skip",
+              "startFrame": 287,
+              "endFrame": 296
+            },
+            {
+              "text": "irrelevant",
+              "startFrame": 296,
+              "endFrame": 308
+            },
+            {
+              "text": "row",
+              "startFrame": 308,
+              "endFrame": 314
+            }
+          ]
+        },
+        {
+          "text": "groups cleanly",
+          "startFrame": 315,
+          "endFrame": 337,
+          "words": [
+            {
+              "text": "groups",
+              "startFrame": 315,
+              "endFrame": 324
+            },
+            {
+              "text": "cleanly",
+              "startFrame": 324,
+              "endFrame": 337
+            }
+          ]
+        }
       ]
     },
     {
@@ -339,10 +785,10 @@
       "stageIndex": 1,
       "title": "Kafka Partitions, Watermarks & Event-Time Windowing",
       "audioFile": "audio/de-architecture-concepts/scene02.mp3",
-      "narrationHash": "0ded0130c41da4ef",
-      "speechDurationSec": 11.928,
-      "durationSec": 12.378,
-      "durationInFrames": 371,
+      "narrationHash": "0ed0d15a350c279d",
+      "speechDurationSec": 11.976,
+      "durationSec": 12.426,
+      "durationInFrames": 373,
       "cues": {
         "watermark": 4.017,
         "windows": 6.312
@@ -493,6 +939,230 @@
           "startSec": 10.943,
           "endSec": 11.574
         }
+      ],
+      "captions": [
+        {
+          "text": "In real-time streaming",
+          "startFrame": 3,
+          "endFrame": 39,
+          "words": [
+            {
+              "text": "In",
+              "startFrame": 3,
+              "endFrame": 9
+            },
+            {
+              "text": "real-time",
+              "startFrame": 9,
+              "endFrame": 21
+            },
+            {
+              "text": "streaming",
+              "startFrame": 22,
+              "endFrame": 37
+            }
+          ]
+        },
+        {
+          "text": "events append with",
+          "startFrame": 40,
+          "endFrame": 61,
+          "words": [
+            {
+              "text": "events",
+              "startFrame": 40,
+              "endFrame": 48
+            },
+            {
+              "text": "append",
+              "startFrame": 48,
+              "endFrame": 57
+            },
+            {
+              "text": "with",
+              "startFrame": 58,
+              "endFrame": 61
+            }
+          ]
+        },
+        {
+          "text": "monotonic offsets",
+          "startFrame": 61,
+          "endFrame": 94,
+          "words": [
+            {
+              "text": "monotonic",
+              "startFrame": 61,
+              "endFrame": 80
+            },
+            {
+              "text": "offsets",
+              "startFrame": 81,
+              "endFrame": 94
+            }
+          ]
+        },
+        {
+          "text": "per partition while",
+          "startFrame": 94,
+          "endFrame": 120,
+          "words": [
+            {
+              "text": "per",
+              "startFrame": 94,
+              "endFrame": 99
+            },
+            {
+              "text": "partition",
+              "startFrame": 99,
+              "endFrame": 113
+            },
+            {
+              "text": "while",
+              "startFrame": 114,
+              "endFrame": 120
+            }
+          ]
+        },
+        {
+          "text": "watermarks track event-time",
+          "startFrame": 121,
+          "endFrame": 160,
+          "words": [
+            {
+              "text": "watermarks",
+              "startFrame": 121,
+              "endFrame": 137
+            },
+            {
+              "text": "track",
+              "startFrame": 137,
+              "endFrame": 147
+            },
+            {
+              "text": "event-time",
+              "startFrame": 147,
+              "endFrame": 160
+            }
+          ]
+        },
+        {
+          "text": "progress Choosing",
+          "startFrame": 161,
+          "endFrame": 202,
+          "words": [
+            {
+              "text": "progress",
+              "startFrame": 161,
+              "endFrame": 179
+            },
+            {
+              "text": "Choosing",
+              "startFrame": 189,
+              "endFrame": 202
+            }
+          ]
+        },
+        {
+          "text": "tumbling sliding or",
+          "startFrame": 202,
+          "endFrame": 244,
+          "words": [
+            {
+              "text": "tumbling",
+              "startFrame": 202,
+              "endFrame": 217
+            },
+            {
+              "text": "sliding",
+              "startFrame": 223,
+              "endFrame": 239
+            },
+            {
+              "text": "or",
+              "startFrame": 242,
+              "endFrame": 244
+            }
+          ]
+        },
+        {
+          "text": "session windows controls",
+          "startFrame": 244,
+          "endFrame": 281,
+          "words": [
+            {
+              "text": "session",
+              "startFrame": 244,
+              "endFrame": 256
+            },
+            {
+              "text": "windows",
+              "startFrame": 256,
+              "endFrame": 266
+            },
+            {
+              "text": "controls",
+              "startFrame": 267,
+              "endFrame": 281
+            }
+          ]
+        },
+        {
+          "text": "how late data",
+          "startFrame": 282,
+          "endFrame": 303,
+          "words": [
+            {
+              "text": "how",
+              "startFrame": 282,
+              "endFrame": 286
+            },
+            {
+              "text": "late",
+              "startFrame": 286,
+              "endFrame": 295
+            },
+            {
+              "text": "data",
+              "startFrame": 295,
+              "endFrame": 303
+            }
+          ]
+        },
+        {
+          "text": "gets bounded and",
+          "startFrame": 303,
+          "endFrame": 328,
+          "words": [
+            {
+              "text": "gets",
+              "startFrame": 303,
+              "endFrame": 309
+            },
+            {
+              "text": "bounded",
+              "startFrame": 310,
+              "endFrame": 323
+            },
+            {
+              "text": "and",
+              "startFrame": 325,
+              "endFrame": 328
+            }
+          ]
+        },
+        {
+          "text": "aggregated",
+          "startFrame": 328,
+          "endFrame": 347,
+          "words": [
+            {
+              "text": "aggregated",
+              "startFrame": 328,
+              "endFrame": 347
+            }
+          ]
+        }
       ]
     },
     {
@@ -501,10 +1171,10 @@
       "stageIndex": 1,
       "title": "Schema Drift Rescue Mode vs Strict Schema Enforcement",
       "audioFile": "audio/de-architecture-concepts/scene03.mp3",
-      "narrationHash": "094bd9ebebea7a18",
-      "speechDurationSec": 11.016,
-      "durationSec": 11.466,
-      "durationInFrames": 344,
+      "narrationHash": "131b2f2279ec27d2",
+      "speechDurationSec": 11.064,
+      "durationSec": 11.514,
+      "durationInFrames": 345,
       "cues": {
         "crash": 2.207,
         "rescue": 4.671
@@ -660,6 +1330,228 @@
           "startSec": 10.183,
           "endSec": 10.671
         }
+      ],
+      "captions": [
+        {
+          "text": "When malformed text",
+          "startFrame": 3,
+          "endFrame": 30,
+          "words": [
+            {
+              "text": "When",
+              "startFrame": 3,
+              "endFrame": 8
+            },
+            {
+              "text": "malformed",
+              "startFrame": 8,
+              "endFrame": 22
+            },
+            {
+              "text": "text",
+              "startFrame": 23,
+              "endFrame": 30
+            }
+          ]
+        },
+        {
+          "text": "hits numeric columns",
+          "startFrame": 31,
+          "endFrame": 65,
+          "words": [
+            {
+              "text": "hits",
+              "startFrame": 31,
+              "endFrame": 35
+            },
+            {
+              "text": "numeric",
+              "startFrame": 36,
+              "endFrame": 45
+            },
+            {
+              "text": "columns",
+              "startFrame": 46,
+              "endFrame": 61
+            }
+          ]
+        },
+        {
+          "text": "strict schema reads",
+          "startFrame": 66,
+          "endFrame": 94,
+          "words": [
+            {
+              "text": "strict",
+              "startFrame": 66,
+              "endFrame": 74
+            },
+            {
+              "text": "schema",
+              "startFrame": 75,
+              "endFrame": 85
+            },
+            {
+              "text": "reads",
+              "startFrame": 86,
+              "endFrame": 94
+            }
+          ]
+        },
+        {
+          "text": "crash at two",
+          "startFrame": 94,
+          "endFrame": 114,
+          "words": [
+            {
+              "text": "crash",
+              "startFrame": 94,
+              "endFrame": 104
+            },
+            {
+              "text": "at",
+              "startFrame": 105,
+              "endFrame": 107
+            },
+            {
+              "text": "two",
+              "startFrame": 107,
+              "endFrame": 114
+            }
+          ]
+        },
+        {
+          "text": "A.M. whereas rescue",
+          "startFrame": 114,
+          "endFrame": 151,
+          "words": [
+            {
+              "text": "A.M.",
+              "startFrame": 114,
+              "endFrame": 123
+            },
+            {
+              "text": "whereas",
+              "startFrame": 132,
+              "endFrame": 140
+            },
+            {
+              "text": "rescue",
+              "startFrame": 140,
+              "endFrame": 151
+            }
+          ]
+        },
+        {
+          "text": "mode isolates drifted",
+          "startFrame": 151,
+          "endFrame": 186,
+          "words": [
+            {
+              "text": "mode",
+              "startFrame": 151,
+              "endFrame": 159
+            },
+            {
+              "text": "isolates",
+              "startFrame": 160,
+              "endFrame": 175
+            },
+            {
+              "text": "drifted",
+              "startFrame": 175,
+              "endFrame": 186
+            }
+          ]
+        },
+        {
+          "text": "fields into rescued",
+          "startFrame": 187,
+          "endFrame": 216,
+          "words": [
+            {
+              "text": "fields",
+              "startFrame": 187,
+              "endFrame": 197
+            },
+            {
+              "text": "into",
+              "startFrame": 197,
+              "endFrame": 203
+            },
+            {
+              "text": "rescued",
+              "startFrame": 204,
+              "endFrame": 216
+            }
+          ]
+        },
+        {
+          "text": "JSON payloads so",
+          "startFrame": 217,
+          "endFrame": 256,
+          "words": [
+            {
+              "text": "JSON",
+              "startFrame": 217,
+              "endFrame": 230
+            },
+            {
+              "text": "payloads",
+              "startFrame": 230,
+              "endFrame": 247
+            },
+            {
+              "text": "so",
+              "startFrame": 251,
+              "endFrame": 256
+            }
+          ]
+        },
+        {
+          "text": "clean data continues",
+          "startFrame": 256,
+          "endFrame": 291,
+          "words": [
+            {
+              "text": "clean",
+              "startFrame": 256,
+              "endFrame": 267
+            },
+            {
+              "text": "data",
+              "startFrame": 267,
+              "endFrame": 275
+            },
+            {
+              "text": "continues",
+              "startFrame": 275,
+              "endFrame": 291
+            }
+          ]
+        },
+        {
+          "text": "flowing into Silver",
+          "startFrame": 291,
+          "endFrame": 320,
+          "words": [
+            {
+              "text": "flowing",
+              "startFrame": 291,
+              "endFrame": 301
+            },
+            {
+              "text": "into",
+              "startFrame": 301,
+              "endFrame": 305
+            },
+            {
+              "text": "Silver",
+              "startFrame": 305,
+              "endFrame": 320
+            }
+          ]
+        }
       ]
     },
     {
@@ -668,10 +1560,10 @@
       "stageIndex": 2,
       "title": "Distributed Spark Shuffles, Broadcast Joins & Skew Salting",
       "audioFile": "audio/de-architecture-concepts/scene04.mp3",
-      "narrationHash": "47320a8c2d94633a",
-      "speechDurationSec": 11.616,
-      "durationSec": 12.066,
-      "durationInFrames": 362,
+      "narrationHash": "ab57588dced108d0",
+      "speechDurationSec": 11.664,
+      "durationSec": 12.114,
+      "durationInFrames": 363,
       "cues": {
         "salting": 5.562
       },
@@ -821,6 +1713,223 @@
           "startSec": 10.812,
           "endSec": 11.252
         }
+      ],
+      "captions": [
+        {
+          "text": "Hot keys during",
+          "startFrame": 3,
+          "endFrame": 27,
+          "words": [
+            {
+              "text": "Hot",
+              "startFrame": 3,
+              "endFrame": 11
+            },
+            {
+              "text": "keys",
+              "startFrame": 11,
+              "endFrame": 18
+            },
+            {
+              "text": "during",
+              "startFrame": 19,
+              "endFrame": 27
+            }
+          ]
+        },
+        {
+          "text": "wide shuffles overload",
+          "startFrame": 27,
+          "endFrame": 61,
+          "words": [
+            {
+              "text": "wide",
+              "startFrame": 27,
+              "endFrame": 35
+            },
+            {
+              "text": "shuffles",
+              "startFrame": 36,
+              "endFrame": 49
+            },
+            {
+              "text": "overload",
+              "startFrame": 49,
+              "endFrame": 61
+            }
+          ]
+        },
+        {
+          "text": "a single executor",
+          "startFrame": 61,
+          "endFrame": 93,
+          "words": [
+            {
+              "text": "a",
+              "startFrame": 61,
+              "endFrame": 63
+            },
+            {
+              "text": "single",
+              "startFrame": 63,
+              "endFrame": 75
+            },
+            {
+              "text": "executor",
+              "startFrame": 75,
+              "endFrame": 93
+            }
+          ]
+        },
+        {
+          "text": "until memory spills",
+          "startFrame": 93,
+          "endFrame": 123,
+          "words": [
+            {
+              "text": "until",
+              "startFrame": 93,
+              "endFrame": 101
+            },
+            {
+              "text": "memory",
+              "startFrame": 102,
+              "endFrame": 112
+            },
+            {
+              "text": "spills",
+              "startFrame": 112,
+              "endFrame": 123
+            }
+          ]
+        },
+        {
+          "text": "or fails Applying",
+          "startFrame": 124,
+          "endFrame": 166,
+          "words": [
+            {
+              "text": "or",
+              "startFrame": 124,
+              "endFrame": 126
+            },
+            {
+              "text": "fails",
+              "startFrame": 127,
+              "endFrame": 143
+            },
+            {
+              "text": "Applying",
+              "startFrame": 153,
+              "endFrame": 166
+            }
+          ]
+        },
+        {
+          "text": "broadcast joins AQE",
+          "startFrame": 167,
+          "endFrame": 214,
+          "words": [
+            {
+              "text": "broadcast",
+              "startFrame": 167,
+              "endFrame": 184
+            },
+            {
+              "text": "joins",
+              "startFrame": 185,
+              "endFrame": 198
+            },
+            {
+              "text": "AQE",
+              "startFrame": 206,
+              "endFrame": 214
+            }
+          ]
+        },
+        {
+          "text": "skew splitting or",
+          "startFrame": 215,
+          "endFrame": 248,
+          "words": [
+            {
+              "text": "skew",
+              "startFrame": 215,
+              "endFrame": 224
+            },
+            {
+              "text": "splitting",
+              "startFrame": 224,
+              "endFrame": 236
+            },
+            {
+              "text": "or",
+              "startFrame": 245,
+              "endFrame": 248
+            }
+          ]
+        },
+        {
+          "text": "key salting spreads",
+          "startFrame": 248,
+          "endFrame": 277,
+          "words": [
+            {
+              "text": "key",
+              "startFrame": 248,
+              "endFrame": 255
+            },
+            {
+              "text": "salting",
+              "startFrame": 255,
+              "endFrame": 266
+            },
+            {
+              "text": "spreads",
+              "startFrame": 266,
+              "endFrame": 277
+            }
+          ]
+        },
+        {
+          "text": "heavy partitions across",
+          "startFrame": 277,
+          "endFrame": 310,
+          "words": [
+            {
+              "text": "heavy",
+              "startFrame": 277,
+              "endFrame": 284
+            },
+            {
+              "text": "partitions",
+              "startFrame": 284,
+              "endFrame": 299
+            },
+            {
+              "text": "across",
+              "startFrame": 299,
+              "endFrame": 310
+            }
+          ]
+        },
+        {
+          "text": "workers evenly",
+          "startFrame": 310,
+          "endFrame": 338,
+          "words": [
+            {
+              "text": "workers",
+              "startFrame": 310,
+              "endFrame": 323
+            },
+            {
+              "text": "evenly",
+              "startFrame": 324,
+              "endFrame": 338
+            }
+          ]
+        }
       ]
     },
     {
@@ -829,10 +1938,10 @@
       "stageIndex": 2,
       "title": "Window Dedup, Idempotent CDC MERGE & Deletion Vectors",
       "audioFile": "audio/de-architecture-concepts/scene05.mp3",
-      "narrationHash": "2e6d07b83a9566a7",
-      "speechDurationSec": 12.024,
-      "durationSec": 12.474,
-      "durationInFrames": 374,
+      "narrationHash": "10709cbe39bfeb59",
+      "speechDurationSec": 12.072,
+      "durationSec": 12.522,
+      "durationInFrames": 376,
       "cues": {
         "dedup": 2.029,
         "merge": 5.705
@@ -973,6 +2082,213 @@
           "startSec": 11.133,
           "endSec": 11.681
         }
+      ],
+      "captions": [
+        {
+          "text": "Deterministic row-number",
+          "startFrame": 3,
+          "endFrame": 38,
+          "words": [
+            {
+              "text": "Deterministic",
+              "startFrame": 3,
+              "endFrame": 26
+            },
+            {
+              "text": "row-number",
+              "startFrame": 26,
+              "endFrame": 38
+            }
+          ]
+        },
+        {
+          "text": "deduplication collapses",
+          "startFrame": 38,
+          "endFrame": 78,
+          "words": [
+            {
+              "text": "deduplication",
+              "startFrame": 38,
+              "endFrame": 60
+            },
+            {
+              "text": "collapses",
+              "startFrame": 61,
+              "endFrame": 78
+            }
+          ]
+        },
+        {
+          "text": "retried duplicates",
+          "startFrame": 79,
+          "endFrame": 108,
+          "words": [
+            {
+              "text": "retried",
+              "startFrame": 79,
+              "endFrame": 93
+            },
+            {
+              "text": "duplicates",
+              "startFrame": 94,
+              "endFrame": 108
+            }
+          ]
+        },
+        {
+          "text": "first Delta Lake",
+          "startFrame": 108,
+          "endFrame": 152,
+          "words": [
+            {
+              "text": "first",
+              "startFrame": 108,
+              "endFrame": 124
+            },
+            {
+              "text": "Delta",
+              "startFrame": 134,
+              "endFrame": 144
+            },
+            {
+              "text": "Lake",
+              "startFrame": 145,
+              "endFrame": 152
+            }
+          ]
+        },
+        {
+          "text": "and Iceberg apply",
+          "startFrame": 153,
+          "endFrame": 181,
+          "words": [
+            {
+              "text": "and",
+              "startFrame": 153,
+              "endFrame": 157
+            },
+            {
+              "text": "Iceberg",
+              "startFrame": 157,
+              "endFrame": 171
+            },
+            {
+              "text": "apply",
+              "startFrame": 171,
+              "endFrame": 181
+            }
+          ]
+        },
+        {
+          "text": "MERGE INTO with",
+          "startFrame": 182,
+          "endFrame": 203,
+          "words": [
+            {
+              "text": "MERGE",
+              "startFrame": 182,
+              "endFrame": 193
+            },
+            {
+              "text": "INTO",
+              "startFrame": 193,
+              "endFrame": 199
+            },
+            {
+              "text": "with",
+              "startFrame": 199,
+              "endFrame": 203
+            }
+          ]
+        },
+        {
+          "text": "timestamp guards and",
+          "startFrame": 203,
+          "endFrame": 234,
+          "words": [
+            {
+              "text": "timestamp",
+              "startFrame": 203,
+              "endFrame": 220
+            },
+            {
+              "text": "guards",
+              "startFrame": 220,
+              "endFrame": 230
+            },
+            {
+              "text": "and",
+              "startFrame": 231,
+              "endFrame": 234
+            }
+          ]
+        },
+        {
+          "text": "deletion vectors so",
+          "startFrame": 235,
+          "endFrame": 271,
+          "words": [
+            {
+              "text": "deletion",
+              "startFrame": 235,
+              "endFrame": 247
+            },
+            {
+              "text": "vectors",
+              "startFrame": 247,
+              "endFrame": 260
+            },
+            {
+              "text": "so",
+              "startFrame": 265,
+              "endFrame": 271
+            }
+          ]
+        },
+        {
+          "text": "updates avoid rewriting",
+          "startFrame": 271,
+          "endFrame": 309,
+          "words": [
+            {
+              "text": "updates",
+              "startFrame": 271,
+              "endFrame": 282
+            },
+            {
+              "text": "avoid",
+              "startFrame": 283,
+              "endFrame": 294
+            },
+            {
+              "text": "rewriting",
+              "startFrame": 295,
+              "endFrame": 309
+            }
+          ]
+        },
+        {
+          "text": "massive Parquet files",
+          "startFrame": 309,
+          "endFrame": 350,
+          "words": [
+            {
+              "text": "massive",
+              "startFrame": 309,
+              "endFrame": 320
+            },
+            {
+              "text": "Parquet",
+              "startFrame": 321,
+              "endFrame": 334
+            },
+            {
+              "text": "files",
+              "startFrame": 334,
+              "endFrame": 350
+            }
+          ]
+        }
       ]
     },
     {
@@ -981,10 +2297,10 @@
       "stageIndex": 3,
       "title": "SCD Type 2 Versioned Dimensions & Semi-Additive Snapshot Trap",
       "audioFile": "audio/de-architecture-concepts/scene06.mp3",
-      "narrationHash": "feb9f0e61142fa16",
-      "speechDurationSec": 13.08,
-      "durationSec": 13.53,
-      "durationInFrames": 406,
+      "narrationHash": "e204771a95ae6d0c",
+      "speechDurationSec": 13.128,
+      "durationSec": 13.578,
+      "durationInFrames": 407,
       "cues": {
         "scd2": 0.0,
         "slice": 10.276
@@ -1140,6 +2456,235 @@
           "startSec": 12.348,
           "endSec": 12.729
         }
+      ],
+      "captions": [
+        {
+          "text": "Hash-based SCD Type",
+          "startFrame": 3,
+          "endFrame": 46,
+          "words": [
+            {
+              "text": "Hash-based",
+              "startFrame": 3,
+              "endFrame": 22
+            },
+            {
+              "text": "SCD",
+              "startFrame": 23,
+              "endFrame": 38
+            },
+            {
+              "text": "Type",
+              "startFrame": 38,
+              "endFrame": 46
+            }
+          ]
+        },
+        {
+          "text": "2 expires old dimension keys",
+          "startFrame": 47,
+          "endFrame": 98,
+          "words": [
+            {
+              "text": "2 expires old dimension keys",
+              "startFrame": 47,
+              "endFrame": 98
+            }
+          ]
+        },
+        {
+          "text": "and appends new",
+          "startFrame": 98,
+          "endFrame": 121,
+          "words": [
+            {
+              "text": "and",
+              "startFrame": 98,
+              "endFrame": 103
+            },
+            {
+              "text": "appends",
+              "startFrame": 103,
+              "endFrame": 114
+            },
+            {
+              "text": "new",
+              "startFrame": 115,
+              "endFrame": 121
+            }
+          ]
+        },
+        {
+          "text": "versions to preserve",
+          "startFrame": 122,
+          "endFrame": 150,
+          "words": [
+            {
+              "text": "versions",
+              "startFrame": 122,
+              "endFrame": 134
+            },
+            {
+              "text": "to",
+              "startFrame": 135,
+              "endFrame": 137
+            },
+            {
+              "text": "preserve",
+              "startFrame": 138,
+              "endFrame": 150
+            }
+          ]
+        },
+        {
+          "text": "cost history Meanwhile",
+          "startFrame": 151,
+          "endFrame": 210,
+          "words": [
+            {
+              "text": "cost",
+              "startFrame": 151,
+              "endFrame": 161
+            },
+            {
+              "text": "history",
+              "startFrame": 161,
+              "endFrame": 174
+            },
+            {
+              "text": "Meanwhile",
+              "startFrame": 185,
+              "endFrame": 205
+            }
+          ]
+        },
+        {
+          "text": "daily balance snapshots",
+          "startFrame": 211,
+          "endFrame": 249,
+          "words": [
+            {
+              "text": "daily",
+              "startFrame": 211,
+              "endFrame": 219
+            },
+            {
+              "text": "balance",
+              "startFrame": 220,
+              "endFrame": 230
+            },
+            {
+              "text": "snapshots",
+              "startFrame": 231,
+              "endFrame": 249
+            }
+          ]
+        },
+        {
+          "text": "are semi-additive",
+          "startFrame": 249,
+          "endFrame": 280,
+          "words": [
+            {
+              "text": "are",
+              "startFrame": 249,
+              "endFrame": 252
+            },
+            {
+              "text": "semi-additive",
+              "startFrame": 253,
+              "endFrame": 277
+            }
+          ]
+        },
+        {
+          "text": "and must slice",
+          "startFrame": 281,
+          "endFrame": 304,
+          "words": [
+            {
+              "text": "and",
+              "startFrame": 281,
+              "endFrame": 284
+            },
+            {
+              "text": "must",
+              "startFrame": 284,
+              "endFrame": 292
+            },
+            {
+              "text": "slice",
+              "startFrame": 292,
+              "endFrame": 304
+            }
+          ]
+        },
+        {
+          "text": "by latest date",
+          "startFrame": 304,
+          "endFrame": 325,
+          "words": [
+            {
+              "text": "by",
+              "startFrame": 304,
+              "endFrame": 308
+            },
+            {
+              "text": "latest",
+              "startFrame": 308,
+              "endFrame": 320
+            },
+            {
+              "text": "date",
+              "startFrame": 320,
+              "endFrame": 325
+            }
+          ]
+        },
+        {
+          "text": "key rather than",
+          "startFrame": 326,
+          "endFrame": 349,
+          "words": [
+            {
+              "text": "key",
+              "startFrame": 326,
+              "endFrame": 336
+            },
+            {
+              "text": "rather",
+              "startFrame": 337,
+              "endFrame": 345
+            },
+            {
+              "text": "than",
+              "startFrame": 346,
+              "endFrame": 349
+            }
+          ]
+        },
+        {
+          "text": "summing across days",
+          "startFrame": 350,
+          "endFrame": 382,
+          "words": [
+            {
+              "text": "summing",
+              "startFrame": 350,
+              "endFrame": 359
+            },
+            {
+              "text": "across",
+              "startFrame": 360,
+              "endFrame": 370
+            },
+            {
+              "text": "days",
+              "startFrame": 370,
+              "endFrame": 382
+            }
+          ]
+        }
       ]
     },
     {
@@ -1148,10 +2693,10 @@
       "stageIndex": 4,
       "title": "dbt Incremental Lookback, Spot Retries & 6-Pillar DQ Gate",
       "audioFile": "audio/de-architecture-concepts/scene07.mp3",
-      "narrationHash": "d9f940c7211472f5",
-      "speechDurationSec": 12.12,
-      "durationSec": 12.57,
-      "durationInFrames": 377,
+      "narrationHash": "1bd5dc6120bc9c90",
+      "speechDurationSec": 12.168,
+      "durationSec": 12.618,
+      "durationInFrames": 379,
       "cues": {
         "quality": 0.0
       },
@@ -1285,6 +2830,208 @@
           "text": "fails",
           "startSec": 11.267,
           "endSec": 11.767
+        }
+      ],
+      "captions": [
+        {
+          "text": "Idempotent dbt incremental",
+          "startFrame": 3,
+          "endFrame": 59,
+          "words": [
+            {
+              "text": "Idempotent",
+              "startFrame": 3,
+              "endFrame": 24
+            },
+            {
+              "text": "dbt",
+              "startFrame": 24,
+              "endFrame": 44
+            },
+            {
+              "text": "incremental",
+              "startFrame": 44,
+              "endFrame": 59
+            }
+          ]
+        },
+        {
+          "text": "models with three-day",
+          "startFrame": 60,
+          "endFrame": 91,
+          "words": [
+            {
+              "text": "models",
+              "startFrame": 60,
+              "endFrame": 70
+            },
+            {
+              "text": "with",
+              "startFrame": 71,
+              "endFrame": 76
+            },
+            {
+              "text": "three-day",
+              "startFrame": 76,
+              "endFrame": 91
+            }
+          ]
+        },
+        {
+          "text": "lookbacks let DAG",
+          "startFrame": 91,
+          "endFrame": 126,
+          "words": [
+            {
+              "text": "lookbacks",
+              "startFrame": 91,
+              "endFrame": 107
+            },
+            {
+              "text": "let",
+              "startFrame": 107,
+              "endFrame": 113
+            },
+            {
+              "text": "DAG",
+              "startFrame": 114,
+              "endFrame": 126
+            }
+          ]
+        },
+        {
+          "text": "orchestrators retry",
+          "startFrame": 127,
+          "endFrame": 162,
+          "words": [
+            {
+              "text": "orchestrators",
+              "startFrame": 127,
+              "endFrame": 148
+            },
+            {
+              "text": "retry",
+              "startFrame": 149,
+              "endFrame": 162
+            }
+          ]
+        },
+        {
+          "text": "failed tasks safely",
+          "startFrame": 163,
+          "endFrame": 208,
+          "words": [
+            {
+              "text": "failed",
+              "startFrame": 163,
+              "endFrame": 173
+            },
+            {
+              "text": "tasks",
+              "startFrame": 174,
+              "endFrame": 185
+            },
+            {
+              "text": "safely",
+              "startFrame": 186,
+              "endFrame": 199
+            }
+          ]
+        },
+        {
+          "text": "while a six-pillar",
+          "startFrame": 209,
+          "endFrame": 232,
+          "words": [
+            {
+              "text": "while",
+              "startFrame": 209,
+              "endFrame": 213
+            },
+            {
+              "text": "a",
+              "startFrame": 214,
+              "endFrame": 215
+            },
+            {
+              "text": "six-pillar",
+              "startFrame": 215,
+              "endFrame": 232
+            }
+          ]
+        },
+        {
+          "text": "quality gate blocks",
+          "startFrame": 232,
+          "endFrame": 264,
+          "words": [
+            {
+              "text": "quality",
+              "startFrame": 232,
+              "endFrame": 246
+            },
+            {
+              "text": "gate",
+              "startFrame": 246,
+              "endFrame": 253
+            },
+            {
+              "text": "blocks",
+              "startFrame": 253,
+              "endFrame": 264
+            }
+          ]
+        },
+        {
+          "text": "BI refreshes whenever",
+          "startFrame": 265,
+          "endFrame": 301,
+          "words": [
+            {
+              "text": "BI",
+              "startFrame": 265,
+              "endFrame": 274
+            },
+            {
+              "text": "refreshes",
+              "startFrame": 274,
+              "endFrame": 290
+            },
+            {
+              "text": "whenever",
+              "startFrame": 291,
+              "endFrame": 301
+            }
+          ]
+        },
+        {
+          "text": "source-to-target parity",
+          "startFrame": 301,
+          "endFrame": 338,
+          "words": [
+            {
+              "text": "source-to-target",
+              "startFrame": 301,
+              "endFrame": 325
+            },
+            {
+              "text": "parity",
+              "startFrame": 326,
+              "endFrame": 338
+            }
+          ]
+        },
+        {
+          "text": "fails",
+          "startFrame": 338,
+          "endFrame": 353,
+          "words": [
+            {
+              "text": "fails",
+              "startFrame": 338,
+              "endFrame": 353
+            }
+          ]
         }
       ]
     }

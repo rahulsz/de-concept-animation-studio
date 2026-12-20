@@ -39,6 +39,7 @@ export const CustomMotionPlayer: React.FC<{
         timing={timing}
         allSceneTimings={allSceneTimings}
         underlineTone={scene.underlineTone}
+        watermark={storyboard.watermark ?? "DE Concept Studio"}
       />
     </div>
   );

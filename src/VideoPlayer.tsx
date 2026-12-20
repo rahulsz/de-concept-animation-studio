@@ -6,19 +6,21 @@ import { VIDEO_REGISTRY } from "./videoRegistry";
 
 export type DeVideoProps = {
   videoId: string;
+  showSafeZones?: boolean;
   [key: string]: unknown;
 };
 
 export type DeSceneProps = {
   videoId: string;
   sceneId: string;
+  showSafeZones?: boolean;
   [key: string]: unknown;
 };
 
 export const getRegisteredVideo = (videoId: string) => {
   const entry = VIDEO_REGISTRY[videoId] ?? Object.values(VIDEO_REGISTRY)[0];
   if (!entry) {
-    throw new Error(`No videos found in VIDEO_REGISTRY (requested '${videoId}'). Run py scripts/build_registry.py.`);
+    throw new Error(`No videos found in VIDEO_REGISTRY (requested '${videoId}'). Run python scripts/build_registry.py.`);
   }
   return entry;
 };
@@ -48,7 +50,7 @@ export const calculateSingleSceneMetadata: CalculateMetadataFunction<DeSceneProp
   };
 };
 
-export const DeExplainerVideo: React.FC<DeVideoProps> = ({ videoId }) => {
+export const DeExplainerVideo: React.FC<DeVideoProps> = ({ videoId, showSafeZones = false }) => {
   const { storyboard, timings } = getRegisteredVideo(videoId);
   return (
     <Series>
@@ -63,6 +65,7 @@ export const DeExplainerVideo: React.FC<DeVideoProps> = ({ videoId }) => {
                 scene={scene}
                 timing={sceneTiming}
                 allSceneTimings={timings.scenes}
+                showSafeZones={showSafeZones}
               />
             </>
           </Series.Sequence>
@@ -72,7 +75,7 @@ export const DeExplainerVideo: React.FC<DeVideoProps> = ({ videoId }) => {
   );
 };
 
-export const DeExplainerScene: React.FC<DeSceneProps> = ({ videoId, sceneId }) => {
+export const DeExplainerScene: React.FC<DeSceneProps> = ({ videoId, sceneId, showSafeZones = false }) => {
   const { storyboard, timings } = getRegisteredVideo(videoId);
   const idx = Math.max(0, timings.scenes.findIndex((s) => s.id === sceneId));
   const sceneTiming = timings.scenes[idx];
@@ -85,6 +88,7 @@ export const DeExplainerScene: React.FC<DeSceneProps> = ({ videoId, sceneId }) =
         scene={scene}
         timing={sceneTiming}
         allSceneTimings={timings.scenes}
+        showSafeZones={showSafeZones}
       />
     </>
   );
